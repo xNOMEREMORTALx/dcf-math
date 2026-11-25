@@ -419,3 +419,8 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | rounds/dcf_oxphos_L3997.py | `86f72802f3345e47fb5877c71635ab9ec9e4001484f56a4f7169ea181253e0bf` |
 | rounds/dcf_grade_L3997.py | `d63bc8891de2425f7e41e8c6acc7a0644775ce8c6ceeb012aff62a21254eb69f` |
 | PREREGISTERED_L4001_quarantine.txt | `26b55422e113e996fb2660aa8b4192748f01cad3e7ae7aaf0435170f67141953` |
+| preregistrations/PREREGISTERED_L4001_period_triangular.txt | `c4a06245a5c25e995d91f4bddf992b5213576ad25dd90a6840d2f5db7c1b7f12` |
+| rounds/dcf_pertri_L4001.py | `fe723d6e1d92595471e2b5a7ebe40ac7c2d36f95de1628c083a33b9a27912e99` |
+| rounds/dcf_grade_L4001.py | `ffabf1f59b725d7c2fc007cc8c6e6c6daa680bb87330477fe7668136a9646fd5` |
+| preregistrations/PREREGISTERED_L4005_tcell_36h.txt | `c31e7525170c299fd1b3e2412c44b6d0aac559b9dd528fb30434a3af5bed1106` |
+| preregistrations/PREREGISTERED_L4009_huvec_hic.txt | `dffdfe1d2232067d866efc72efe0095268e11b43ee2668d2e68e65ffaa32bedd` |

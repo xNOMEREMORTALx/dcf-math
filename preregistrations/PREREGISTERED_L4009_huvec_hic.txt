@@ -1,0 +1,17 @@
+PRE-REGISTRATION L4009 (H5 lead 2, [HUVEC Hi-C]): does HUVEC, a primary non-neural cell type untested by Hi-C, show the pore-
+forming K+ excess in CTCF-anchored Hi-C loops? Frozen 25 November 2026, BEFORE the files were downloaded.
+Gary NOMEREMORTAL Mason, Digital Cosmos Framework.
+Files (Gary's downloads): ENCFF108FUH (dilution Hi-C, ENCSR008UIB) and ENCFF174NVV (intact Hi-C, ENCSR788FBI), HUVEC loops.
+Identified by content on arrival; any file that is not a HUVEC loop call is void, never substituted. The two maps are scored
+together (mean over maps), as for the tissues. Script: rounds/dcf_ctcfsplit_L4009.py = the L3913 script with seed 4009 and a
+--ref switch for the three references used since L3977:
+  R1 H1 + HFFc6 CTCF ChIA-PET anchors (105,382; L3909); R2 union of T-cell CTCF ChIA-PET anchors (L3961);
+  R3 T-cell CTCF peaks ENCFF416VKW + ENCFF478NWL (L3977).
+ U1 CTCF-anchored loops (both anchors on R1): KPORE p_upper < 0.05.
+ U2 same under R3: KPORE p_upper < 0.05.
+ U3 loops with neither anchor on R1: KPORE p_upper >= 0.05 (as in L3909 C2).
+ U4 CTCF-anchored (R1): non-Kv (K2P+Kir+KCa, 39) excess > Kv (40) excess (H5 lead 8; every map since L3941 has led with non-Kv).
+ Descriptive, not graded: R2 result; all loops unrestricted; Kaux.
+Fixed interpretation: U1 and U2 pass -> HUVEC joins the tissues; the K+ boundary signature is not neural-lineage and holds in a
+primary endothelial cell. U1 fails -> HUVEC is the first Hi-C tissue/primary map without the CTCF-anchored excess; named as an
+exception, with the reference-control check (L3961) run before any reading. U1/U2 split -> "not established". Failures stand.

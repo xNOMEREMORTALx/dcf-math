@@ -1,0 +1,16 @@
+PRE-REGISTRATION L4005 (H5 lead 1, [T-cell activation]): does the pore-forming K+ excess at CTCF loop anchors rise with T-cell
+activation time? Frozen 25 November 2026, BEFORE the files were downloaded. Gary NOMEREMORTAL Mason, Digital Cosmos Framework.
+Files (Gary's downloads, ENCODE ENCSR731OFF, CTCF ChIA-PET in CD4 T cells, 36 h activation): loops ENCFF483FUL, peaks ENCFF258BCQ.
+Files are identified by content on arrival (bedpe/bed columns, line counts, MD5 recorded in the report). If the experiment turns out
+not to be CTCF ChIA-PET in 36 h-activated CD4 T cells, the round is void and nothing is substituted.
+Script: rounds/dcf_ksub_L4005.py = rounds/dcf_ksub_L3979.py unchanged except the input file and seed 4005; top 28,270 loops by PET
+count, unrestricted; matched null of L3869 (50 candidates per gene, 10,000 sets).
+Prior points on the activation axis: resting CD4 T ChIA-PET (L3877) no excess; 7-day activated (L3979) KPORE excess +0.1208,
+p_upper = 0.0113.
+ A1 36 h loops: pore-forming K+ (KPORE, 79) p_upper >= 0.05 (36 h behaves like resting, not like 7 days).
+ A2 36 h KPORE excess (T_obs - null mean) < +0.1208 (the 7-day excess), i.e. the ordering resting <= 36 h < 7 days.
+ A3 auxiliary subunits (Kaux, 17): p_upper >= 0.05 (they have never shown the excess).
+Fixed interpretation: A1 and A2 pass -> the excess appears late in activation, consistent with "K+ boundaries track cell state";
+A1 fails (36 h already shows an excess) -> the excess is not late-activation-specific; T cells are then read as donor/sample-
+dependent, and the cell-state reading is not established. A3 fail -> the auxiliary control breaks for the first time and is
+reported as such. Descriptive: the peaks file's own pore-K+ share (as L3977). Failures stand.

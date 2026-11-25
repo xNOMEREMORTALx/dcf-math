@@ -1,0 +1,38 @@
+PRE-REGISTRATION L4001 (H5 lead 12, [Period-24 test]): are triangular numbers over- or under-represented among numbers whose
+reciprocal has an exact period n, in periods never examined (n = 25..40)? Frozen before any count for these periods was computed.
+Gary NOMEREMORTAL Mason, Digital Cosmos Framework, 25 November 2026. Script rounds/dcf_pertri_L4001.py; grader rounds/dcf_grade_L4001.py.
+
+Background (L3985, descriptive): among the 1,756 numbers with exact period 24 (all divisors of 10^24 - 1), exactly three are
+triangular (2701, 37401, 862641); 153 is the smallest triangular number with period 16. Question: is this more than the density of
+triangular numbers predicts, i.e. is the "period-24 triangular" coincidence special or ordinary?
+
+Population, for each n: D_n = { d > 1 : d divides 10^n - 1 and ord_d(10) = n } (complete enumeration from the factorization of
+10^n - 1 built from cyclotomic factors Phi_k(10), k | n; factors proved prime with sympy.isprime).
+Triangular test: 8d + 1 is a perfect square (exact integer square root).
+
+Null expectation (fixed formula, written before any D_n for n = 25..40 was seen):
+  E_n = sum over d in D_n of  (1 / sqrt(2d)) * prod over p in {3, 5, 7, 11, 13} of r_p(d),
+  r_p(d) = 2 if p | d, else (1 - 2/p) / (1 - 1/p).
+  (Global density of triangular numbers near d is 1/sqrt(2d); r_p is the exact local ratio P(p-adic class | triangular) /
+  P(p-adic class | integer) for odd p: triangular numbers are divisible by p twice as often as integers. The prime 2 needs no
+  factor: odd triangular numbers and odd integers both have density 1/2.)
+
+Gate (test the test; must pass or the round is void):
+  G0 the script reproduces n = 24: |D_24| = 1756 and triangular set {2701, 37401, 862641}; and n = 16: smallest triangular = 153.
+
+Predictions (all on n = 25..40, which have never been enumerated in DCF):
+  T1 pooled: observed total O = sum O_n lies inside the central 95% Poisson interval of E = sum E_n
+     (i.e. triangular numbers occur at the density rate: neither excess nor deficit).
+  T2 no single period is anomalous: for every n in 25..40, Poisson P(X >= O_n | E_n) >= 0.01/16 (Bonferroni over 16 periods).
+  T3 existence: n = 30, 36 and 40 each have at least one triangular member of D_n. (Pass needs all three.)
+
+Descriptive only (not graded): E_24 and P(X >= 3 | E_24) for the period-24 class seen in L3985; the smallest triangular member of
+each D_n; digit sum of one period of 1/t for each triangular t found with n <= 40 (computed with mpmath at dps >= 200 and cross-checked
+by integer long division).
+
+Fixed interpretation: T1 and T2 pass -> triangular numbers with given periods are what density predicts; 2701/period 24 and
+153/period 16 remain description [D], not evidence. T1 fails with an excess -> a real affinity exists and gets its own follow-up.
+T1 fails with a deficit -> the null formula is misspecified (reported as a method failure, not a DCF finding). Split outcome
+(T1 pass, T2 fail) -> one period is unusual; named, "not established" until replicated in n = 41..48.
+Failures stand. Push to dcf-math was unavailable on 25 Nov 2026; this file and its SHA-256 were written to the claude.ai Project
+before computing, and are committed to dcf-math when push access returns.
