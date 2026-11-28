@@ -8,7 +8,7 @@
 Verified number-theory results from the Digital Cosmos Framework (DCF).
 - **Pre-registration.** Every prediction was hashed and frozen before its test was run.
 - **Honest grading.** Every result is graded honestly, failures included.
-- **Running record:** 644 of 902 pre-registered predictions passed, plus 3 split (L4061, 27 November 2026); biology audit 290 of 397.
+- **Running record:** 657 of 918 pre-registered predictions passed, plus 3 split (L4081, 27 November 2026); biology audit 290 of 397.
 - **Handoff:** `handoff/H1_START_HERE.md` (H1–H8) summarises the whole project for a new session.
 
 ## Contents
