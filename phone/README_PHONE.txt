@@ -172,3 +172,5 @@ L2937 (phone 6.02): lambda_closed(r, s, b, complement): closed form and proof of
 L2941 (phone 6.03): block_share(c, k), affine_share(r, s, t). 257/257.
 L2957 (phone 6.04): silver_power_share(n): delta = 1 + sqrt 2 shares lambda(P_n) of its decimals with delta^n (Pell numbers). 257/257.
 L2977 (phone 6.05): power_share(rel, m, n): digit sharing of any two powers of a root of x^d = rel[0] + ... (phi [1,1], silver [1,2], plastic [1,1,0]). 257/257.
+
+6.21 (27 Nov 2026, round L4045): menu 38 visual microphone (sound from slow-motion video; tremor mode 3-15 Hz). Copy dcf_visualmic.py too; Pip: opencv-python, numpy. Not for medical use.
