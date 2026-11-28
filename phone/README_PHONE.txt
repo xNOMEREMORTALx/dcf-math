@@ -175,3 +175,4 @@ L2977 (phone 6.05): power_share(rel, m, n): digit sharing of any two powers of a
 
 6.21 (27 Nov 2026, round L4045): menu 38 visual microphone (sound from slow-motion video; tremor mode 3-15 Hz). Copy dcf_visualmic.py too; Pip: opencv-python, numpy. Not for medical use.
 6.22 (27 Nov 2026, round L4065): menu 38 rolling-shutter mode (median reference; automatic row-timing calibration from a known tone).
+6.23 (27 Nov 2026): gene finder v2.33 (frameshift scan from 100 kb; gene calls unchanged).
