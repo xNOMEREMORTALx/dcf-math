@@ -1,0 +1,30 @@
+id,source,type,args,claimed
+G1,Grok progress file,recip_pos,937|937,528
+G2,Grok progress file,recip_pos,937|112,185
+G3,Grok progress file,recip_pos,937|133,484
+G4,Grok progress file,recip_pos,9697|937,916
+G5,Grok progress file,recip_pos,9697|73,13
+G6,Grok progress file,recip_pos,9697|112,828
+G7,Grok progress file,recip_pos,9697|133,148
+G8,Grok progress file,recip_pos,9697|45,45
+G9,Grok progress file,fibmod,10000|401|10000,599
+G10,Grok progress file,fibmod,10000|109|10000,209
+G11,Grok progress file,fibmod,10000|127|10000,2014
+G12,Grok progress file,recip_period,937,936
+P1,Perplexity 10-6,const_sum,pi|1|144,666
+P2,Perplexity 10-6,const_sum,pi|145|209,277
+P3,Perplexity 10-6,const_sum,pi|210|246,137
+P4,Perplexity 10-6,recip_sum,203,360
+P5,Perplexity 10-6,D,86,180
+P6,Perplexity 10-6,recip_period,203,84
+W1,Water prime 937 (Grok part),recip_pos,127|937,40
+W2,Water prime 937 (Grok part),recip_pos,9697|45,45
+W3,Water prime 937 (Grok part),recip_pos,23|17,17
+M1,Gary My theories,recip_period,153,16
+M2,Gary My theories,expr,0+0+6+5+3+5+9+4+7+7+1+2+4+1+8+3,56
+M3,Gary My theories,prime,19,61
+M4,Gary My theories,primepi,1201,197
+M5,Gary My theories,recip_sum,298,666
+M6,Gary My theories,expr,(298+6328)*(6328-298+1)//2,19980703
+M7,Gary My theories,D,703,2001
+M8,Gary My theories,expr,142857*7,999999

@@ -1,0 +1,30 @@
+id,source,type,args,claimed,computed,verdict
+G1,Grok progress file,recip_pos,937|937,528,528,PASS
+G2,Grok progress file,recip_pos,937|112,185,185,PASS
+G3,Grok progress file,recip_pos,937|133,484,484,PASS
+G4,Grok progress file,recip_pos,9697|937,916,916,PASS
+G5,Grok progress file,recip_pos,9697|73,13,13,PASS
+G6,Grok progress file,recip_pos,9697|112,828,828,PASS
+G7,Grok progress file,recip_pos,9697|133,148,148,PASS
+G8,Grok progress file,recip_pos,9697|45,45,45,PASS
+G9,Grok progress file,fibmod,10000|401|10000,599,599,PASS
+G10,Grok progress file,fibmod,10000|109|10000,209,209,PASS
+G11,Grok progress file,fibmod,10000|127|10000,2014,2014,PASS
+G12,Grok progress file,recip_period,937,936,936,PASS
+P1,Perplexity 10-6,const_sum,pi|1|144,666,666,PASS
+P2,Perplexity 10-6,const_sum,pi|145|209,277,277,PASS
+P3,Perplexity 10-6,const_sum,pi|210|246,137,168,FAIL
+P4,Perplexity 10-6,recip_sum,203,360,360,PASS
+P5,Perplexity 10-6,D,86,180,163,FAIL
+P6,Perplexity 10-6,recip_period,203,84,84,PASS
+W1,Water prime 937 (Grok part),recip_pos,127|937,40,40,PASS
+W2,Water prime 937 (Grok part),recip_pos,9697|45,45,45,PASS
+W3,Water prime 937 (Grok part),recip_pos,23|17,17,17,PASS
+M1,Gary My theories,recip_period,153,16,16,PASS
+M2,Gary My theories,expr,0+0+6+5+3+5+9+4+7+7+1+2+4+1+8+3,56,65,FAIL
+M3,Gary My theories,prime,19,61,67,FAIL
+M4,Gary My theories,primepi,1201,197,197,PASS
+M5,Gary My theories,recip_sum,298,666,666,PASS
+M6,Gary My theories,expr,(298+6328)*(6328-298+1)//2,19980703,19980703,PASS
+M7,Gary My theories,D,703,2001,2001,PASS
+M8,Gary My theories,expr,142857*7,999999,999999,PASS

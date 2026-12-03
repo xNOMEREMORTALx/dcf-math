@@ -418,3 +418,4 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | preregistrations/PREREGISTERED_L3997_mitochondria.txt | `faaae653328793804dd74e9263be7016282162581498d3a45aa3e07ae1935c42` |
 | rounds/dcf_oxphos_L3997.py | `86f72802f3345e47fb5877c71635ab9ec9e4001484f56a4f7169ea181253e0bf` |
 | rounds/dcf_grade_L3997.py | `d63bc8891de2425f7e41e8c6acc7a0644775ce8c6ceeb012aff62a21254eb69f` |
+| PREREGISTERED_L4001_quarantine.txt | `26b55422e113e996fb2660aa8b4192748f01cad3e7ae7aaf0435170f67141953` |

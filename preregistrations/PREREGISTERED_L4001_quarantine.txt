@@ -1,0 +1,9 @@
+DCF L4001 - Quarantine backlog: pre-registered hypotheses. Gary NOMEREMORTAL Mason. Frozen 2026-12-03 BEFORE Phase 1 extraction of the backlog.
+Tool: dcf_claimcheck.py (SHA-256 prefix 2595f3c5b32d94a8), Convention A, mpmath 12,000 dps. Pilot (29 claims, pilot_out.csv) is development only and excluded.
+Classes: A exact arithmetic, B positional/period, C determined by theorem, D statistical/rarity, E physical/chemical value, F execution/fabricated, G citation.
+Q1 Class-B claims from external LLMs pass at >= 80% (pooled; per-source rates with Wilson 95% intervals reported).
+Q2 Class-D claims from external LLMs reproduce at <= 10%.
+Q3 Class-F claims: 0% verifiable (reported as counts).
+Q4 Within documents, claims echoing numbers Gary supplied pass more often than numbers the model introduced (paired, one-sided p < 0.05).
+Q5 Claim class predicts pass/fail better than source (lower AIC for class-only vs source-only logistic model).
+Release rule: a claim leaves quarantine only on PASS; manuscript use also needs a second independent implementation.
