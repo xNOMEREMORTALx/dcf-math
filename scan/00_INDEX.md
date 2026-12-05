@@ -13,6 +13,8 @@ This scan covered the claude.ai Project docs:
 
 These were combined with the repository state after L3997.
 
+**Relation to `plans/L4001/` (3 Dec 2026, an earlier session on the same request).** That folder has a first pass of the same set, the frozen quarantine pre-registration and the `dcf_claimcheck.py` harness. This `scan/` folder (4 Dec) is a second, independent pass. Every π claim was rechecked; the two passes agree on every value they share. The second pass adds the φ/root table, a link-by-link status for Gary's chains, and the 61 = prime(18) correction. Where the two quarantine plans differ, the frozen pre-registration governs.
+
 | file | what it is |
 |---|---|
 | `01_Leads_Mathematics.md` | M-1 … M-19, ranked |
@@ -28,7 +30,7 @@ These were combined with the repository state after L3997.
 **New in this scan:**
 - 1231 in π at 9450;
 - 2710 in π at 7374;
-- 9697 absent from π's first 17 000 digits;
+- 9697 first in π at 34132 (rechecked);
 - correction: 61 = prime(18), not prime(19);
 - the Grok arithmetic pilot passed 20/20.
 

@@ -43,7 +43,7 @@ Every π claim found in the project docs was recomputed on 4 Dec 2026 with the p
 | 3829 | 8643 | [V] | D(1234) |
 | 1231 | 9450 | [V] new | |
 | 1234 | 13807 | [V] | needs more than 10 000 digits (20 000 dps used) |
-| 9697 | not in the first 17 000 digits | [V] new | |
+| 9697 | **34132** | [V] | checked at 40 000 dps; first found by the 3 Dec pass (`plans/L4001`) |
 
 ## 3. Digit sums and spans (Convention A): all recomputed
 | claim | value | status |
@@ -109,7 +109,7 @@ The closed loop is unique among 4465 prime pairs below 500. But conditional on t
 ## Summary
 - All 22 π positions, 11 π digit-sum facts and 11 φ/root facts in the project recompute correctly today.
 - Two corrections stand: 1170 starts at 94 (sum 382, not 390), and "between the 5s" means "excluding the 5s".
-- New facts: 1231 at 9450, 2710 at 7374, and 9697 absent from the first 17 000 digits.
+- New facts: 1231 at 9450, 2710 at 7374, and 9697 first at 34132 (agreeing with the 3 Dec pass).
 - The statistics are settled: π digit positions are at the null. The proved π content is unit-free (Chudnovsky/163, 9801, Machin, φ = 2cos π/5, class-number formulas).
 
 ## Potential leads for future research

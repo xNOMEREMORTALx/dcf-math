@@ -9,6 +9,17 @@
 
 ---
 
+> **Governing document.** The backlog is already pre-registered in `preregistrations/PREREGISTERED_L4001_quarantine.txt`, frozen on 3 Dec 2026 and hashed in LEDGER.md. That file sets hypotheses Q1–Q5, the class letters A–G and the release rule. **It takes precedence over this file wherever they differ.** The harness is `quarantine/dcf_claimcheck.py`.
+>
+> The type letters in §3 below are a working sketch. When rows are scored, map them onto the frozen classes:
+> - frozen A = this file's D;
+> - frozen B = this file's A + B + C;
+> - frozen D = this file's E;
+> - frozen E = this file's F;
+> - frozen G = this file's G.
+>
+> The 20-claim pilot in §2 was run after that freeze but was **not** pre-registered. Like the 29-claim pilot in `plans/L4001/`, it is **development data only** and is excluded from the Q1–Q5 tests.
+
 ## 1. Inventory (what is in quarantine now)
 | document | size | position-type phrases | p-value / σ phrases | "verified / ran / sandbox" tells | first-occurrence phrases |
 |---|---|---|---|---|---|
