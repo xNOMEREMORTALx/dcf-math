@@ -1,0 +1,22 @@
+line   192 | '44' at 19 in 1/49                         | claimed 19               | found 19                             | PASS
+line  2335 | 1/127 period                               | claimed 42               | found 42                             | PASS
+line  2335 | 1/127 digit sum                            | claimed 189              | found 189                            | PASS
+line  2335 | '937' at 40 in 1/127                       | claimed 40               | found 40                             | PASS
+line  2335 | '401' at 6 in 1/127                        | claimed 6                | found 6                              | PASS
+line  2335 | '314' at 14 in 1/127                       | claimed 14               | found 14                             | PASS
+line  2335 | 5s of 1/127 at 9,27,32,37                  | claimed [9, 27, 32, 37]  | found [9, 27, 32, 37]                | PASS
+line  2337 | 1/71 period                                | claimed 35               | found 35                             | PASS
+line  2337 | 1/71 digit sum                             | claimed 126              | found 126                            | PASS
+line  2337 | 5s of 1/71 at 7,14,16,25                   | claimed [7, 14, 16, 25]  | found [7, 14, 16, 25]                | PASS
+line  4337 | '126' first at 19 in 1/71                  | claimed 19               | found 19                             | PASS
+line  2340 | 1/133 period                               | claimed 18               | found 18                             | PASS
+line  2340 | 1/133 digit sum                            | claimed 81               | found 81                             | PASS
+line  2341 | 1/9697 digit sum                           | claimed 43632            | found 43632                          | PASS
+line  2341 | '937' at 916 in 1/9697                     | claimed 916              | found 916                            | PASS
+line  2342 | 1/937 digit sum                            | claimed 4212             | found 4212                           | PASS
+line  2342 | '937' at 528 in 1/937                      | claimed 528              | found 528                            | PASS
+line  4392 | 1/563 period                               | claimed 281              | found 281                            | PASS
+line  4396 | '12611' at 156 (0-based) in 1/563 -> 157   | claimed 157              | found 157                            | PASS
+line  5330 | 1/229 digit sum                            | claimed 1026             | found 1026                           | PASS
+
+PASS 20/20

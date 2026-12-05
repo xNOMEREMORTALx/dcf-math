@@ -1,0 +1,44 @@
+pi      401       claimed 1197   found   1197 OK
+pi      2701      claimed 165    found    165 OK
+pi      1234      claimed 13807  found  13807 OK
+pi      197       claimed 37     found     37 OK
+pi      1170      claimed 94     found     94 OK
+pi      8240128   claimed 1195   found   1195 OK
+pi      999999    claimed 762    found    762 OK
+pi      31        claimed 137    found    137 OK
+pi      79        claimed 13     found     13 OK
+pi      23        claimed 16     found     16 OK
+pi      137       claimed 859    found    859 OK
+pi      47        claimed 119    found    119 OK
+pi      101       claimed 852    found    852 OK
+pi      1197      claimed 2904   found   2904 OK
+pi      3817      claimed 1150   found   1150 OK
+pi      3829      claimed 8643   found   8643 OK
+pi      73        claimed 299    found    299 OK
+pi      82        claimed 52     found     52 OK
+pi      89        claimed 11     found     11 OK
+pi      1231      claimed None   found   9450 --
+pi      2710      claimed None   found   7374 --
+pi      9697      claimed None   found      0 --
+phi     401       claimed 1314   found   1314 OK
+phi     31        claimed 137    found    137 OK
+phi     79        claimed 44     found     44 OK
+phi     1231      claimed 2729   found   2729 OK
+phi     137       claimed 97     found     97 OK
+phi     531531    claimed 449    found    449 OK
+sqrt3   1234      claimed 203    found    203 OK
+sqrt3   1531234   claimed 200    found    200 OK
+sqrt17  1231      claimed 1      found      1 OK
+sum first 17 82
+sum first 611 2701
+sum 612-628 82
+stride19 19..1197 299 63
+stride20 18..1198 299
+stride21 2..1199 248
+digits at 474,1234,2701,1170,1202 [5, 5, 5, 5, 5]
+sum 1170..1202 incl 127
+sum to 165 737
+leading-3 first 52 sum 252 5s count 6
+5s near 401: [1154, 1169, 1170, 1202, 1210]
+phi digits 1310,1318,297 5 5 5
+5-to-5 inclusive spans summing 127 in 2000 digits: 1
