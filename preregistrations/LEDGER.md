@@ -424,3 +424,6 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | rounds/dcf_grade_L4001.py | `ffabf1f59b725d7c2fc007cc8c6e6c6daa680bb87330477fe7668136a9646fd5` |
 | preregistrations/PREREGISTERED_L4005_tcell_36h.txt | `c31e7525170c299fd1b3e2412c44b6d0aac559b9dd528fb30434a3af5bed1106` |
 | preregistrations/PREREGISTERED_L4009_huvec_hic.txt | `dffdfe1d2232067d866efc72efe0095268e11b43ee2668d2e68e65ffaa32bedd` |
+| preregistrations/PREREGISTERED_L4153_period_triangular_41_48.txt | `b9c6addc2a76cfb70d3ffbc51902105681faf4c30c54a9785a8bad7b3eda267a` |
+| rounds/dcf_pertri_L4153.py | `87a9c0f070ec7dcdfdc13cbb03df986fb74a887929a2c5fb54713160cd6d4f9e` |
+| rounds/dcf_grade_L4153.py | `57cd133ec023f3dac57d5beb260216543262028bb3eaec96aa9f344085b3f25b` |
