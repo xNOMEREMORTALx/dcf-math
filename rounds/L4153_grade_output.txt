@@ -1,0 +1,19 @@
+G0 gate: |D24|=1756 tri24=[2701, 37401, 862641] smallest16=153 -> PASS
+G1 gate: brute force vs divisor enumeration -> PASS
+
+T1 pooled n=41..48: O=10 E=5.948 95% interval [2,11] O/E=1.681 -> PASS
+
+T2 per period (Bonferroni floor 0.01/8 = 0.00125):
+  n=41 |D|=      45 O=  0 E=   0.1210 P(X>=O)=1.0000
+  n=42 |D|=   48807 O=  4 E=   3.5845 P(X>=O)=0.4815
+  n=43 |D|=      45 O=  0 E=   0.0651 P(X>=O)=1.0000
+  n=44 |D|=    4314 O=  1 E=   0.2876 P(X>=O)=0.2500
+  n=45 |D|=    1140 O=  1 E=   0.0469 P(X>=O)=0.0458
+  n=46 |D|=     183 O=  0 E=   0.3785 P(X>=O)=1.0000
+  n=47 |D|=       9 O=  0 E=   0.0001 P(X>=O)=1.0000
+  n=48 |D|=   14192 O=  4 E=   1.4644 P(X>=O)=0.0613
+T2 -> PASS
+
+T3 periods with >=1 triangular: M=4, expected 2.529, 95% interval [1,4] -> PASS
+
+RESULT L4153: 3 of 3 pass
