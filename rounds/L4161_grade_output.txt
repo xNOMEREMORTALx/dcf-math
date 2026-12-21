@@ -1,0 +1,7 @@
+PASS  C1 six-residue criterion = TORUS: disagreements = 0 over 251990 pairs
+PASS  C2 f(n) = N(n)/2 - phi(n): violations = 0 []
+PASS  C3 primes: f(p) = (p-1)(p-5)/2: mismatching primes = []
+FAIL  C4 the 13 predicted values: mismatches = {61: 1680}
+PASS  C5 framework primes are not special: exceptions = []
+PASS  C6 chi != 0 share falls below 0.038595: share = 0.016231
+TOTAL 5 of 6

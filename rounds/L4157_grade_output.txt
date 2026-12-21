@@ -1,0 +1,7 @@
+PASS  T2-1 12-TET reproduces: V=12 E=36 F=24 chi=0 deg6=1 edge2=1 graphtri=28 nonface=4
+PASS  T2-2 REGULAR implies TORUS: REGULAR-but-not-TORUS = 0
+FAIL  T2-3 converse fails: TORUS-but-not-REGULAR = 0
+FAIL  T2-4 chi != 0 in >= 5%: share chi != 0 = 0.0386
+PASS  T2-5 torus for every n in 7..60: n with no torus = 0
+FAIL  T2-6 degree 6 not sufficient: connected+6-regular but not torus = 0
+TOTAL 3 of 6
