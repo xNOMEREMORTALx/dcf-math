@@ -1,0 +1,43 @@
+DCF L4157 - [T2] Generalised n-TET Tonnetz: which (n; a, b) close into a torus, which degenerate.
+Gary NOMEREMORTAL Mason - Digital Cosmos Framework - frozen 2026-12-21 BEFORE any computation.
+Origin: DCF_Tonnetz_integration_20261220.md v2, lead T2 ("the one item here that could yield a small new result").
+No downloads. Pure integer computation. Nothing physical or biological is claimed.
+
+DEFINITIONS (fixed here, used verbatim by the harness)
+ For n >= 3 and generators 1 <= a <= b <= n-1, put c = (a+b) mod n.
+ V = Z/n, so |V| = n.
+ E = the set of undirected pairs {x, x+g} for all x in Z/n and all g in {a, b, c} with g != 0 mod n (loops dropped, duplicates merged).
+ F = the set of distinct 3-element vertex sets among the 2n candidate triangles
+     U_x = {x, x+a, x+c} and D_x = {x, x+b, x+c}, x in Z/n, keeping only those with 3 distinct vertices.
+ chi = |V| - |E| + |F|.
+ A pair (n; a, b) is called TORUS iff all four hold:
+   (i) the graph (V, E) is connected;
+   (ii) every vertex has degree 6;
+   (iii) every edge lies in exactly 2 faces of F;
+   (iv) chi = 0.
+ A pair is called REGULAR iff all five hold:
+   (R1) a, b, c are pairwise distinct and all nonzero mod n;
+   (R2) none of a, b, c equals n/2 (i.e. 2g != 0 mod n for each);
+   (R3) gcd(a, b, n) = 1;
+   (R4) all 2n candidate triangles are non-degenerate (3 distinct vertices);
+   (R5) the 2n candidate triangles are pairwise distinct as vertex sets, so |F| = 2n.
+ Scan range: 3 <= n <= 60, all 1 <= a <= b <= n-1. Exact integer arithmetic only.
+
+PREDICTIONS (pass/fail rules fixed now)
+ T2-1 The 12-TET Tonnetz reproduces: (n,a,b) = (12,3,4) gives |V|=12, |E|=36, |F|=24, chi=0, every degree 6,
+      every edge in exactly 2 faces, and exactly 4 non-face graph triangles. PASS iff every part matches.
+ T2-2 REGULAR implies TORUS: every REGULAR pair in the scan range is TORUS. PASS iff the count of
+      REGULAR-but-not-TORUS pairs is 0.
+ T2-3 The converse fails: at least one TORUS pair in the range is NOT REGULAR. PASS iff that count >= 1.
+ T2-4 chi is not always 0: at least 5% of all scanned pairs have chi != 0. PASS iff the share of chi != 0 is >= 0.05.
+ T2-5 Torus pairs exist for every n in 7..60. PASS iff the number of n in 7..60 with no TORUS pair is 0.
+ T2-6 Degree 6 is not sufficient: at least one pair in the range is connected and 6-regular but NOT TORUS.
+      PASS iff that count >= 1.
+ Honest statement of expectation, recorded before running: I expect T2-1, T2-2 and T2-5 to pass by the counting
+ argument |E| = 3n, |F| = 2n => chi = n - 3n + 2n = 0; T2-3 and T2-6 I rate near even; T2-4 I rate likely to pass
+ only if degenerate (small-n, 2g=0, repeated-triangle) cases are common enough, which I have not counted.
+
+GRADING
+ Harness dcf_tonnetz_L4157.py writes the raw table; grader dcf_grade_L4157.py reads only that raw file.
+ Raw output is committed before grading. Failures stand. Development/exploration beyond these six predictions is
+ reported separately and is NOT graded.

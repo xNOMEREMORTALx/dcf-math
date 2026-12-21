@@ -427,3 +427,6 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | preregistrations/PREREGISTERED_L4153_period_triangular_41_48.txt | `b9c6addc2a76cfb70d3ffbc51902105681faf4c30c54a9785a8bad7b3eda267a` |
 | rounds/dcf_pertri_L4153.py | `87a9c0f070ec7dcdfdc13cbb03df986fb74a887929a2c5fb54713160cd6d4f9e` |
 | rounds/dcf_grade_L4153.py | `57cd133ec023f3dac57d5beb260216543262028bb3eaec96aa9f344085b3f25b` |
+| preregistrations/PREREGISTERED_L4157_generalised_tonnetz.txt | `8bd7fe159bdd876d4784e6aafb5cc9751cfcb687fb39c7f9047e7f81a03ed426` |
+| rounds/dcf_tonnetz_L4157.py | `cff05d3b1e966fc0e45afac8865b24154ac77e6029baf227128173d123b2264b` |
+| rounds/dcf_grade_L4157.py | `0e2aebfdc10cd40abdfab397db168331d67588530ab5ae22d483347591eccce1` |
