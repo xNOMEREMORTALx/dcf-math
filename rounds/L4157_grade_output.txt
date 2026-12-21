@@ -1,0 +1,23 @@
+G0 gate: |D24|=1756 tri24=[2701, 37401, 862641] smallest16=153 v1E41-48=5.9481 v2E25-48=16.4801 -> PASS
+G1 gate: brute force vs divisor enumeration -> PASS
+
+P1 pooled n=49..56 under v2: O=1 E2=1.497 95% interval [0,4] -> PASS
+
+P2 per period under v2 (Bonferroni floor 0.00125):
+  n=49 |D|=      36 O=  0 E1=   0.0000 E2=   0.0000 P(X>=O|E2)=1.0000
+  n=50 |D|=    2940 O=  0 E1=   0.1479 E2=   0.2052 P(X>=O|E2)=1.0000
+  n=51 |D|=     495 O=  0 E1=   0.0494 E2=   0.0685 P(X>=O|E2)=1.0000
+  n=52 |D|=    1338 O=  0 E1=   0.1325 E2=   0.2191 P(X>=O|E2)=1.0000
+  n=53 |D|=      45 O=  0 E1=   0.0825 E2=   0.1402 P(X>=O|E2)=1.0000
+  n=54 |D|=   11572 O=  1 E1=   0.5420 E2=   0.5128 P(X>=O|E2)=0.4012
+  n=55 |D|=     747 O=  0 E1=   0.0348 E2=   0.0456 P(X>=O|E2)=1.0000
+  n=56 |D|=   11484 O=  0 E1=   0.1474 E2=   0.3055 P(X>=O|E2)=1.0000
+P2 -> PASS
+
+P3 v2 beats v1: |ln(O/E2)|=0.4033 vs |ln(O/E1)|=0.1280 (O/E2=0.668, O/E1=0.880) -> FAIL
+
+P4 periods with >=1 triangular: M=1, expected 1.288, 95% interval [0,3] -> PASS
+
+Descriptive (not graded) n=2..56: O=36 E1=24.03 (O/E1 1.498) E2=33.57 (O/E2 1.072)
+
+RESULT L4157: 3 of 4 pass
