@@ -1,0 +1,31 @@
+DCF L4165 - [T2-count] A closed form for the number of generalised-Tonnetz tori, tested blind on n = 126..400.
+Gary NOMEREMORTAL Mason - Digital Cosmos Framework - frozen 2026-12-21 BEFORE computing anything for n >= 126.
+
+DEFINITIONS: exactly those of PREREGISTERED_L4157_generalised_tonnetz.txt (TORUS = connected, every vertex degree 6,
+ at least one edge, every edge on exactly 2 distinct triangles, chi = 0). f(n) = number of TORUS pairs (n; a, b),
+ 1 <= a <= b <= n-1. J2 = Jordan totient J2(n) = n^2 prod_{p|n}(1 - 1/p^2); phi = Euler totient.
+
+THE CLOSED FORM (derived by proof in the L4165 report from the six-residue criterion; checked against all of n = 7..120,
+ which is DEVELOPMENT data):
+   f(n) = ( J2(n) - c(n) * phi(n) ) / 2   for n >= 7,  with c(n) = 6 if n is odd, 12 if n = 2 mod 4, 9 if 4 | n.
+   For a prime p >= 7 this is (p-1)(p-5)/2.
+
+DISCLOSURE: while timing the new C harness, I ran n = 121..125 and saw only the aggregate totals line
+ (pairs 37520, torus 31320, chi_nonzero 368, share 0.009808, disagreements 0). Those five n are therefore DEVELOPMENT and
+ are excluded: the blind range starts at 126. Nothing for n >= 126 has been computed.
+
+HARNESS: dcf_tonnetz_L4165.c (independent C re-implementation; full construction of edges and distinct triangles per pair).
+ Development check: it reproduces the L4157 and L4161 Python totals exactly (35,989 / 26,400 / 1,389 and 251,990 /
+ 198,984 / 4,090, 0 disagreements). Prediction values come from dcf_tonnetz_formula_L4165.py, never from the harness.
+
+PREDICTIONS (graded on 126 <= n <= 400 only)
+ K1 f(n) = (J2(n) - c(n) phi(n))/2 for every n in 126..400. PASS iff 0 violations (275 values of n).
+ K2 The six-residue criterion (gcd(a,b,n) = 1 and +-a, +-b, +-(a+b) nonzero and pairwise distinct) agrees with TORUS on
+    every pair. PASS iff 0 disagreements.
+ K3 The share of pairs with chi != 0 over 126..400 lies in [0.0025, 0.0065]. (Model fitted on 3..60 and 61..120 only:
+    share ~ (mean n)^-1.145, prediction 0.00433.) PASS iff inside the band.
+ Expectation, recorded now: K1 and K2 should pass (both are consequences of proofs; a failure would mean the proof or a
+ harness is wrong). K3 is a genuine forecast and I rate it about 70%.
+
+GRADING: dcf_grade_L4165.py reads only L4165_tool_output.txt and the formula script. Raw output is committed before
+ grading. Failures stand.
