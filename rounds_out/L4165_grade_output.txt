@@ -1,0 +1,4 @@
+K1 closed form: violations=0 [] -> PASS
+K2 criterion vs TORUS: disagreements=0 -> PASS
+K3 chi!=0 share=0.005262 in [0.0025,0.0065] -> PASS
+TOTAL 3 of 3

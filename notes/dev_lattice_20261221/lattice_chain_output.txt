@@ -1,0 +1,34 @@
+== 1. kissing numbers by enumeration
+A2 (hexagonal / Tonnetz plane): (np.float64(0.9999999999999999), 6)
+A3=D3 (FCC, gold): (np.int64(2), 12)
+D4: (np.int64(2), 24)
+E8 roots constructed: 240 norms {np.float64(2.0)}
+== 2. E8 contains A2 x E6
+roots orthogonal to an A2 pair: 72 (E6 has 72); roots in the A2 plane: 6 ; remaining: 162 = 2*3*27 = 162
+== 3. the 600-cell (120 unit icosians)
+vertices: 120 all unit: True
+closed under quaternion multiplication (every a with every 5th b, tolerance 1e-7): True
+neighbours per vertex: {np.int64(12)} edges: 720
+tetrahedral cells (4-cliques): 600
+element orders in 2I: {1: 1, 2: 1, 3: 20, 4: 30, 5: 24, 6: 20, 10: 24}
+cyclic subgroup <g> order 10
+left cosets of <g>: 12 each of size {10} ; each is a planar great decagon: True
+== 4. E8 roots = 120 icosians + 120 phi-scaled icosians (exact Q(sqrt5) arithmetic)
+exact icosians: 120
+240 vectors; norms all equal: True value 3.618034 = 1+phi^2 = 3.618034
+inner products take values: [np.float64(-2.0), np.float64(-1.0), np.float64(0.0), np.float64(1.0), np.float64(2.0)]
+closed under reflections (sampled), hence a simply-laced root system of rank 8 with 240 roots = E8: True
+projection to first 4 coords: 120 unit vectors (600-cell) and 120 of length phi: Counter({np.float64(1.0): 120, np.float64(1.618): 120})
+== 5. crystallographic restriction: n-fold rotation of a lattice needs 2cos(2pi/n) an integer
+[1, 2, 3, 4, 6] (5-fold, 8-fold, 10-fold, 12-fold are excluded: quasicrystals only)
+== 6. moonshine arithmetic (power series, exact integers)
+E4 = [1, 240, 2160, 6720, 17520]   (240 = number of E8 roots; the E8 theta series is E4)
+j(q)*q = [1, 744, 196884, 21493760, 864299970, 20245856256] -> j = q^-1 + 744 + 196884 q + 21493760 q^2 + 864299970 q^3 + ...
+196884 = 1 + 196883 : True ; 21493760 = 1+196883+21296876 : True (21296876 = dim of the 3rd Monster irrep, quoted from general knowledge)
+Leech theta = E4^3 - 720 Delta = [1, 0, 196560, 16773120]  -> 196560 minimal vectors: True
+E8 level-1 character E4/prod(1-q^n)^8 = [1, 248, 4124, 34752, 213126] -> 248 = 240 roots + 8 Cartan: True
+its cube equals j*q: True
+== 7. the two 24s: triads (Tonnetz T/I group) versus the 24-element binary tetrahedral group
+T/I group order 24 ; stabiliser of one triad has size 1 (1 = simply transitive on the 24 triads); involutions: 13
+binary tetrahedral group 2T (the 24 Hurwitz units): 24 elements; involutions: 1
+=> the 24 triads and the 24-cell vertices are NOT the same structure (13 involutions versus 1): a numerical coincidence.

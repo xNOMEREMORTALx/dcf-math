@@ -1,0 +1,8 @@
+vertices 60
+edge length 2.0 ; shell counts: [90, 60, 120, 60, 120]
+V,E,F 60 90 32 ; p5+p6=F and 5p5+6p6=2E give p5 = 12 , p6 = 20
+expected from group theory: 6 zero modes, 174 vibrational, 46 distinct, multiplicities {1:3, 3:16, 4:12, 5:15}
+[1, 0.2, 0.05] (6, 174, 46, {1: 3, 3: 16, 4: 12, 5: 15})
+[1, 0.3, 0.1, 0.02] (6, 174, 46, {1: 3, 3: 16, 4: 12, 5: 15})
+[np.float64(0.522), np.float64(0.951), np.float64(0.161), np.float64(0.95)] (6, 174, 46, {1: 3, 3: 16, 4: 12, 5: 15})
+[np.float64(0.326), np.float64(0.435), np.float64(0.831), np.float64(0.421)] (6, 174, 46, {1: 3, 3: 16, 4: 12, 5: 15})
