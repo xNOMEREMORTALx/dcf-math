@@ -68,6 +68,10 @@
 | Cryptochrome score cut as the marker | replaced by the family rule (L3809) |
 | Magnetosome genes in animals | ordinary families (L3789, L3793) |
 | Earlier closed list (pre-L3173) | iron predicts Sec within anaerobes; SECIS hairpin filter; "long 3′ UTR → brain"; *E. coli* promoters label-free; helical-harmonic gene lengths; 13/37; p53/SOD1 numerology; Kozak −3 rule (L3313); 9-letter voltage-sensor rhythm beyond the sensor (L3453) |
+| Tonnetz lead T1 (star/hex primes special in the Tonnetz) | pre-registered null: framework primes obey the same formula as every other prime (L4161 C5) |
+| Tonnetz lead T2 (which n-TET Tonnetzes are tori) | closed with the six-residue criterion, [V] to n ≤ 120 (L4157 3/6, L4161 5/6); L4165 closed-form test frozen, raw output committed, grade pending |
+| Tonnetz lead T3 (the two 24s) | collision: 2 × 12 triads versus 8 × 3 from Legendre symbols (definitional) |
+| Tonnetz lead T5 (Tonnetz torus to physics, spectroscopy, biology) | do not pursue: the torus is a fact about ℤ/12, a tuning convention |
 
 ## 4. Data to re-download (not in the repositories)
 **Annotation:** GENCODE v49 GTF (`gencode.v49.annotation.gtf.gz`).

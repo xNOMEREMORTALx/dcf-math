@@ -47,6 +47,13 @@
   - 1: with probability 1/2^(s−1);
   - overall density 1/3.
 - **Observation [B at 80%]:** a star prime S_n ≡ 13 (mod 24) first divides a grid side at index H_n in 77 of 80 cases below 10⁶.
+- **Tonnetz reading of A2 (21 Dec 2026; interpretation, not new mathematics; `notes/DCF_Tonnetz_integration_20261220_v2.md`):**
+  - H_n counts the points within n − 1 steps of a point of the planar (unwrapped) Tonnetz lattice: 1, 7, 19, 37, 61, 91, 127 for r = 0…6 [V]. S_n is the hexagram-shaped region. These are lattice positions, not the 12 pitch classes of the torus.
+  - **S_n = 1 + 12·T_{n−1} = H_n + 6·T_{n−1} [P]**; for n = 5, 121 = 61 + 6·10 (hexagonal core 61, six triangular points of 10).
+  - The 11 × 11 grid is not a Tonnetz region (a square array is not a patch of a triangular lattice). It has the same 121 cells as the star S₅ because 121 is a square star number, the Pell coincidence above.
+  - The 12-note Tonnetz is a torus: V = 12, E = 36, F = 24 (12 major + 12 minor triads), χ = 0 [V]. The 28 graph triangles include 4 augmented triads that bound no face. The two hexagrams are whole-tone scales.
+  - The Tonnetz 24 (2 × 12 triads) and the mod-24 table above (8 × 3, from the Legendre symbols) are a **collision, not a link**.
+  - Generalised (n; a, b) tori: the six-residue criterion and the count N(n)/2 − φ(n) are in `rounds/L4157_L4161_report.md` ([V] to n ≤ 120; a literature check comes before any novelty claim). 12-TET is a human tuning convention, so no route runs from this torus to physics or biology.
 
 ## A3. Reciprocals 1/q
 - **Period [P]:** the period of 1/q is ord_q(10). The period of 1/(pq) is the lcm of the two periods.
