@@ -1,0 +1,46 @@
+PRE-REGISTRATION L4157: does the "all-primes" density null (null v2) explain the 1.5x triangular excess seen in L4001/L4153?
+Blind test on reciprocal periods n = 49..56 (never enumerated in DCF).
+Gary NOMEREMORTAL Mason, Digital Cosmos Framework. Frozen 21 December 2026, before any D_n for n = 49..56 was enumerated or counted.
+(Only a factorisation-speed check of 10^n - 1, n = 49..56, was run first; it printed timings only: no factors, counts, sets or E values.)
+Script rounds/dcf_pertri_L4157.py; grader rounds/dcf_grade_L4157.py. Round number: next free after the ledgers' last entries
+(dcf-math L4153, dcf-genefinder L4149).
+
+Background (development, not graded, 21 Dec 2026, on SEEN data n = 2..48):
+  Null v1 (L4001/L4153) gives O/E = 1.49 (n=2..24), 1.44 (25..40), 1.68 (41..48); 35 observed vs 22.89 expected over n = 2..48.
+  v1 corrects only primes 3,5,7,11,13. For every odd prime p, P(p | T_k) = 2/p versus 1/p for a random integer, so each prime
+  factor of d doubles the chance d is triangular; D_n is built from primes such as 37, 41, 73, 101, 137, 271 that v1 ignores.
+  Null v2 (below) gave O/E = 1.09 (2..24), 0.95 (25..40), 1.24 (41..48), 1.09 overall. Two other variants were tried and dropped:
+  divisibility correction to p <= 100 / 1000 (no stable calibration) and the same null with sieve scale y = d (O/E 1.94);
+  residue-class nulls (Legendre symbols of 8d+1) were rejected as circular (for a triangular d every symbol is +1).
+  Null v2 was chosen after looking, so this round is its first fair test.
+
+Population and test (unchanged from L4001/L4153):
+  D_n = { d > 1 : d | 10^n - 1, ord_d(10) = n }; d triangular iff 8d+1 is a perfect square.
+Null v1 (unchanged): w1(d) = (1/sqrt(2d)) * prod_{p in {3,5,7,11,13}} r_p(d), r_p(d) = 2 if p|d else r(p), r(p) = (1-2/p)/(1-1/p).
+Null v2 (frozen): w2(d) = (1/sqrt(2d)) * prod_{p | d} [2 / r(p)] * prod_{3 <= p <= y} r(p),  y = sqrt(2d).
+  The last product is exact over primes below 10^6 and continued by Mertens' approximation, times ln(10^6)/ln(y), for y > 10^6.
+  E1_n = sum w1, E2_n = sum w2 over D_n.
+
+Gates (round is void if any fails):
+  G0 reproduce n = 24 (|D_24| = 1756, triangular {2701, 37401, 862641}), n = 16 (smallest triangular 153),
+     v1 E over n = 41..48 = 5.948 (+-0.002) and v2 E over n = 25..48 = 16.48 (+-0.01) (the development value; checks the frozen code).
+  G1 independent brute force: for every k <= 100,000 with T_k coprime to 10, ord_10(T_k) computed directly; the T_k with order in
+     49..56 must equal, period by period, the tool's triangular lists restricted to T_k <= 100000*100001/2.
+
+Predictions (4, all on n = 49..56; each pass/fail is graded):
+  P1 pooled under v2: O = sum O_n lies inside the central 95% Poisson interval of E2 = sum E2_n
+     (smallest lo with CDF >= 0.025, smallest hi with CDF >= 0.975).
+  P2 no period anomalous under v2: for every n, Poisson P(X >= O_n | E2_n) >= 0.01/8 = 0.00125.
+  P3 v2 beats v1 (the discriminating prediction): |ln(O/E2)| < |ln(O/E1)|, pooled over n = 49..56. O = 0 counts as FAIL.
+  P4 under v2: M = number of periods with >= 1 triangular member lies inside the central 95% Poisson-binomial interval with
+     p_n = 1 - exp(-E2_n) (exact convolution; same interval rule as P1).
+
+Descriptive only (not graded): triangular numbers found with index k; |D_n|, E1_n, E2_n per n; O/E1 and O/E2 pooled over n = 2..56.
+
+Fixed interpretation:
+  P1 and P3 pass -> null v2 replaces v1 as the DCF "period price tag" (phone tool, quarantine checks); the L4001/L4153 excess is
+     explained by the missing factor-2 per prime divisor, and no triangular affinity is claimed.
+  P3 fails with O near E1 -> the excess was noise or v1 was right; keep v1.
+  P1 fails with an excess under v2 -> excess persists beyond prime-divisor structure; own follow-up.
+  P1 fails with a deficit -> v2 over-corrects (method finding, not a DCF finding).
+Failures stand; no re-scoring; a parser-only grader fix is "amendment a". Development results above are not graded and never enter the record.
