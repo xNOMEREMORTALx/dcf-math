@@ -1,0 +1,37 @@
+DCF L4161 - [T2b] A characterisation of the generalised Tonnetz torus, tested blind on n = 61..120.
+Gary NOMEREMORTAL Mason - Digital Cosmos Framework - frozen 2026-12-21 BEFORE computing anything for n > 60.
+Development source: L4157 (n = 3..60, 35,989 pairs). Everything below was found on that range and is therefore
+DEVELOPMENT; this round tests it on a disjoint range. No downloads. Pure integer computation.
+
+DEFINITIONS: exactly those of PREREGISTERED_L4157_generalised_tonnetz.txt (V, E, F, chi, TORUS, REGULAR).
+ N(n) = the number of ORDERED pairs (a, b), 1 <= a, b <= n-1, satisfying R1, R2, R3 of L4157.
+ f(n) = the number of TORUS pairs (n; a, b) with 1 <= a <= b <= n-1.
+ phi = Euler's totient.
+
+THE CONJECTURED CHARACTERISATION (found on n <= 60, 0 disagreements in 35,989 pairs):
+ (n; a, b) is TORUS  <=>  gcd(a, b, n) = 1 AND the six residues +a, -a, +b, -b, +(a+b), -(a+b)
+ are nonzero mod n and pairwise distinct.
+ Mechanism: those six residues are the six edge-directions at a vertex; the excluded cases are
+ a+b = -a or a+b = -b, where two directions coincide and the link is not a hexagon.
+
+PREDICTIONS (pass/fail fixed now; graded on 61 <= n <= 120 only)
+ C1 The six-residue criterion agrees with TORUS on every pair in 61 <= n <= 120.
+    PASS iff the number of disagreements is 0.
+ C2 f(n) = N(n)/2 - phi(n) for every n in 61..120. PASS iff the number of n violating it is 0.
+ C3 For every prime p in 61..120, f(p) = (p-1)(p-5)/2. PASS iff all 13 primes match.
+ C4 The 13 prime values are predicted explicitly here:
+    61:840  67:2046  71:2310  73:2448  79:2886  83:3198  89:3696  97:4416  101:4800
+    103:4998  107:5406  109:5616  113:6048
+    PASS iff all 13 computed values equal these.
+ C5 Control against lead T1 (no special placement of framework primes). The DCF framework primes in this range
+    (61, 73, 79, 89, 101, 109, 113) obey the same formula as the other primes, with no residual.
+    PASS iff each of those 7 equals (p-1)(p-5)/2, i.e. no framework prime is an exception.
+ C6 chi is 0 for every TORUS pair and the share of pairs with chi != 0 falls as n grows: the share of pairs
+    with chi != 0 over 61..120 is strictly LESS than the share over 3..60 (0.038595, from L4157).
+    PASS iff the new share < 0.038595.
+ Honest statement of expectation, recorded now: C1-C5 I expect to pass, since the criterion was exact on
+ 35,989 development pairs and C3/C4 follow from it algebraically for primes. C6 I rate near even; it is the
+ only prediction here not implied by the criterion.
+
+GRADING: harness dcf_tonnetz_L4161.py writes the raw table; grader dcf_grade_L4161.py reads only that file.
+Raw output is committed before grading. Failures stand.

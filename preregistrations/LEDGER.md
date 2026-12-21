@@ -430,3 +430,6 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | preregistrations/PREREGISTERED_L4157_generalised_tonnetz.txt | `8bd7fe159bdd876d4784e6aafb5cc9751cfcb687fb39c7f9047e7f81a03ed426` |
 | rounds/dcf_tonnetz_L4157.py | `cff05d3b1e966fc0e45afac8865b24154ac77e6029baf227128173d123b2264b` |
 | rounds/dcf_grade_L4157.py | `0e2aebfdc10cd40abdfab397db168331d67588530ab5ae22d483347591eccce1` |
+| preregistrations/PREREGISTERED_L4161_tonnetz_criterion.txt | `34e72ce969c5ff6a727bf00edd8ead17e60191b6f83b45f58ad73f2e31abaf3b` |
+| rounds/dcf_tonnetz_L4161.py | `55bb83f63faa6fdd28225199d1ec35e3249f482a6edd2fbc34db7d96b08dea9d` |
+| rounds/dcf_grade_L4161.py | `fe48ffe5d401cde4e57efa4974cfbfa934d9a5affa53502533787596c3b928b1` |
