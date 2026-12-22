@@ -1,0 +1,20 @@
+== A. Fibonacci primes: period, full-reptend, digit sum vs 9L/2
+13 period 6 not full sum 27 9L/2 27
+89 period 44 not full sum 198 9L/2 198
+233 period 232 full sum 1044 9L/2 1044
+1597 period 133 not full sum 585 9L/2 odd
+28657 period 28656 full sum 128952 9L/2 128952
+== B. reciprocals n<=5000 (coprime to 10) containing both 1072 and 2701
+with 1072: 146 with 2701: 126 both: [1277, 1799, 1847, 2069, 2621, 2713, 2843, 2909, 3013, 3057, 3413, 3469, 3617, 3691, 3701, 3887, 4057, 4139, 4261, 4327] count 28
+== C. first palindrome-containing-5 in constants (10000 digits)
+pi first 4-palindrome with a 5 at 210 5665
+e first 4-palindrome with a 5 at 1183 8558
+phi first 4-palindrome with a 5 at 281 5445
+sqrt2 first 4-palindrome with a 5 at 175 7557
+sqrt3 first 4-palindrome with a 5 at 1095 9559
+ln2 first 4-palindrome with a 5 at 49 2552
+null: median 382, 10th pct 59, 90th pct 1275
+== D. position 67 / digit patterns in 1/89, 1/109
+89 period 44 digit 67 (cyclic): 9 1072 present: False
+109 period 108 digit 67 (cyclic): 3 1072 present: False
+== B null: expected with one string 127.6, expected with both (length-matched, independent) 21.1; observed 146 and 28
