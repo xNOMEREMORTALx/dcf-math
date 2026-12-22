@@ -1,0 +1,46 @@
+four-digit triangular numbers: 96 ; pairs sharing n+rev(n): 47
+  sum 2882 : [(1081, 'T46', 'index composite'), (1711, 'T58', 'index composite'), (2080, 'T64', 'index composite')]
+  sum 3773 : [(2701, 'T73', 'index prime'), (3160, 'T79', 'index prime')]
+  sum 5214 : [(1653, 'T57', 'index composite'), (3741, 'T86', 'index composite'), (4560, 'T95', 'index composite')]
+  sum 5544 : [(1953, 'T62', 'index composite'), (4950, 'T99', 'index composite')]
+  sum 6105 : [(4371, 'T93', 'index composite'), (5460, 'T104', 'index composite')]
+  sum 6446 : [(1225, 'T49', 'index composite'), (3403, 'T82', 'index composite')]
+  sum 7436 : [(5671, 'T106', 'index composite'), (6670, 'T115', 'index composite')]
+  sum 7557 : [(1326, 'T51', 'index composite'), (2145, 'T65', 'index composite'), (2415, 'T69', 'index composite'), (7140, 'T119', 'index composite')]
+  sum 7887 : [(1176, 'T48', 'index composite'), (6441, 'T113', 'index prime'), (7260, 'T120', 'index composite')]
+  sum 8327 : [(2485, 'T70', 'index composite'), (4753, 'T97', 'index prime'), (7750, 'T124', 'index composite')]
+  sum 8547 : [(1596, 'T56', 'index composite'), (2775, 'T74', 'index composite')]
+  sum 8778 : [(2346, 'T68', 'index composite'), (5253, 'T102', 'index composite')]
+  sum 9009 : [(4005, 'T89', 'index prime'), (8001, 'T126', 'index composite')]
+  sum 9218 : [(2926, 'T76', 'index composite'), (3655, 'T85', 'index composite'), (7381, 'T121', 'index composite')]
+  sum 9999 : [(4095, 'T90', 'index composite'), (6903, 'T117', 'index composite'), (9180, 'T135', 'index composite')]
+  sum 10109 : [(1378, 'T52', 'index composite'), (3916, 'T88', 'index composite'), (4465, 'T94', 'index composite'), (8911, 'T133', 'index composite'), (9730, 'T139', 'index prime')]
+  sum 11000 : [(2278, 'T67', 'index prime'), (4186, 'T91', 'index composite')]
+  sum 11220 : [(4656, 'T96', 'index composite'), (5565, 'T105', 'index composite')]
+  sum 12111 : [(3828, 'T87', 'index composite'), (6555, 'T114', 'index composite')]
+  sum 13002 : [(4278, 'T92', 'index composite'), (9453, 'T137', 'index prime')]
+  sum 13662 : [(6786, 'T116', 'index composite'), (7875, 'T125', 'index composite')]
+null (random four-digit numbers, same count): mean 20.98, P(null >= observed) = 0.000
+triangular numbers with prime index: 20
+pairs among prime-index ones sharing a mirror sum: 1
+null mean 0.86, P(null >= observed) = 0.586
+2701 and 3160 both in family of 3773: 3773 3773 (rev(3160)=0613=613, prime: True )
+
+== matched nulls (the first null above ignored that triangular numbers can only end in 0,1,3,5,6,8)
+null matched on last digit : mean 22.38, 95th pct 32, P(null >= 47) = 0.0003
+null matched on last two digits : mean 22.94, 95th pct 32, P(null >= 47) = 0.0003
+last digits of the 96 triangular numbers: {0: 19, 1: 19, 3: 9, 5: 20, 6: 19, 8: 10}
+
+== null matched on BOTH ends (leading two digits and last two digits resampled independently from the triangular numbers)
+mean 23.63, 95th pct 33, 99th pct 38, P(null >= 47) = 0.0002
+control sequence floor(n^2/2)+0: 97 terms, collisions 20
+control sequence floor(n^2/2)+1: 97 terms, collisions 20
+control sequence floor(n^2/2)+2: 97 terms, collisions 22
+control sequence floor(n^2/2)+3: 97 terms, collisions 22
+control sequence floor(n^2/2)+5: 97 terms, collisions 22
+control sequence floor(n^2/2)+7: 97 terms, collisions 18
+
+== explanation: triangular numbers are 0,1,3,6 mod 9, and n+rev(n) = 2n (mod 9), so mirror sums use only 4 of 9 residue classes
+triangular residues mod 9: [0, 1, 3, 6] ; mirror-sum residues mod 9 seen: [0, 2, 3, 6] ; every four-digit mirror sum is divisible by 11: True
+null matched on residue mod 9 (same frequencies): mean 50.80, 95th pct 68, 99th pct 77, P(null >= 47) = 0.6474
+3773 mod 9 = 2 (in the allowed set {0,2,3,6}: True ) and 3773 = 11 * 343 = 11 * 7^3 is forced by the mod-11 rule: 3773/11 = 343

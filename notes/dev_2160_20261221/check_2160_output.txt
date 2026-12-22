@@ -1,0 +1,31 @@
+== 1. the arithmetic
+2701-541 = 2160 ; 541 is prime number #100: True ; 2701 = 37*73: True ; 2701 = T73: True ; 3*T36+T37 = 2701
+2161 prime: True ; rev(2161) = 1612 ; sum = 3773 ; rev(2701) = 1072 ; sum = 3773
+factorisations: 2160 {2: 4, 3: 3, 5: 1} ; 2161 {2161: 1} ; 1612 {2: 2, 13: 1, 31: 1} ; 1072 {2: 4, 67: 1} ; 3773 {7: 3, 11: 1} ; 541 {541: 1} ; 540 {2: 2, 3: 3, 5: 1}
+2160^2 = 4665600 {2: 8, 3: 6, 5: 2} = 6^6 * 100: True
+== 2. why the two mirror sums agree
+for abcd (no carry): n + rev(n) = 1001(a+d) + 110(b+c). 3773 = 1001*3 + 110*7: True ; 3773 is itself a palindrome (3,7,7,3), as any carry-free n+rev(n) must be
+2161 -> 2701 moves 6 from the tens digit to the hundreds digit (b: 1->7, c: 6->0): n changes by +540 = 90*6, rev(n) by -540, so the sum cannot change
+four-digit n with n+rev(n)=3773: 24 numbers; includes 2161 and 2701: True
+  of these: prime: [2161, 2251, 2341, 2521] ; triangular: [2701, 3160]
+chance that two random four-digit numbers share the same n+rev(n): 0.0047 ; number of distinct sums: 342 ; 3773 is shared by 24 numbers (the sum with most sharers has 90)
+== 3. the framework digit count D(n) (digit positions used by 1..n)
+  D(541) = 1515  {3: 1, 5: 1, 101: 1}
+  D(756) = 2160  {2: 4, 3: 3, 5: 1}
+  D(1220) = 3773  {7: 3, 11: 1}
+  D(1612) = 5341  {7: 2, 109: 1}
+  D(2160) = 7533  {3: 5, 31: 1}
+  D(2161) = 7537  {7537: 1}
+  D(2701) = 9697  {9697: 1}
+  D(3773) = 13985  {5: 1, 2797: 1}
+exact preimages: D(756) = 2160 ; D(1220) = 3773 ; Dinv(2160) = 756 ; Dinv(2701) = None ; Dinv(3773) = 1220
+  chance that a number in the 3-digit block is an exact D value: 1/3; in the 4-digit block: 1/4 (so 2160 and 3773 are NOT unusual in being exact D values)
+== 4. 2160 in E8
+E8 lattice points by norm 0,2,4,6,...: [1, 240, 2160, 6720, 17520, 30240]  -> norm-4 shell = 2160 = 240*9; 135 classes of 16 in E8/2E8: True
+cumulative counts: [1, 241, 2401, 9121, 26641, 56881, 117361, 199921]
+perfect powers among cumulative counts (n>1): [(2401, (49, 2))]
+rough chance that at least one of the 9 cumulative counts (norm<=2 .. norm<=18) is a perfect power by luck: 0.056
+1+240 = 241 prime: True ; 2160+1 = 2161 prime: True ; 6720+1 = 6721 prime: False {11: 1, 13: 1, 47: 1}
+== 5. 2701 and 2160 together
+2701 = 2160 + 541; also 2701-2161 = 540 ; 2160/4 = 540 ; 2701 mod 2160 = 541
+25920/12 = 2160 (precession-year convention, general knowledge, not checked)
