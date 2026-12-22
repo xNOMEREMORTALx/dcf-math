@@ -1,0 +1,5 @@
+M1 shapes = psi(n) - c(n): violations=0 [] -> PASS
+M2 forbidden points = c(n): violations=0 [] -> PASS
+M3 ordered pairs = phi*(psi-c) = 2f: violations=0 [] -> PASS
+M4 3 | f(n): violations=0 [] -> PASS
+TOTAL 4 of 4
