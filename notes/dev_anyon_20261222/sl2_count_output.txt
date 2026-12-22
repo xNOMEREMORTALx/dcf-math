@@ -1,0 +1,5 @@
+n=7..54 ordered-pair fixed points of the order-3 element: none
+g never leaves the torus set: ok
+f(n) = 3*t(n) holds for 54 of 54 values of n
+t(n) = (J2(n) - c(n) phi(n))/6 : [(12, 10), (19, 42), (31, 130), (53, 416)]
+blind range 126..400: every f(n) divisible by 3: yes

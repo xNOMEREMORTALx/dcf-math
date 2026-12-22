@@ -1,0 +1,10 @@
+F^2 = I: True
+Yang-Baxter s1 s2 s1 = s2 s1 s2: False
+s1, s2 unitary: True False
+monodromy (s2^2)_{11} = -3/2 + sqrt(5)/2 + 0 i
+  numeric: -0.38196601 + 0.e-16*I    -1/phi^2 = -0.38196601    measured -0.39 +- 0.04 (Xu et al. 2024)
+quantum dimension d_tau = 1.618033989 ; measured 1.60 (Xu et al. 2024)
+YBE residual 2.355138688025663e-16
+s2 unitary residual 1.6653345369377348e-16
+monodromy (s2^2)_11 -0.38196601125010554  -1/phi^2 -0.38196601125010515
+pentagon holonomies commute? False
