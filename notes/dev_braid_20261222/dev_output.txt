@@ -1,0 +1,23 @@
+1. EULER DEFECT
+   C60: V-E+F = 2 ; faces 12 pentagons + 20 hexagons = 32
+   12-TET Tonnetz: V-E+F = 0
+   trivalent map with only 5- and 6-gons: p5 = 6*chi  -> 12 on the sphere, 0 on the torus
+
+2. DUAL OF A TORUS TONNETZ = ALL-HEXAGON (TOROIDAL FULLERENE) MAP, and sublattice counts
+   n  2n_atoms  f(n)  distinct_torus_sublattices  sigma(n)=all_index_n  J2/phi=cyclic_quotient
+     7     14      6        2            8            8
+     8     16      6        3           15           12
+     9     18     18        6           13           12
+    12     24     30       15           28           24
+    18     36     72       24           39           36
+    24     48    156       39           60           48
+    30     60    240       60           72           72
+    36     72    378       63           91           72
+    60    120   1080      135          168          144
+
+3. FIBONACCI ANYONS: MODULAR DATA AND THE BRAID GROUP B3
+   S unitary: True  S^2 = C: True
+   (ST)^3 = S^2 with c = 14/5: True
+   quantum dimensions: [1.       1.618034]  total dim: 1.902113
+   B3 -> SL(2,Z): braid relation: True  (s1 s2)^3 = -I: True
+   Fibonacci B3 braid relation: True  monodromy (B2^2)[0,0] = -0.382  theory -1/phi^2 = -0.382
