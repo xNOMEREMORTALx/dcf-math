@@ -1,0 +1,28 @@
+== 1. 1/233
+233 prime: True = Fibonacci F13: True ; period 232 (full reptend, 232 = 233-1): True
+digit sum of one period: 1044 ; Midy value 9*L/2 = 1044 -> forced for a full-reptend prime, not special to 233
+Midy check (digit i + digit i+116 = 9 for all i): True
+first 40 digits: 0042918454935622317596566523605150214592
+  1072: positions (1-based, cyclic) [67]
+  2701: positions (1-based, cyclic) []
+  3773: positions (1-based, cyclic) []
+  2160: positions (1-based, cyclic) []
+  2161: positions (1-based, cyclic) []
+  1612: positions (1-based, cyclic) []
+  8927: positions (1-based, cyclic) [183]
+first 1072 starts at digit 67 ; its 9-complement 8927 should sit 116 digits later at 183 : 8927
+digit sum of digits 1..p+3: 295 ; digit sum from p to end: 759
+== 2. is 233 the first denominator whose reciprocal contains 1072?
+smallest n with 1072 in the decimal expansion of 1/n: 233
+== 3. prime reciprocals containing 1072 vs expectation
+occurrences of 1072 over all primes 7..3000: observed 38 expected 36.8 ; primes with at least one: [233, 317, 373, 401, 541, 569, 727, 811, 839, 1063, 1091, 1193]
+== 4. pi
+5665 first at decimal positions 210 to 213 ; digits 210-213 = 5665
+first palindromic four-digit strings in pi's decimals: [(43, '3993'), (78, '8998'), (181, '6446'), (210, '5665'), (308, '0660'), (762, '9999'), (763, '9999'), (764, '9999')]
+first palindromic length 3 : [(1, '141'), (8, '535'), (12, '979')]
+first palindromic length 5 : [(19, '46264'), (111, '32823'), (246, '19091')]
+first palindromic length 6 : [(762, '999999'), (1951, '467764'), (2825, '874478')]
+  1072 first at 8419;  2701 first at 165;  3773 first at 3805;  2160 first at 6986;  2161 first at 6796;  1612 first at 0;  401 first at 1197;  1201 first at 243;
+palindromic 4-digit windows in first 10000 decimals: 104; expected 99 (each window is a palindrome with probability 1/100)
+random digit string: first 4-digit palindrome at position median 70, 90th pct 230; P(first <= 210) = 0.881; P(first == 210) = 0.0009
+5665 =  {5: 1, 11: 1, 103: 1} ; 5665 mod 9 = 4 ; 1044 = {2: 2, 3: 2, 29: 1} ; 5665+... ; 5665-2701 = 2964 ; 5665/1044 = 5.4262

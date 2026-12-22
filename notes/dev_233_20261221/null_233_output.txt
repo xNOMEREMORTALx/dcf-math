@@ -1,0 +1,2 @@
+total digits examined in one period of 1/n for n=2..233: 6469 ; expected 1072 hits if random: 0.65 ; P(at least one) ~ 0.48
+so a first hit near n=233 is typical, not special.
