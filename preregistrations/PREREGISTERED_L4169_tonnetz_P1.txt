@@ -1,0 +1,32 @@
+DCF L4169 - [B1 shape count] Tonnetz tori as points of the projective line P^1(Z/n).
+Gary NOMEREMORTAL Mason - Digital Cosmos Framework - frozen 2026-12-22 BEFORE computing anything for n >= 401.
+
+BACKGROUND. L4165 counted TORUS generator pairs: f(n) = (J2(n) - c(n) phi(n))/2, c = 6 (n odd), 12 (n = 2 mod 4),
+9 (4 | n); blind 3 of 3 on n = 126..400. Two development notes of 21-22 Dec asked for the number of distinct torus
+SHAPES (lead [B1]), observed as 2, 3, 6, 15, 24, 39, 60, 63, 135 for n = 7, 8, 9, 12, 18, 24, 30, 36, 60.
+
+THE CLAIM BEING TESTED (derived in the L4169 note, from the L4165 criterion):
+ A pair (a,b) determines the sublattice L(a,b) = {(x,y) in Z^2 : ax + by = 0 mod n}; L depends only on the point
+ (a:b) of the projective line P^1(Z/n), because unit scaling fixes it and acts freely on primitive pairs. So:
+   torus shapes = points of P^1(Z/n) that satisfy the six-residue criterion
+   count: psi(n) - c(n), where psi is the Dedekind psi function psi(n) = n prod_{p|n} (1 + 1/p) = |P^1(Z/n)|,
+   and c(n) is the SAME 6 / 12 / 9 as in L4165: the number of FORBIDDEN points of P^1(Z/n).
+ Development data: all of n <= 400 (n = 7..12, 30, 60 enumerated this session; 395..400 seen while timing).
+
+HARNESS: dcf_p1_L4169.c. It enumerates the points of P^1(Z/n) by orbit marking - scanning primitive pairs and
+marking each unit orbit once - and applies the six-residue criterion to one representative per point. It uses no
+formula: psi, phi and c appear only in the grader.
+
+BLIND RANGE: n = 401..1200 (800 values of n). Nothing in that range has been computed.
+
+PREDICTIONS (all graded on 401..1200 only; each PASSES iff it has 0 violations)
+ M1 torus_points(n) = psi(n) - c(n).
+ M2 nontorus_points(n) = c(n) exactly, i.e. the forbidden set of P^1(Z/n) has exactly 6 / 12 / 9 points.
+ M3 ordered_torus_pairs(n) = phi(n) * (psi(n) - c(n)) = 2 * f(n), with f the L4165 closed form.
+ M4 f(n) is divisible by 3 for every n in the range (equivalently the chord-type count t(n) = f(n)/3 is an
+    integer), the free order-3 SL(2,Z) action that the 22 Dec note verified only for n <= 60 and in 126..400.
+ Expectation recorded now: M1-M3 follow from the derivation, so a failure would mean the derivation or the harness
+ is wrong. M4 is a genuine forecast and I rate it about 85%.
+
+GRADING: dcf_grade_L4169.py reads only the raw harness output; psi, phi, c and f are recomputed inside it.
+Raw output is committed before grading. Failures stand.
