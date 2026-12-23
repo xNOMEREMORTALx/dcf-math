@@ -1,0 +1,7 @@
+N1: violations=0 -> PASS
+N2: odd=[[156, 156], [198, 198], [240, 240], [270, 270], [336, 336]] even=[[130, 108], [145, 120], [172, 156], [210, 180], [267, 234], [260, 240]] -> PASS
+N3: objects=4 verlinde=True unitary=True -> PASS
+N4: dims=[2.0, 5.0, 15.0, 50.0, 175.0, 625.0] -> PASS
+N5: solvable=True rank=0 nullity=90 -> FAIL
+N6: pairs=240 distinct=[(29, 61)] -> PASS
+TOTAL 5 of 6

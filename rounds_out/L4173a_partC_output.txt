@@ -1,0 +1,32 @@
+{
+ "cycles": 32,
+ "coplanar_faces": 32,
+ "pentagons": 12,
+ "hexagons": 20,
+ "euler": 2,
+ "c60": {
+  "rank": 31,
+  "nullity": 59,
+  "solvable": true,
+  "gauge": 59,
+  "extra_holonomies": 0
+ },
+ "c60_trivial_rhs": {
+  "rank": 31,
+  "nullity": 59,
+  "solvable": true
+ },
+ "c60_all_faces_flux1": {
+  "solvable": true,
+  "parity_of_rhs_sum": 0
+ },
+ "nanotorus_30_1_2": {
+  "V": 60,
+  "E": 90,
+  "F": 30,
+  "rank": 29,
+  "nullity": 61,
+  "gauge": 59,
+  "extra_holonomies": 2
+ }
+}
