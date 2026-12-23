@@ -440,3 +440,6 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | preregistrations/PREREGISTERED_L4169_tonnetz_P1.txt | `883701e9afb12dcb8122d7e6631295f47640825a921372e4817a200a2e85d8a0` |
 | rounds/dcf_p1_L4169.c | `9f4bdbd92e847dac0182e4232e2bacd482438a303ca933b5e714691bc300b52a` |
 | rounds/dcf_grade_L4169.py | `ec74249caf18030a315ddcf6a73f67f4c1eec20fa35571deeb5b9659d6e23c78` |
+| preregistrations/PREREGISTERED_L4173_anyon_tonnetz_fullerene.txt | `e53e1ad673b26d8fb151bd90e4c50d4474850cc98c6c13f5a72aa599172d80ec` |
+| rounds/dcf_anyon_L4173.py | `3c6d0f191a7d19246cea363be7e2a4d9646066c9a5bc6853f8200dfa19d0c6a5` |
+| rounds/dcf_grade_L4173.py | `da64d6ae8ddd77caaffaba364dd1b766761ddaffacfc7a0823704de3a4e3b288` |

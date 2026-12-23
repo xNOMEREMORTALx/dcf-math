@@ -1,0 +1,41 @@
+DCF L4173 - Anyon braiding on the Tonnetz and the fullerene: toric-code degeneracy, the doubled Fibonacci correction,
+and the Z2 valley flux on C60. Gary NOMEREMORTAL Mason - frozen 2026-12-23 BEFORE computing anything in the blind range
+or any of parts B and C.
+
+CONTEXT. Three earlier pieces: notes/DCF_anyons_Tonnetz_fullerene_20261222.md, notes/DCF_braiding_Tonnetz_fullerene_20261222.md
+and rounds/L4169_report.md (graded 4 of 4). This round closes their leads [A2] (string-net degeneracy) and [A4] (pentagon
+holonomy), and tests two new laws about the toric code on Tonnetz complexes.
+
+HARNESS. dcf_anyon_L4173.py, an independent implementation (GF(2) Gaussian elimination on bit rows; exact sympy algebra).
+Complex conventions are exactly those of PREREGISTERED_L4157. Toric code: qubits on edges, star operators at vertices,
+plaquette operators on faces, GSD = 2^(E - rank_A - rank_B) over GF(2).
+
+DEVELOPMENT ALREADY SEEN (excluded from grading): the eight (n; a, b) of the 22 December note - (7;1,2), (12;3,4),
+(12;1,2), (19;3,4), (31;5,9), (53;17,14), (12;4,4), (12;3,3) - all reproduced exactly by this harness; and ALL pairs for
+n = 7..19, on which the two laws of N1 and N2 were observed. The blind range is therefore n = 20..30, untouched.
+
+PREDICTIONS
+ N1 [blind, n = 20..30, every pair 1 <= a <= b <= n-1 whose six residues +-a, +-b, +-(a+b) are distinct and nonzero]:
+    GSD = 4^gcd(a,b,n). PASS iff 0 violations. (Development: 642 of 642 for n = 7..19.)
+ N2 [blind, n = 20..30]: let C(n) = #{pairs with GSD = 4} and f(n) = (J2(n) - c(n) phi(n))/2 (L4165, c = 6, 12, 9).
+    Then C(n) = f(n) for every odd n, and C(n) > f(n) for every even n. PASS iff both hold for all 11 values.
+ N3 [part B]: the Levin-Wen string net built on the Fibonacci category has torus ground-state degeneracy 4, not 2 - its
+    anyons are those of the Drinfeld double Fib (x) Fib-bar, which has 4 simple objects with quantum dimensions
+    1, phi, phi, phi^2. PASS iff the doubled theory has exactly 4 simple objects AND all 64 doubled Verlinde fusion
+    coefficients come out as non-negative integers AND the doubled S is unitary. This CORRECTS the "[G] would be 2" of the
+    22 December note, which is the chiral (Reshetikhin-Turaev) answer, not the string-net (Turaev-Viro) one.
+ N4 [part B]: the chiral Fibonacci genus-g dimensions dim V(Sigma_g) = sum_a (D/d_a)^(2g-2) are integers for g = 1..6, and
+    the first four are 2, 5, 15, 50. PASS iff all six are integers and the first four match.
+ N5 [part C, C60]: on the truncated icosahedron (V = 60, E = 90, F = 32 = 12 pentagons + 20 hexagons), the GF(2) system
+    "Z2 flux = 1 through every pentagon, 0 through every hexagon" is SOLVABLE, with face-matrix rank 31 and nullity 59.
+    Since the gauge freedom is V - 1 = 59, the number of independent global Z2 holonomies is nullity - (V-1) = 0, i.e.
+    log2(GSD) = 0 = 2g for a sphere. PASS iff solvable, rank 31, nullity 59.
+ N6 [part C, nanotorus]: for every torus pair (30; a, b), the dual all-hexagon 60-atom nanotorus (V = 60, E = 90, F = 30)
+    has face-matrix rank 29 and nullity 61, so the number of independent global Z2 holonomies is 61 - 59 = 2 = 2g for a
+    torus, matching the toric-code GSD of 4. PASS iff rank 29 and nullity 61 for every torus pair at n = 30.
+
+EXPECTATION, RECORDED NOW: N1, N3, N4, N5, N6 should pass (all follow from theory or from a law seen on 642 development
+pairs). N2's even-n half is the genuine forecast and I rate it about 80%: it says the toric code cannot distinguish every
+non-torus complex, which was observed only on n <= 19.
+
+GRADING: dcf_grade_L4173.py reads only L4173_tool_output.txt. Raw output is committed before grading. Failures stand.
