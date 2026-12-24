@@ -1,0 +1,87 @@
+{
+ "partA": {
+  "cases": 10866,
+  "G1": 0,
+  "G2": 0,
+  "G3": 0,
+  "G4": 0,
+  "examples": []
+ },
+ "partB": {
+  "cases": 24570,
+  "G5_violations": 0,
+  "examples": [],
+  "share_zero": 0.232519,
+  "share_zero_c0mod4": 0.321728,
+  "share_zero_c2mod4": 0.122178,
+  "c0_cases": 13586,
+  "c2_cases": 10984,
+  "G6_73_137": {
+   "div_but_gcd_gt1": 1,
+   "notdiv_but_gcd_1": 0,
+   "checked": 2358,
+   "exception_ns": [
+    [
+     3139,
+     73,
+     false
+    ],
+    [
+     3151,
+     137,
+     false
+    ],
+    [
+     3431,
+     73,
+     false
+    ],
+    [
+     3577,
+     73,
+     false
+    ],
+    [
+     3699,
+     137,
+     false
+    ],
+    [
+     3723,
+     73,
+     false
+    ],
+    [
+     3869,
+     73,
+     false
+    ],
+    [
+     3973,
+     137,
+     false
+    ],
+    [
+     4161,
+     73,
+     false
+    ],
+    [
+     4247,
+     137,
+     false
+    ],
+    [
+     4307,
+     73,
+     false
+    ],
+    [
+     4453,
+     73,
+     false
+    ]
+   ]
+  }
+ }
+}
