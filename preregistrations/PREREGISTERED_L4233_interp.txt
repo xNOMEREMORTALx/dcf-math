@@ -1,0 +1,34 @@
+DCF L4233 - Lead E41: is Ben Bartlett's hydrogen animation interpolating physically or cosmetically?
+Gary NOMEREMORTAL Mason - frozen 2026-12-24 BEFORE fitting any curve or examining any transition's shape.
+
+WHAT IS ALREADY SEEN. L4229 amendment a measured the three indicator balls as CONTINUOUS positions across all 197
+ frames and extracted the settled trajectory: 14 eigenstates, max n = 6, and 62 per cent of frames mid-transition.
+ That trajectory is DEVELOPMENT DATA. What has NOT been looked at is the SHAPE of any transition, the timing of the
+ three balls within a transition, or the distribution of transition durations. Those are this round's blind content.
+
+PREDICTIONS
+ F1 BLIND. The ball motion during a transition is NOT linear in time: a smooth model (smoothstep 3t^2-2t^3 or
+    cosine (1-cos pi t)/2) beats the linear model on RMS residual. PASS iff linear is beaten in at least 70 per cent
+    of fitted components. I rate this 80%: eased interpolation is the animation default, and a physical population
+    transfer would also be non-linear, so either origin predicts the same thing here.
+ F2 BLIND. Where a transition moves more than one of n, l, m, the balls move SIMULTANEOUSLY rather than one after
+    another: the spread of their start frames and of their end frames is at most 2 frames. PASS iff at least 70 per
+    cent of multi-component transitions are synchronised to that tolerance. I rate this 75%. A physically driven
+    sequence would have no reason to synchronise exactly; an animation timeline would.
+ F3 BLIND. The animation uses a roughly FIXED transition length, so the durations cluster: max duration is at most
+    three times the min. PASS iff so. I rate this 60% - the long gap near frame 150 may be a pause rather than a
+    transition, which would break it.
+ F4 RECORDED, NOT GRADED, because the trajectory is development data. The settled sequence will VIOLATE the
+    electric-dipole selection rule |delta l| = 1 at several steps - for instance (5,0,0) -> (4,0,0) with delta l = 0,
+    and (5,3,1) -> (6,0,0) with delta l = -3. If so the animation is a guided tour of quantum numbers, not a
+    sequence of physically allowed transitions. The count is reported, not scored.
+ F5 RECORDED, A LIMIT ON THIS WHOLE ROUND. The cosine ease (1-cos pi t)/2 is EXACTLY the two-state Rabi population
+    sin^2(Omega t/2). So if the cosine model wins, that does NOT distinguish an animator's easing from a physical
+    population transfer: the two are the same function. F1 therefore cannot settle "physical or cosmetic" on its
+    own, and I am recording that before fitting so a cosine win cannot later be read as evidence of physics. What
+    WOULD distinguish them is F2 and F4: exact synchronisation and selection-rule violations are animation
+    signatures, not physical ones.
+
+EXPECTATION: F1 at 80%, F2 at 75%, F3 at 60%.
+HARNESS dcf_interp_L4233.py; GRADER dcf_grade_L4233.py reads only the raw output. Raw output committed before
+grading. Failures stand.
