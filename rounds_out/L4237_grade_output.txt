@@ -1,0 +1,4 @@
+G1: animation wins 2, physical 4, linear 1 over 7 n-changing transitions; counts {'radial': 4, 'cosine': 1, 'smoothstep': 1, 'linear': 1} -> FAIL
+G2: physical-model gaps [0.0593, 0.0683, 0.0417, 0.0416, 0.0198, 0.0665, 0.0405] vs mean best residual 0.1395 -> PASS
+G3: duration-vs-distance correlation 0.5195 -> PASS
+TOTAL 2 of 3
