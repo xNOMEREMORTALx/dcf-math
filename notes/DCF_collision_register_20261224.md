@@ -31,6 +31,8 @@ Not collisions, but in the same spirit — numbers that look like discoveries an
 - **S₅ = 2H₅ − 1**, so 61 = (121+1)/2 is forced once 121 is chosen.
 - **S_n = H_n + 6T_(n−1)**, so 121 = 61 + 60 is an identity, not an observation.
 - **671 is not a Loeschian number [V, L4193]** — no a² − ab + b² equals 671 — so the magic constant is not a hexagonal torus of any kind. A negative worth keeping on the record.
+- **The row and column sums are NOT toric-code logical operators [✗, L4197]** — the reading suggested in L4193 is retired. Rows, columns and diagonals are genuine non-trivial cycles of the Eisenstein torus, but GF(2) homology identifies (1,1) with (1,−1) while the square separates them, so a ℤ₂ invariant cannot explain the property. It is about integer winding numbers.
+- **The three-direction constancy is general, not special to 121 [P][B, L4197]** — every Siamese square of odd order coprime to 3 is constant-sum along (1,0), (0,1) and (1,1). **It fails exactly when 3 | m**, splitting into three classes with sums M − m, M, M + m — and 3 is the ramified prime of ℤ[ω], N(1 − ω) = 3. 121 is on the good side because 11 is coprime to 3.
 - **121 is a torus, but not a Tonnetz torus [P, L4193]**: 11 ≡ 2 (mod 3) is inert in ℤ[ω], so ℤ[ω]/(11) = GF(121) has additive group (ℤ/11)², which is not cyclic. 61 ≡ 1 (mod 3) splits, so its quotient is cyclic and *is* a Tonnetz complex. **The two numbers are tori of different kinds, not two steps of one chain.**
 
 ## Summary
