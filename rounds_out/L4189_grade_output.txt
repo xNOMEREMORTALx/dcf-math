@@ -1,0 +1,7 @@
+K1: identity violations=0 over 20668 cases -> PASS
+K2: S=0 vs T=0 disagreements=0 -> PASS
+K3: master-law violations=0 over 21467 cases in bases 2..16 -> PASS
+K4: share S=0 is 0.274627 over 20668 cases -> PASS
+K5: complementation explains 0.44098 of the 5676 vanishing cases -> PASS
+K6: L4181 disagreements=0 -> PASS
+TOTAL 6 of 6
