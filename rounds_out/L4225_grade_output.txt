@@ -1,0 +1,6 @@
+C1: plate holds 30 panels; 121 square pyramidal: False -> PASS
+C2: 15 shells: states = n^2, shell 11 = 121 -> PASS
+C3: 15/15 shells: (j,j) gives l=0..n-1, dim n^2, n^2 weight pairs -> PASS
+C6: 7/7 states: density phi-independent, current reverses with m -> PASS
+C7: 5/5 harmonics give exactly 2m lobes -> PASS
+TOTAL 5 of 5
