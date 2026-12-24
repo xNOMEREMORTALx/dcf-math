@@ -1,0 +1,43 @@
+DCF L4225 - Gary's request: map what PoorLeno's hydrogen geometry entails, in motion, and test whether it links to
+the 11 x 11 square. Gary NOMEREMORTAL Mason - frozen 2026-12-24 BEFORE running the harness.
+
+WHAT THE SOURCE IS. Gary's chart was traced in an earlier session to PoorLeno's "Hydrogen Density Plots", a public
+ domain Wikimedia plate. Its own description says it covers n up to 4 and that brighter areas mean a higher
+ probability of finding the electron. It is a grid of STATIONARY states, not a recorded motion sequence.
+
+DEVELOPMENT ALREADY SEEN: the shell counts sum_{l<n}(2l+1) = n^2 for n <= 13, the cumulative square pyramidal numbers
+ to N = 11, and that the (j,j) weight grid has n^2 pairs for n = 5 and 11. The probability-current and lobe
+ computations have NOT been run.
+
+PREDICTIONS
+ C1 THE PLATE ITSELF. PoorLeno's plate covers n up to 4, so it holds 1+4+9+16 = 30 panels. And 121 is NOT a square
+    pyramidal number, so NO cumulative hydrogen panel grid, at any cut-off, contains 121 panels. PASS iff the plate
+    count is 30 and 121 fails the square-pyramidal test. This settles the direct reading NEGATIVELY: the image Gary
+    is watching is not a 121-cell object.
+ C2 THE SHELL. The number of states in shell n is exactly n^2, so shell n = 11 has exactly 121. PASS iff
+    sum_{l<n}(2l+1) = n^2 for every n tested. RECORDED NOW, not a discovery: n^2 = 121 iff n = 11, so this is the
+    same statement as 11^2 = 121 and is DETERMINED, not found.
+ C3 THE STRUCTURE, and the only part that could be informative. Hydrogen's hidden SO(4) symmetry makes shell n the
+    (j,j) representation of SU(2) x SU(2) with j = (n-1)/2. Under the diagonal SU(2) - physical rotations - it
+    decomposes as (j) x (j) = sum_{L=0}^{2j} (L), giving exactly l = 0 .. n-1 with multiplicities 2l+1 and total
+    dimension n^2. So the natural label of a shell state is a PAIR (m1, m2), each running over n values: an n x n
+    GRID. PASS iff the decomposition gives l = 0..n-1 and total dimension n^2 for every n = 1..15, and the weight
+    grid has n^2 pairs.
+ C4 THE AGREEMENT, recorded now and not separately graded. If C3 holds, hydrogen's 121-state shell factors as
+    11 x 11, which matches the Eisenstein result of L4193 - 121 = GF(121) with additive group (Z/11)^2 - and NOT
+    the twisted cyclic Z/121 of L4217. Both independently say the 121 is a PRODUCT of two 11s, not a single
+    121-cycle.
+ C5 THE HONEST NEGATIVE. Hydrogen's energy depends only on n, so all 121 states of shell 11 are degenerate. Every
+    row, column and diagonal sum over that grid is therefore trivially equal, and carries NO information. The
+    magic-square constant-sum structure has no physical content here, and any apparent match is vacuous. Recorded
+    now so it cannot later be read as a confirmation.
+ C6 MOTION. For a state with definite m the probability density is independent of phi, and the azimuthal current is
+    j_phi proportional to m |psi|^2 / (r sin theta), so it is nonzero for m != 0, vanishes for m = 0, and REVERSES
+    with the sign of m, while the density is unchanged. PASS iff all three hold in every case tested. This is what
+    "motion" means in that plate: circulation without any change in the picture.
+ C7 THE SIX-POINTED FIGURE, re-confirming L4193 on fresh m values. The real harmonic with azimuthal number m has
+    exactly 2m equatorial lobes, so m = 3 gives six. PASS iff every m tested gives 2m.
+
+EXPECTATION: C1, C2, C3, C7 at 95%; C6 at 90%.
+HARNESS dcf_hydrogen_L4225.py; GRADER dcf_grade_L4225.py reads only the raw output. Raw output committed before
+grading. Failures stand.
