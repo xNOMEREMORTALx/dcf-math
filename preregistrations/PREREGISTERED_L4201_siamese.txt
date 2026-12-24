@@ -1,0 +1,39 @@
+DCF L4201 - Leads E21 and E22: the closed form of the de la Loubere square and the exact rule for which lattice
+directions give offset-independent loop sums, with the -n, 0, +n deviation law proved rather than observed.
+Gary NOMEREMORTAL Mason - frozen 2026-12-24 BEFORE computing anything in the blind range.
+
+BACKGROUND. L4197 found blind that the Siamese square is constant-sum along (1,0), (0,1) and (1,1) iff gcd(n,3) = 1,
+ that it splits into exactly 3 classes when 3 | n with deviations -n, 0, +n, and that GF(2) homology cannot explain
+ this because it identifies (1,1) with (1,-1). Development on n = 5..15 then produced a closed form, uniform in n.
+
+THE CLAIM. A(i,j) = n*((i + j + (n+1)/2) mod n) + ((i + 2j + 1) mod n) + 1.
+ Along direction (p,q) the high component's coefficient is p + q and the low component's is p + 2q. A component runs
+ over ALL residues, giving the offset-independent sum n(n-1)/2, exactly when its coefficient is a unit mod n. Hence:
+   (1,0): coefficients 1, 1 -> always constant.      (0,1): 1, 2 -> constant for odd n.
+   (1,1): 2, 3 -> constant iff 3 does not divide n.  (1,-1): 0, -1 -> high component CONSTANT along the loop, never
+                                                                      offset-independent.
+ So the breaking coefficient is literally 3 = 1 + 2, and when 3 | n the low component is confined to a coset,
+ giving deviation exactly n * (((2s+1) mod 3) - 1) for offset s.
+
+DEVELOPMENT ALREADY SEEN: the closed-form fit and the coefficient table for n = 5, 7, 9, 11, 13, 15, and the
+ deviation values at n = 15, 21, 27 from L4197.
+
+BLIND RANGE: odd n = 17, 19, ..., 45. Directions (1,0), (0,1), (1,1), (1,-1), (2,1), (1,2), (2,-1), (1,-2), (3,1),
+ (1,3), (3,2), (2,3), (1,4), (4,1), restricted to primitive loops of full length n.
+
+PREDICTIONS
+ R1 THEOREM. The closed form reproduces the de la Loubere square exactly for every blind n. PASS iff all match.
+ R2 THEOREM, and the answer to E21. For EVERY direction and every blind n, the loop sum is offset-independent if and
+    only if gcd(p+q, n) = 1 AND gcd(p+2q, n) = 1. PASS iff 0 disagreements. This replaces the GF(2) homology frame
+    that L4197 retired: it is a statement about integer directions, and it predicts directions beyond the three
+    already known, for instance (1,-2) with coefficients -1 and -3.
+ R3 THEOREM. Whenever 3 | n, the (1,1) deviation from the magic constant is exactly n * (((2s+1) mod 3) - 1), so the
+    deviation set is exactly {-n, 0, +n}. PASS iff it holds for every blind n divisible by 3 and every offset.
+ R4 CONSISTENCY. Every offset-independent loop sum equals the magic constant M = n(n^2+1)/2, never some other
+    constant. PASS iff 0 cases of a constant sum that is not M.
+
+EXPECTATION: all four are consequences of the closed form, so I rate R1 and R3 at 95% and R2 at 90% - R2 is the one
+that could fail, since a direction might be constant for a reason outside the per-component argument. If it fails,
+the failure stands and the rule is incomplete.
+HARNESS dcf_siamese_L4201.py; GRADER dcf_grade_L4201.py reads only the raw output. Raw output committed before
+grading. Failures stand.

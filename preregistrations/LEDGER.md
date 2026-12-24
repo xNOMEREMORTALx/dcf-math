@@ -462,3 +462,6 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | preregistrations/PREREGISTERED_L4197_homology.txt | `6d168b2c68178c1dddf59442cef36bc9106ded34f16a41ebc20fcd7fe0e3d3a9` |
 | rounds/dcf_homology_L4197.py | `c7c306d370479477d01f1718e43c31917a76baa40f802e5752ae1a9daa74eb44` |
 | rounds/dcf_grade_L4197.py | `90858a7333f417ee65bf8e5ec0c5d24ff3f5f1f17aa704b07bc5a878906c9954` |
+| preregistrations/PREREGISTERED_L4201_siamese.txt | `4b6bedde8c3bfe9ed22fe5fd3bd382012d251383d0aa28579e056a8c559d2e37` |
+| rounds/dcf_siamese_L4201.py | `e927dfbf22fb807f31fdb00738bbfc8599baf965e96c6595a431566de7f6d93a` |
+| rounds/dcf_grade_L4201.py | `e3dfa52037d310f3aab2004bdf6d42353d22ce78a4b217437a385c0d5297c407` |
