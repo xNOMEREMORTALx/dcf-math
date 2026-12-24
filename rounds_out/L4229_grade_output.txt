@@ -1,0 +1,5 @@
+D1: 152/197 frames satisfy l<=n-1 and |m|<=l -> FAIL
+D2: radial law holds on 8/39 stable frames = 0.205 -> FAIL
+D3: failure rate unstable 0.779 vs stable 0.795 -> FAIL
+D4: max n over all frames = 6; distinct states 29 -> PASS
+TOTAL 1 of 4
