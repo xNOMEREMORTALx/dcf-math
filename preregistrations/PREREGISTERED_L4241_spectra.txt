@@ -1,0 +1,45 @@
+DCF L4241 - Gary's question: can hydrogen spectral lines and nm scales be incorporated into the Tonnetz and torus
+work, and does the scaling connect to DNA bonding? Plus lead E44, the separability guard.
+Gary NOMEREMORTAL Mason - frozen 2026-12-24 BEFORE running the harness.
+
+THE EXACT FACT THIS RESTS ON. In Rydberg units a hydrogen transition has wavenumber
+    1/n1^2 - 1/n2^2 = (n2-n1)(n2+n1) / (n1 n2)^2,
+an EXACT rational. Ratios of two lines are therefore exact rationals AND unit-free. The classical Tonnetz is
+5-limit just intonation: a ratio is representable iff it is of the form 2^a 3^b 5^c. So "do hydrogen lines live on
+the Tonnetz" is a precise arithmetic question, not an analogy.
+
+DEVELOPMENT ALREADY SEEN: the exact fractions for Lyman alpha/beta/gamma, Balmer alpha/beta/gamma, Paschen alpha and
+ the n=1->11 line; the ratios Ly-beta/Ly-alpha = 32/27, Ly-gamma/Ly-alpha = 5/4, Ba-beta/Ba-alpha = 27/20; and the
+ 5-limit count 24 of 78 for n2 <= 13 with spoiling primes 7, 11, 13. The blind range is n2 <= 30, and the base-rate
+ comparison, the unit test and the DNA test have NOT been computed.
+
+PREDICTIONS
+ H1 THEOREM. Every transition's wavenumber equals (n2-n1)(n2+n1)/(n1 n2)^2 exactly. PASS iff true for all pairs
+    with n2 <= 30.
+ H2 THEOREM. A transition is 5-limit if and only if n1, n2, n2-n1 and n2+n1 are ALL 5-smooth. PASS iff the two
+    tests agree on every pair.
+ H3 BLIND. The primes that spoil 5-limit representability are led by 7, then 11, then 13, in that order of
+    frequency. PASS iff the top three spoiling primes are 7, 11, 13 in that order.
+ H4 THE BASE RATE, and the honest control. Hydrogen transitions are NOT enriched in 5-limit ratios relative to four
+    independent uniform draws from 1..2N all being 5-smooth: the enrichment factor lies in [0.6, 1.6]. PASS iff so.
+    I rate this 70%. If hydrogen were strongly enriched that would be a real finding; I predict it is not, because
+    being 5-smooth is a property of small integers in general, not of hydrogen.
+ H5 RECORDED, NOT A DISCOVERY. The n=1 -> n=11 line is exactly 120/121, and it is NOT 5-limit because 121 = 11^2.
+    So the classical Tonnetz cannot represent the transition into the shell that carries 121 states. This is
+    DETERMINED: 1 - 1/n^2 = (n^2-1)/n^2 forces it. PASS iff the fraction is 120/121 and five_limit is false.
+ H6 UNITS. The wavelength in nanometres is unit-dependent while the RATIO of two wavelengths is not: computing the
+    ratio in nm and in angstrom gives the same number to machine precision, and it equals the exact rational.
+    PASS iff so. This is why the work should use ratios and not nm figures, and it is the general form of the
+    retired 121.6 nm reading from L4193.
+ H7 DNA, THE HONEST NEGATIVE. Canonical B-DNA distances - rise 3.4 A, pitch 34 A, diameter 20 A, base-pair width
+    10.85 A, and the refined 3.36 A and 33.5 A - are NOT near-integer multiples of the Bohr radius a0 = 0.529177 A
+    at better than chance. The mean |x - nearest integer| is at least 0.20, against a chance value of 0.25 for a
+    uniform real. PASS iff the mean deviation is >= 0.20. I rate this 80%. A pass means there is no Bohr-radius
+    quantisation in DNA's geometry and the lead should be closed rather than pursued.
+
+E44 IMPLEMENTED: this harness carries a separable() guard that refuses to name a best model when the spread of
+ residuals does not clear the noise floor. It is not exercised by these predictions - they are exact arithmetic -
+ but it is now in the toolkit for the next ranking round, which is what L4237 asked for.
+EXPECTATION: H1, H2, H5, H6 at 95%; H3 at 80%; H4 at 70%; H7 at 80%.
+HARNESS dcf_spectra_L4241.py; GRADER dcf_grade_L4241.py reads only the raw output. Raw output committed before
+grading. Failures stand.
