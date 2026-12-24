@@ -483,3 +483,6 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | preregistrations/PREREGISTERED_L4225_hydrogen.txt | `d4c4b5efc2ee0d1bf9e03c2845b5f9844d3a72de40b9501c712fe5a93dff5977` |
 | rounds/dcf_hydrogen_L4225.py | `a1e5647c459eadd18f1ecf66e06ea832274d2f21a6d9c2dbaee154a31b605ce4` |
 | rounds/dcf_grade_L4225.py | `19b7129ecf271b2644068bb9584da7c43cb642035b6b621e374ac891a2a1f7bd` |
+| preregistrations/PREREGISTERED_L4229_gif.txt | `e8ff6cbfc9136f60c2c649027dc15a8f7d1dccc43d9acd95ac6541e5a51ddddd` |
+| rounds/dcf_gif_L4229.py | `28f7d0a1598251fcdd2b000225d39ff503e3a079f720d672a070512674f265bf` |
+| rounds/dcf_grade_L4229.py | `89d5534c11d444213f3b33d5615a6a9dd94995daed345a3c7f2d80799a47e1a1` |

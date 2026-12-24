@@ -1,0 +1,37 @@
+DCF L4229 - Gary's request: map Ben Bartlett's hydrogen animation and say what its geometry entails in motion.
+Gary NOMEREMORTAL Mason - frozen 2026-12-24 BEFORE running the harness over the GIF.
+
+THE OBJECT. A 600 x 397 GIF, 197 frames at 100 ms, credited on its face to @bencbartlett. It carries its own
+ indicator panel on the right with three columns n, l, m and six rows labelled 5,4,3,2,1,0, each column showing a
+ coloured ball at the current value. An earlier session described this GIF as showing PRESCRIBED changes in
+ superposition coefficients between selected states, not spontaneous atomic dynamics.
+
+DEVELOPMENT ALREADY SEEN: frame 0 only. Its indicator reads n-marker 5, l 0, m 0, and its azimuthally averaged
+ radial profile has 5 dark rings. For l = 0 the hydrogen radial node count is n - 1, so 5 rings means n = 6 and the
+ n column must read n - 1. Nothing about any other frame has been computed.
+
+PREDICTIONS
+ D1 THE READING IS SELF-CONSISTENT. Taking n = (n marker) + 1, l = (l marker) and m = (m marker), EVERY frame
+    satisfies the hydrogen constraints l <= n - 1 and |m| <= l. PASS iff true in all 197 frames. This is the test
+    that the panel is being read correctly; a wrong offset would break it almost immediately.
+ D2 THE RADIAL NODE LAW. On frames where the indicator is STABLE - the same (n,l,m) as both neighbouring frames,
+    so not mid-transition - the number of dark rings in the azimuthally averaged profile equals n - l - 1.
+    PASS iff it holds on at least 80 per cent of stable frames. I allow the margin because ring detection near the
+    faint outer edge is a measurement, not a definition, and the innermost node can fall below the resolution of a
+    600-pixel frame.
+ D3 THE TRANSITIONS ARE WHERE IT BREAKS. Frames that are NOT stable are mid-transition superpositions, and the node
+    law should fail more often on them than on stable frames. PASS iff the failure rate on unstable frames is
+    strictly higher than on stable ones. This is the quantitative form of the earlier session's remark that the
+    animation shows prescribed coefficient changes rather than eigenstates throughout.
+ D4 THE CEILING. The panel has six rows, so the animation never exceeds n = 6. It therefore shows at most
+    1+4+9+16+25+36 = 91 states and NEVER reaches the n = 11 shell of 121. PASS iff max n over all frames is 6.
+    RECORDED NOW: this closes the 121 reading of this GIF negatively, as L4225 closed it for PoorLeno's plate.
+ D5 WHAT THE MOTION IS, recorded and not graded. L4225 established that a definite-m state has a phi-independent
+    density and a steady azimuthal current proportional to m. So any visible travelling brightness in this GIF is a
+    superposition beating or a phase colouring, NOT the stationary state circulating. The indicator moving between
+    values is the animator's prescribed path, not atomic dynamics.
+
+EXPECTATION: D1 at 90%, D2 at 70%, D3 at 75%, D4 at 95%.
+HARNESS dcf_gif_L4229.py; GRADER dcf_grade_L4229.py reads only the raw output. Raw output committed before grading.
+The GIF itself is NOT committed - it is Ben Bartlett's work and only measurements of it are recorded.
+Failures stand.
