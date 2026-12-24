@@ -1,0 +1,5 @@
+S1: 55/55 de la Loubere orders: pairs = phi^2 and lines = phi -> PASS
+S2: 55/55 orders: (1,1) constant iff gcd(n,6)=1, (1,-1) never -> PASS
+S3: disagreements with the closed form = 0 over 440 (matrix, order) cases -> PASS
+S4: 350/350 coprime-determinant cases give exactly phi^2 -> PASS
+TOTAL 4 of 4

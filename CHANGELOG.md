@@ -5,6 +5,7 @@ All notable changes to this repository. Rounds are numbered L####, in steps of 4
 ## Unreleased
 
 ### Added
+- **L4205** — closed-form count of constant-sum directions: exactly `φ(n)` for the de la Loubère square (its determinant is 1), and `φ(n)²·∏_{ℓ|gcd(D,n)} ℓ/(ℓ−1)` for any linear construction with determinant D. Closes leads E24 and E25. The `gcd(n,6) = 1` pandiagonality condition falls out, and (1,−1) is shown constant for no n. Blind 4 of 4 over 440 (matrix, order) cases.
 - **L4201** — closed form of the de la Loubère square, `A(i,j) = n·((i+j+(n+1)/2) mod n) + ((i+2j+1) mod n) + 1`; the direction rule (a loop sum is offset-independent iff `gcd(p+q,n) = gcd(p+2q,n) = 1`), closing lead E21; the `−n, 0, +n` deviation law proved, closing E22. Blind 4 of 4 over 210 (order, direction) cases.
 - **L4197** — homology of the Eisenstein torus computed; rows, columns and diagonals confirmed as non-trivial cycles, but **retired as the explanation** of the square's constant sums, since GF(2) homology cannot separate (1,1) from (1,−1). Blind 4 of 6; two forecasts failed.
 - **L4193** — the star number 121 realised as the Eisenstein torus ℤ[ω]/(11) = GF(121), additive group (ℤ/11)²; 61 splits and gives a cyclic Tonnetz torus; 671 is not Loeschian. Lead E15 closed by a divisor criterion. Blind 5 of 5.
