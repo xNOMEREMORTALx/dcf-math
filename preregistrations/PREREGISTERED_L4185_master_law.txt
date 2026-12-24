@@ -1,0 +1,29 @@
+DCF L4185 - The master weighted-digit-sum law: one congruence containing Midy, Martin, casting out nines and the
+alternating sums of L4177 and L4181. Gary NOMEREMORTAL Mason - frozen 2026-12-23 BEFORE computing anything in the
+blind range.
+
+THE STATEMENT (proved in the report). For the strict period d_1..d_L of 1/n in base b, define the digit polynomial
+ D(x) = sum_{i=1..L} d_i x^(L-i); then D(b) = R = (b^L - 1)/n. For any modulus m coprime to b, b = x (mod m) with
+ x = b mod m gives D(b) = D(x) (mod m). Therefore:
+    if ord_m(b) divides L and gcd(n, m) = 1, then m divides D(b mod m).
+ Special cases: m = b-1 (x = 1) is casting out nines; m = b+1 (x = -1) is the alternating digit sum of L4177;
+ m = b^a - 1 is Martin's block theorem; m = b^a + 1 is the alternating block law of L4181. Nothing else is needed.
+
+BLIND RANGE: base 10, n = 601..6000, moduli m = 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 73, 89, 101, 137, 239,
+ 271, 353, 449, 9091. DEVELOPMENT ALREADY SEEN: n < 600 (1,538 cases, 0 violations) over a smaller modulus list.
+
+PREDICTIONS
+ H1 For every blind (m, n) with ord_m(10) | L and gcd(n, m) = 1: m divides the weighted digit sum. PASS iff 0 violations.
+ H2 On the overlap, the master law agrees with the L4181 alternating block law for a = 1, 2, 3, 4 (that is, "m divides
+    the weighted sum with m = 10^a + 1" and "10^a + 1 divides the alternating block sum" hold or fail together).
+    PASS iff 0 disagreements.
+ H3 GENUINE FORECAST, not a theorem: when the hypothesis fails because gcd(n, m) > 1, the weighted sum still vanishes
+    only by chance, so its share lies in [0.005, 0.12]. (Development: 0.0305 over 131 cases; the mean of 1/m over the
+    development moduli is 0.046.) PASS iff inside the band.
+
+I state the implication in ONE direction only, which is the lesson of the L4181 G6 failure: gcd = 1 forces divisibility,
+and divisibility can also happen by accident.
+
+EXPECTATION RECORDED NOW: H1 and H2 should pass (both are theorems). H3 is the real content and I rate it 80%.
+HARNESS dcf_master_L4185.py; GRADER dcf_grade_L4185.py reads only the raw output. Raw output committed before grading.
+Failures stand.
