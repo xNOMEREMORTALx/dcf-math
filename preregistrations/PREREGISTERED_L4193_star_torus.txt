@@ -1,0 +1,46 @@
+DCF L4193 - The star number 121 as a genuine torus (Eisenstein quotients of the triangular lattice), the vanishing
+criterion for prime n [lead E15], and the equatorial lobe count of real hydrogen orbitals.
+Gary NOMEREMORTAL Mason - frozen 2026-12-24 BEFORE computing anything in the blind ranges.
+
+MOTIVATION. Gary asks whether the star number S_5 = 121 can be turned into a torus or other tuned geometry, and
+whether hydrogen carries a six-pointed-star geometry. The mathematical question is well posed: the triangular
+(Tonnetz) lattice is the Eisenstein ring Z[w], w = exp(2 pi i / 3), with norm N(a + bw) = a^2 - ab + b^2. A quotient
+Z[w]/(z) with N(z) = M is a torus with M cells, every vertex of degree 6.
+
+PART A - the star as a torus. 121 = N(11), and 11 = 2 (mod 3) is INERT in Z[w], so Z[w]/(11) = GF(121), whose
+ ADDITIVE group is (Z/11)^2 - the 11 x 11 torus, NOT Z/121. Prediction for every prime m = 2 (mod 3):
+ P1 The complex on (Z/m)^2 with edge directions 1, w, 1 + w has V = m^2, E = 3m^2, F = 2m^2, every vertex of degree
+    exactly 6, chi = 0, and toric-code log2(GSD) = 2 (genus 1). Blind m = 11, 17, 23, 29, 41, 47, 53, 59.
+    PASS iff all eight satisfy every clause.
+ DEVELOPMENT ALREADY SEEN: m = 11 only (V=121, E=363, F=242, degree 6, chi=0, GSD=4). So m = 17..59 are blind.
+
+PART B - which of these tori are Tonnetz complexes. A Tonnetz complex lives on the CYCLIC group Z/n, so:
+ P2 For every prime p = 1 (mod 3) there are exactly 2 primitive cube roots t of 1 mod p, each satisfies
+    1 + t + t^2 = 0 (mod p), and {1, t, 1 + t} is therefore a valid Tonnetz step triple on Z/p.
+    Blind p = 7, 13, 19, 31, 37, 43, 61, 67, 73, 79, 97, 103. PASS iff all twelve satisfy every clause.
+    DEVELOPMENT SEEN: p = 61 only (roots 13 and 47, triples {1,13,14} and {1,47,48}).
+ CONSEQUENCE RECORDED NOW, not a prediction: the 61-cell hexagonal torus IS a Tonnetz complex because Z/61 is
+ cyclic, while the 121-cell star torus is NOT, because (Z/11)^2 is not cyclic. The star and the hexagon sit in
+ different families, and 671 is not a Loeschian number at all, so the magic constant is not a hexagonal torus.
+
+PART C - lead E15, when does T vanish. L4189 showed S = 0 iff T = 0 with T = sum (-1)^k (b^(ak) mod n), and that
+ Midy complementation explains only 44 per cent of vanishings. Development over bases 2..16, n < 500 found 1,124
+ non-complementary vanishings and EVERY ONE had n composite - zero primes. Hence:
+ P4 THEOREM CANDIDATE, the content of this round. For PRIME n, T = 0 only in the complementary case (-1 in the
+    orbit of b^a at an even position). PASS iff 0 prime non-complementary vanishings in the blind range.
+ P6 FORECAST. For composite n with a non-complementary vanishing, the vanishing comes from a proper divisor:
+    the share having some divisor d > 1 of n with -1 in the orbit of b^a mod d lies in [0.70, 1.00]. I have NOT
+    computed this in development; it is a genuine guess from the CRT picture and I rate it 60%.
+ BLIND RANGE for Part C: bases 2..16, n = 500..3000, a = 1..6, c even. (n < 500 was development.)
+
+PART D - the hydrogen geometry, stated as mathematics so it can be graded.
+ P7 The real spherical harmonic with azimuthal number m has exactly 2m lobes around the equator (2m sign changes
+    of cos(m phi)). For l = 3, m = 3 that is SIX lobes - a six-pointed equatorial figure. Blind over
+    (l,m) = (1,1), (2,1), (2,2), (3,1), (3,2), (3,3), (4,4). PASS iff every case gives exactly 2m.
+ RECORDED NOW, not graded: Lyman-alpha for hydrogen is 121.567 nm, so the digits "121" appear only in nanometres;
+ in angstrom the same line reads 1215.67. A star number is dimensionless, so this is a unit-dependent decimal
+ coincidence of the same class as the retired 382 / -1/phi^2 reading, and I will record it as such, not as a link.
+
+EXPECTATION: P1, P2, P7 should pass (theorems). P4 I rate 85%, P6 I rate 60%.
+HARNESS dcf_star_L4193.py; GRADER dcf_grade_L4193.py reads only the raw output. Raw output committed before grading.
+Failures stand.

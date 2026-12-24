@@ -455,3 +455,6 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | preregistrations/PREREGISTERED_L4189_identity.txt | `1c42c393cf14296aa5b9e31a89c1a409385ce86246b0c9fd2d1086b73a73f7e4` |
 | rounds/dcf_ident_L4189.py | `0e5775b6e569f9ef6b8bdf2c3b33ad7598b4df5db52ca19b455125fd02921ac2` |
 | rounds/dcf_grade_L4189.py | `dca9c492832a2e1dc4925351778f8aa279157d500d4e401c44265074f04b0c3d` |
+| preregistrations/PREREGISTERED_L4193_star_torus.txt | `5abac60309821d221ece5747e11a30eaf636137773f89cbc7149bd8fbdfa6f91` |
+| rounds/dcf_star_L4193.py | `e1b56d9598c2fa2ef682a67cf724792ddd6011d181733cda539c08da1e34fa60` |
+| rounds/dcf_grade_L4193.py | `a16992604afa047ccef333b61ec58bafff7060d6c647301c2c3db20ef219efa2` |
