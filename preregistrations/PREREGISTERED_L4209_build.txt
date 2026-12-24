@@ -1,0 +1,49 @@
+DCF L4209 - Leads E28 and E29: which constant-direction sets a linear magic-square construction can realise, and what
+makes the construction a genuine square at all.
+Gary NOMEREMORTAL Mason - frozen 2026-12-24 BEFORE computing anything in the blind range.
+
+BACKGROUND AND A CORRECTION TO MY OWN LEAD. L4205 closed E24/E25 with the count phi(n)^2 * prod_{l | gcd(D,n)} l/(l-1),
+ and I wrote lead E28 proposing to "choose which directions are constant" and to build a square of order divisible by
+ 3 whose main diagonal is constant - something de la Loubere cannot do. Working out the structure shows that lead was
+ WRONG, and this round pre-registers the correct statement instead.
+
+THE STRUCTURE. With gcd(D, n) = 1 the forms u and v are independent modulo every prime l | n, so their kernels are two
+ DISTINCT points of the projective line P1(F_l). A direction is constant exactly when it avoids both kernels modulo
+ every such prime. So a construction excludes exactly TWO projective directions per prime, no more and no fewer, and
+ the realisable constant-sets are exactly the choices of two excluded points per prime. Since |P1(F_l)| = l + 1:
+   l = 2: 3 points, 2 excluded, ONE survivor - rows and columns cannot both survive.
+   l = 3: 4 points, 2 excluded, TWO survivors - and the four directions needed for a pandiagonal square,
+          (1,0), (0,1), (1,1) and (1,-1) = (1,2), ARE all four points of P1(F_3).
+   l >= 5: l + 1 >= 6 points, so two can be excluded from outside the four required.
+
+PREDICTIONS
+ U1 THEOREM, lead E29. The construction is a permutation of 1..n^2 if and only if gcd(D, n) = 1. PASS iff the
+    permutation test agrees with the coprimality test in every blind (matrix, order) case.
+ U2 THEOREM. Whenever gcd(D, n) = 1, exactly 2 points of P1(F_l) are excluded for every prime l | n. PASS iff so in
+    every case.
+ U3 THEOREM. For EVEN n no unit-determinant linear construction has both rows (1,0) and columns (0,1) constant, so
+    there is no linear magic square of even order. PASS iff exhaustive search over all n^4 matrices finds none, for
+    every even n in range.
+ U4 THEOREM, and the correction to E28. For n divisible by 3, no unit-determinant linear construction has rows,
+    columns AND either diagonal constant. Rows and columns force both diagonals to be the excluded pair. PASS iff
+    exhaustive search finds none for (1,1) and none for (1,-1), for every such n.
+ U5 THEOREM. For gcd(n, 6) = 1 a fully pandiagonal construction EXISTS - rows, columns, (1,1) and (1,-1) all
+    constant. PASS iff exhaustive search exhibits one for every such n in range.
+ U6 CONSEQUENCE. For n divisible by 3, de la Loubere's own excluded pair modulo 3 is exactly the two diagonals
+    {(1,1), (1,2)}, which U4 says is the forced choice. So de la Loubere is already OPTIMAL at those orders and my
+    E28 proposal to beat it was impossible. PASS iff so for every such n.
+
+BLIND RANGE: n = 4..25; matrices (1,1,1,2), (1,2,2,1), (1,1,2,3), (2,1,1,1), (1,1,2,2), (1,3,2,1), (1,0,0,1),
+ (2,3,3,5) for U1/U2; exhaustive n^4 search for U3, U4, U5.
+DEVELOPMENT ALREADY SEEN: the permutation test for n = 5, 7, 9 on five matrices; the excluded-direction lists for
+ n = 5, 7 on two matrices; and that any 2 distinct P1 points can be excluded for n = 5 and 7 (30/30 and 56/56).
+
+IF U3, U4 AND U5 ALL PASS they together prove, FOR THE LINEAR FAMILY ONLY, that a pandiagonal construction exists
+exactly when gcd(n, 6) = 1. That is the classical condition, and L4205 recorded the agreement as a coincidence of
+coefficients. If this round passes, the agreement is NOT a coincidence for this family and the L4205 wording should be
+amended. I still will NOT claim the classical theorem itself, which is about ALL pandiagonal squares, not only linear
+constructions.
+EXPECTATION: U1, U2, U6 at 90%. U3 and U4 at 85% - the exhaustive search could turn up something the projective
+argument misses. U5 at 80%.
+HARNESS dcf_build_L4209.py; GRADER dcf_grade_L4209.py reads only the raw output. Raw output committed before grading.
+Failures stand.
