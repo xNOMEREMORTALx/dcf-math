@@ -1,0 +1,8 @@
+H1: all 435 wavenumbers equal (n2-n1)(n2+n1)/(n1n2)^2 -> PASS
+H2: 5-limit iff n1, n2, n2-n1, n2+n1 all 5-smooth -> PASS
+H3: top spoiling primes ['7', '11', '13'] (counts [228, 125, 112]) -> PASS
+H4: enrichment 3.6855 (observed 0.12874 vs base 0.03493) -> FAIL
+H5: n=1->11 line is 120/121, 5-limit False -> PASS
+H6: ratio in nm 0.185185185185 = in angstrom = exact 0.185185185185 -> PASS
+H7: DNA mean fractional deviation from integer multiples of a0 = 0.3389 (chance 0.25) -> PASS
+TOTAL 6 of 7
