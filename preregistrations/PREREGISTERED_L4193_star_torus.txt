@@ -44,3 +44,10 @@ PART D - the hydrogen geometry, stated as mathematics so it can be graded.
 EXPECTATION: P1, P2, P7 should pass (theorems). P4 I rate 85%, P6 I rate 60%.
 HARNESS dcf_star_L4193.py; GRADER dcf_grade_L4193.py reads only the raw output. Raw output committed before grading.
 Failures stand.
+
+AMENDMENT b - PERFORMANCE ONLY, disclosed 2026-12-24 before any blind result was read.
+The frozen harness computed the GF(2) rank with lists of bits, cost about E^2 * V, which stalled past m = 17 (at
+m = 59 that is ~4e11 operations). I stopped the run with NO blind output read, replaced rank2 with bitmask
+elimination - mathematically the same Gaussian elimination, each row one Python int - and verified it reproduces the
+m = 11 development case exactly (V=121, E=363, F=242, degree 6, chi=0, log2 GSD=2). No prediction, range or pass rule
+is changed. Original harness kept as dcf_star_L4193_orig.py; both SHA-256 values are in LEDGER.md.

@@ -20,17 +20,23 @@ def period_b(n, b=10):
     return ds[seen[r]:]
 def T_of(n, a, c, b): return sum((-1) ** k * pow(b, a * k, n) for k in range(c))
 def rank2(rows, ncols):
-    rows = [r[:] for r in rows]; r = 0
-    for c in range(ncols):
-        piv = None
-        for i in range(r, len(rows)):
-            if rows[i][c]: piv = i; break
-        if piv is None: continue
-        rows[r], rows[piv] = rows[piv], rows[r]
-        for i in range(len(rows)):
-            if i != r and rows[i][c]: rows[i] = [(x ^ y) for x, y in zip(rows[i], rows[r])]
-        r += 1
-    return r
+    """GF(2) rank by bitmask elimination. AMENDMENT b, PERFORMANCE ONLY (L4193): mathematically identical to the
+    frozen list-of-bits version, which was too slow past m = 17; verified to reproduce the m = 11 development case
+    exactly. Each row is one Python int used as a bit vector, so a row XOR is one machine-word-parallel operation."""
+    masks = []
+    for r in rows:
+        v = 0
+        for i, x in enumerate(r):
+            if x: v |= 1 << i
+        masks.append(v)
+    rank = 0; piv_bits = []
+    for v in masks:
+        for pb, pv in piv_bits:
+            if v >> pb & 1: v ^= pv
+        if v:
+            b = (v & -v).bit_length() - 1
+            piv_bits.append((b, v)); rank += 1
+    return rank
 def eisen_complex(m):
     """the triangular-lattice complex on (Z/m)^2: directions 1, w, 1+w."""
     V = [(x, y) for x in range(m) for y in range(m)]
