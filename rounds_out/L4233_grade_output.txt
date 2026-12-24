@@ -1,0 +1,5 @@
+F1: linear beaten in 10/24 fitted components = 0.417; best-model counts {'linear': 14, 'smoothstep': 6, 'cosine': 4} -> FAIL
+F2: 3/4 multi-component transitions synchronised within 2 frames -> PASS
+F3: durations 2-17, mean 5.42 -> FAIL
+TOTAL 1 of 3
+[recorded, not graded] selection-rule violations: 5 of 18 steps
