@@ -8,7 +8,8 @@
 Verified number-theory results from the Digital Cosmos Framework (DCF).
 - **Pre-registration.** Every prediction was hashed and frozen before its test was run.
 - **Honest grading.** Every result is graded honestly, failures included.
-- **Running record:** 720 of 1,001 pre-registered predictions passed, plus 3 split (L4137, 11 December 2026; rounds L4113 onward are in dcf-genefinder); biology audit 290 of 397.
+- **Running record:** 778 of 1,067 pre-registered predictions passed, plus 3 split (reconciled to L4201, 24 December 2026; rounds L4113 onward on the gene-finder side are in dcf-genefinder); biology audit 290 of 397.
+  - Reconciliation of L4141–L4201 against the previous 720 of 1,001 line is itemised in [`rounds/RECORD_reconciliation_L4201.md`](rounds/RECORD_reconciliation_L4201.md). L4141 (GC-rich `--draft` penalties) remains frozen pending three genomes and is **not** counted; L4145 and L4149 were never used.
 - **Handoff:** `handoff/H1_START_HERE.md` (H1–H8) summarises the whole project for a new session.
 
 ## Contents

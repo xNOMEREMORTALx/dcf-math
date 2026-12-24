@@ -1,0 +1,30 @@
+# Changelog — dcf-math
+
+All notable changes to this repository. Rounds are numbered L####, in steps of 4; pre-registrations and SHA-256 hashes are in `preregistrations/LEDGER.md`.
+
+## Unreleased
+
+### Added
+- **L4201** — closed form of the de la Loubère square, `A(i,j) = n·((i+j+(n+1)/2) mod n) + ((i+2j+1) mod n) + 1`; the direction rule (a loop sum is offset-independent iff `gcd(p+q,n) = gcd(p+2q,n) = 1`), closing lead E21; the `−n, 0, +n` deviation law proved, closing E22. Blind 4 of 4 over 210 (order, direction) cases.
+- **L4197** — homology of the Eisenstein torus computed; rows, columns and diagonals confirmed as non-trivial cycles, but **retired as the explanation** of the square's constant sums, since GF(2) homology cannot separate (1,1) from (1,−1). Blind 4 of 6; two forecasts failed.
+- **L4193** — the star number 121 realised as the Eisenstein torus ℤ[ω]/(11) = GF(121), additive group (ℤ/11)²; 61 splits and gives a cyclic Tonnetz torus; 671 is not Loeschian. Lead E15 closed by a divisor criterion. Blind 5 of 5.
+- **L4189** — the exact identity `n·S = T·(bᵃ+1)`, superseding L4181's divisibility statement; `S = 0 ⟺ T = 0`; Midy complementation shown to explain only 44% of vanishings. Blind 6 of 6.
+- **L4185** — the master weighted-digit-sum law, one congruence containing Midy, Martin, casting out nines and both alternating laws; BBP digit extraction verified as the same modular exponentiation. Blind 3 of 3.
+- **L4181** — alternating block sums and the `bᵃ+1` companion to Midy–Martin. Blind 6 of 7.
+- **L4177** — alternating digit sums; four theorems; the 382/47 position verified and the −1/φ² monodromy reading retired. Blind 7 of 7.
+- `notes/DCF_collision_register_20261224.md` — register of numbers arriving twice by unrelated routes, each with both origins named.
+- `rounds/RECORD_reconciliation_L4201.md` — itemised reconciliation of L4141–L4201 against the previous record line.
+
+### Changed
+- **Running record reconciled** from 720 of 1,001 (at L4137) to **778 of 1,067, plus 3 split** (at L4201). See the reconciliation file for the per-round tally and the eight failures.
+- `handoff/H2_FORMULAS_THEOREMS.md` — the master law, its exact form, the complementation correction and the literature verdict added to section A3.
+
+### Fixed
+- **L4181** corrected L4177's base-general hypothesis: the condition is `gcd(n, b+1) = 1`, not "b+1 does not divide n". Base 10 hid the difference because 11 is prime; bases 5, 7, 8, 9, 11, 13, 14 and 15 all violate the weaker wording. No base-10 statement changed.
+
+### Notes on prior art
+- **L4165** — the Tonnetz torus criterion is Catanzaro (2011) Theorems 15 and 23; enumeration is Altshuler (1973). The novelty claim was withdrawn; the blind confirmations stand.
+- **L4189** — the alternating *divisibility rule* is classical. The alternating *Midy theorem* is absent from the Ginsberg → Gupta–Sury → Lewittes → Martin → Tripathi (2021) chain, which treats only plain block sums. No priority is claimed.
+
+## v1.4.0 — 2026-12-12
+- Phone bundle 6.24 (gene finder v2.35, self-test 270/270); Manuscripts 1–3; rounds up to L4109. Zenodo: 10.5281/zenodo.25116756.
