@@ -11,6 +11,8 @@
 | **11** | **b + 1** in base 10, which is why the alternating digit sum is a multiple of 11 | the side length of the 11×11 square from the square-star Pell equation 3(2n−1)² − 2m² = 1 | **yes** — one is an artefact of base 10 and reads 17 in base 16; the other has no base at all | L4185 |
 | **30** | f(11) = 30 Tonnetz tori in 11-TET | f(12) = 30 Tonnetz tori in 12-TET | **yes** — two different paths through (J₂(n) − c(n)φ(n))/2 reaching the same value | L4185 |
 | **121 = S₅ and 61 = H₅** | the 11×11 grid's cell count and centre value | the Tonnetz lattice hexagram and the lattice ball of radius 4 | **shared count, not shared shape** — a square array is not a patch of a triangular lattice | L4185 |
+| **37** | S₃ = 6·3·2 + 1, the third star number | H₄ = 3·4·3 + 1, the fourth centred hexagonal number | **yes** — two different index positions in two different families, meeting because 2n(n−1) = m(m−1) has the solution (3,4) | L4193 |
+| **six-fold symmetry** | the six equatorial lobes of hydrogen's real f orbital, m = ±3 | the six neighbours of each cell in the Eisenstein torus ℤ[ω]/(z) | **yes, pending** — one comes from SO(3) representations, the other from the units of ℤ[ω]; no shared cause found | L4193 |
 
 ## Evidence that the two 11s are independent [V, L4185]
 The reciprocals of the grid's own numbers behave **oppositely** under the mod-11 law:
@@ -28,6 +30,8 @@ Not collisions, but in the same spirit — numbers that look like discoveries an
 - **671 = 11 × 61** is the magic constant of any 11×11 Siamese square, since the constant is always n(n² + 1)/2 = n × centre. **Column sums of 671 carry no information beyond "11×11".**
 - **S₅ = 2H₅ − 1**, so 61 = (121+1)/2 is forced once 121 is chosen.
 - **S_n = H_n + 6T_(n−1)**, so 121 = 61 + 60 is an identity, not an observation.
+- **671 is not a Loeschian number [V, L4193]** — no a² − ab + b² equals 671 — so the magic constant is not a hexagonal torus of any kind. A negative worth keeping on the record.
+- **121 is a torus, but not a Tonnetz torus [P, L4193]**: 11 ≡ 2 (mod 3) is inert in ℤ[ω], so ℤ[ω]/(11) = GF(121) has additive group (ℤ/11)², which is not cyclic. 61 ≡ 1 (mod 3) splits, so its quotient is cyclic and *is* a Tonnetz complex. **The two numbers are tori of different kinds, not two steps of one chain.**
 
 ## Summary
 Four collisions are on the record with both origins named: the two 24s, the two 11s, f(11) = f(12) = 30, and the 121/61 count-versus-shape case. Three further numbers are recorded as determined rather than discovered, 671 chief among them.

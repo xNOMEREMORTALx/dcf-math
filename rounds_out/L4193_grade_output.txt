@@ -1,0 +1,6 @@
+P1: 8/8 inert primes give degree-6 chi-0 genus-1 tori -> PASS
+P2: 12/12 split primes give 2 cube roots with 1+t+t^2=0 -> PASS
+P4: prime non-complementary vanishings = 0 (of 3445 prime vanishings, 48179 cases) -> PASS
+P6: divisor explains 1.0 of 7037 composite non-complementary vanishings -> PASS
+P7: 7/7 real harmonics give exactly 2m equatorial lobes -> PASS
+TOTAL 5 of 5
