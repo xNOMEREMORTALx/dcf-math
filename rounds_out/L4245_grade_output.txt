@@ -1,0 +1,5 @@
+J1: 22 distinct (b,c) points from 56 transitions -> PASS
+J2: components = 5 (control mean 5.572, control connected rate 0.0013) -> FAIL
+J3: fill 0.4074 vs matched control 0.4121 -> enrichment 0.9886 -> PASS
+J4: 11 of 12 pitch classes hit: {'0': 6, '2': 9, '3': 3, '4': 2, '5': 3, '6': 7, '7': 4, '8': 2, '9': 5, '10': 7, '11': 8} -> PASS
+TOTAL 3 of 4
