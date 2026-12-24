@@ -1,0 +1,7 @@
+V1: 39/39 cases: complement pairing and permutation -> PASS
+V2: 39/39 cases: centre cell = (n^2+1)/2 -> PASS
+V3: 8/8 orders: all four properties at once -> PASS
+V4: 8/8 orders: de la Loubere pairs about one centre of value (n^2+1)/2 -> PASS
+V5: correct constants pair all cells in 8/8 orders; zero constants did not -> PASS
+V6: matrix counts {11: 5600, 13: 12960} against predicted {11: 5600, 13: 12960} -> PASS
+TOTAL 6 of 6

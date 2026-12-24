@@ -5,6 +5,7 @@ All notable changes to this repository. Rounds are numbered L####, in steps of 4
 ## Unreleased
 
 ### Added
+- **L4213** — pandiagonality and the 122-complement pairing shown compatible: the first is a property of the matrix, the second of the constants, which always exist and are unique mod n. Exhibits an 11×11 square with all 44 lines at 671, all 121 cells pairing to 122, and 61 at centre; counts exactly `(n−3)(n−4)·φ(n)²` such constructions (5600 at n = 11). Closes E30 and **retracts the L4209 caveat**. Blind 6 of 6.
 - **L4209** — classification of realisable constant-direction sets: a unit-determinant construction excludes exactly two projective directions per prime, so there is no linear magic square of even order, none with a constant diagonal when 3 | n, and a fully pandiagonal one for every order coprime to 6. Closes E29 (permutation iff gcd(D,n) = 1) and **refutes my own lead E28**. Exhibits a fully pandiagonal 11×11 square, matrix (1,2,1,3), with all 44 lines summing to 671. Blind 6 of 6.
 - **L4205** — closed-form count of constant-sum directions: exactly `φ(n)` for the de la Loubère square (its determinant is 1), and `φ(n)²·∏_{ℓ|gcd(D,n)} ℓ/(ℓ−1)` for any linear construction with determinant D. Closes leads E24 and E25. The `gcd(n,6) = 1` pandiagonality condition falls out, and (1,−1) is shown constant for no n. Blind 4 of 4 over 440 (matrix, order) cases.
 - **L4201** — closed form of the de la Loubère square, `A(i,j) = n·((i+j+(n+1)/2) mod n) + ((i+2j+1) mod n) + 1`; the direction rule (a loop sum is offset-independent iff `gcd(p+q,n) = gcd(p+2q,n) = 1`), closing lead E21; the `−n, 0, +n` deviation law proved, closing E22. Blind 4 of 4 over 210 (order, direction) cases.
@@ -18,6 +19,7 @@ All notable changes to this repository. Rounds are numbered L####, in steps of 4
 - `rounds/RECORD_reconciliation_L4201.md` — itemised reconciliation of L4141–L4201 against the previous record line.
 
 ### Changed
+- **L4209's caveat retracted by L4213**: the pandiagonal 11×11 square does *not* lose the 122-pairing or the central 61. That report's square was built with zero constants; with the correct constants all 121 cells pair and the centre is 61.
 - **L4205's "coincidence" wording amended by L4209**: within the linear family, pandiagonality holds *exactly* when `gcd(n,6) = 1` — derived, not observed. The classical theorem, which concerns all squares, is still not claimed.
 - **Running record reconciled** from 720 of 1,001 (at L4137) to **778 of 1,067, plus 3 split** (at L4201). See the reconciliation file for the per-round tally and the eight failures.
 - `handoff/H2_FORMULAS_THEOREMS.md` — the master law, its exact form, the complementation correction and the literature verdict added to section A3.
