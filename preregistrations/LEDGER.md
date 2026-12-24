@@ -452,3 +452,6 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | preregistrations/PREREGISTERED_L4185_master_law.txt | `22338ece18992cb626b06e1c250cbcfaaf3dab8869b03cfd527d7d6355d06cb2` |
 | rounds/dcf_master_L4185.py | `ecdb5cd6fd1732b6508e9e42859b728245c4d87df67adc42c4ffdeb92cb4b612` |
 | rounds/dcf_grade_L4185.py | `e2fe891ba4d5052bb46558feddbb0b5e9c3079147196cac2e83ca59966b2216f` |
+| preregistrations/PREREGISTERED_L4189_identity.txt | `1c42c393cf14296aa5b9e31a89c1a409385ce86246b0c9fd2d1086b73a73f7e4` |
+| rounds/dcf_ident_L4189.py | `0e5775b6e569f9ef6b8bdf2c3b33ad7598b4df5db52ca19b455125fd02921ac2` |
+| rounds/dcf_grade_L4189.py | `dca9c492832a2e1dc4925351778f8aa279157d500d4e401c44265074f04b0c3d` |

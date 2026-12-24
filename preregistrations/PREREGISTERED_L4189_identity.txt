@@ -1,0 +1,36 @@
+DCF L4189 - The exact remainder identity behind the alternating block sum, and the master law in bases 2..16.
+Gary NOMEREMORTAL Mason - frozen 2026-12-23 BEFORE computing anything in the blind range.
+
+BACKGROUND. L4181 proved a DIVISIBILITY statement: c even and gcd(n, b^a + 1) = 1 implies (b^a + 1) divides the
+alternating block sum S. L4185 showed every digit-sum law is one evaluation of the digit polynomial. This round
+replaces the divisibility statement with an EXACT identity, derived from the remainder sequence r_k = b^(ak) mod n
+and the telescoping B_k = (r_k * b^a - r_(k+1)) / n:
+
+    n * S  =  T * (b^a + 1),    S = sum_(k=0..c-1) (-1)^k B_k,    T = sum_(k=0..c-1) (-1)^k (b^(ak) mod n),  c even.
+
+ This gives L4181 as an immediate corollary (b^a + 1 divides n*S, so it divides S when gcd(n, b^a+1) = 1), and it
+ gives something the divisibility statement cannot: S = 0 if and only if T = 0, since b^a + 1 > 0.
+
+BLIND RANGE: bases b = 2..16, n = 400..1500, block sizes a = 1..6, c even. Master-law moduli m = 3, 7, 11, 13, 17,
+ 19, 23, 37, 41, 73, 101, 137. DEVELOPMENT ALREADY SEEN: bases 2..16, n < 400, a = 1..6 (6,427 cases) - the identity
+ held in all of them and S = 0 agreed with T = 0 in all 2,044 vanishing cases. Base 10 n <= 30000 was seen in L4181
+ and L4185. So K1, K2 and K3 are confirmations on fresh n, and K4/K5 are the real forecasts.
+
+PREDICTIONS
+ K1 THEOREM. n*S = T*(b^a + 1) in every blind case. PASS iff 0 violations.
+ K2 THEOREM. S = 0 if and only if T = 0. PASS iff 0 disagreements.
+ K3 THEOREM [lead E13]. The L4185 master law holds in every base 2..16, not only base 10: ord_m(b) | L and
+    gcd(n, m) = 1 implies m divides the weighted digit sum at x = b mod m. PASS iff 0 violations.
+ K4 FORECAST [lead E8]. The share of cases with S = 0 lies in [0.20, 0.42]. (Development: 0.318.)
+ K5 FORECAST [lead E8]. The classical complementary-period condition (c = 0 mod 4 AND n divides b^(L/2) + 1) is
+    SUFFICIENT but NOT NECESSARY for S = 0, and explains only part of the vanishing cases: its share of the S = 0
+    cases lies in [0.35, 0.68]. (Development: 0.523.) This is the content of the round - if it passes, roughly half
+    of all vanishing alternating block sums are NOT explained by Midy complementation, and the T criterion is what
+    explains them.
+ K6 CONSISTENCY. Wherever gcd(n, b^a + 1) = 1, (b^a + 1) divides S, i.e. the identity reproduces L4181's theorem
+    with no disagreement. PASS iff 0 violations.
+
+Stated in one direction only where it is an implication, per the L4181 G6 lesson. EXPECTATION RECORDED NOW: K1, K2,
+K3, K6 should pass (theorems). K4 I rate 85%. K5 is the genuine forecast and I rate it 70%.
+HARNESS dcf_ident_L4189.py; GRADER dcf_grade_L4189.py reads only the raw output. Raw output committed before grading.
+Failures stand.
