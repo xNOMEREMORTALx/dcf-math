@@ -1,0 +1,32 @@
+DCF L4177 - Alternating digit sums of reciprocal periods: four laws and two forecasts, blind on n = 301..20000.
+Gary NOMEREMORTAL Mason - frozen 2026-12-23 BEFORE computing anything for n > 300.
+
+ORIGIN. Gary's observation: for 1/7 = 0.(142857), -1+4-2+8-5+7 = 11, and reversing the period gives -11; he reports the
+same for other multiples of 7 and asks what these numbers have in common.
+
+CONVENTION (fixed here, and it matters): A(period) = sum_{i=1..L} (-1)^i d_i, i.e. the FIRST digit of the period carries
+a minus sign, exactly as in Gary's 1/7 line. The opposite convention negates every A below. Periods are strict (the
+pre-period, from factors 2 and 5, is excluded); L = ord_n(10).
+
+THE FOUR LAWS, derived this round and proved in the report; all four are THEOREMS, so a pass carries little information
+and only a violation would be news. They are tested because a violation would mean the proof or the harness is wrong.
+ D1 If L is even and 11 does not divide n, then 11 divides A.
+ D2 If the period is Midy (d_j + d_{j+L/2} = 9 for all j) and L = 0 (mod 4), then A = 0 exactly.
+ D3 If the period is Midy, L = 2 (mod 4) and 11 does not divide n, then A is an ODD multiple of 11, so |A| >= 11.
+ D4 If L is even, reversing the period negates A.
+PASS for each: 0 violations over the blind range.
+
+THE TWO FORECASTS (these are the real content of the round).
+ D5 Over all blind n with even L and 11 not dividing n, the sample standard deviation of A / sqrt(L) lies in [2.3, 3.4].
+    (A random-digit model gives sqrt(8.25) = 2.872; development n < 300 gave 2.645 over 73 cases.) PASS iff inside.
+ D6 Among blind Midy cases with L = 2 (mod 4), 11 not dividing n and L >= 100, the share with |A| exactly 11 is below
+    0.25. (Development: 0 of 6.) PASS iff below 0.25, and the round reports the count; if fewer than 10 such cases occur
+    in the blind range the prediction is NOT GRADED and is reported as development.
+ D7 Among blind Midy cases with L = 2 (mod 4) and 11 not dividing n, MORE than 60% have A > 0. (Development: 25 of 27 =
+    0.926, with 139 and 197 the only negatives; I do not know a reason for the bias, so this is a genuine forecast.)
+    PASS iff the share exceeds 0.60.
+
+DEVELOPMENT ALREADY SEEN (excluded from grading): all n < 300. The blind range is n = 301..20000.
+EXPECTATION RECORDED NOW: D1-D4 should pass. D5 I rate 85%, D6 80%, D7 65%.
+HARNESS dcf_altsum_L4177.py; GRADER dcf_grade_L4177.py reads only the raw output. Raw output is committed before
+grading. Failures stand.
