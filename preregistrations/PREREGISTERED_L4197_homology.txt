@@ -1,0 +1,38 @@
+DCF L4197 - Lead E18: are the magic square's rows and columns the homology cycles of the Eisenstein torus, and along
+which lattice directions is a Siamese square constant-sum?
+Gary NOMEREMORTAL Mason - frozen 2026-12-24 BEFORE computing anything in the blind ranges.
+
+BACKGROUND. L4193 realised the star number 121 as the Eisenstein torus Z[w]/(11) = GF(121), additive group (Z/11)^2 -
+ the 11 x 11 grid - with every vertex of degree 6, chi = 0 and toric-code GSD = 4. With the canonical basis {1, w},
+ the three undirected edge directions of the triangular lattice are (1,0), (0,1) and (1,1), since w^2 = -1 - w.
+ The direction (1,-1) is NOT a lattice direction.
+
+DEVELOPMENT ALREADY SEEN: Siamese squares of orders 5, 7, 11, 13. All rows, all columns AND all broken diagonals in
+ direction (1,1) summed to the magic constant; the (1,-1) direction gave exactly m distinct values each time (at
+ m = 11: 66, 187, ..., 1276). Nothing about homology has been computed yet.
+
+PREDICTIONS
+ Q1 THEOREM. In the Eisenstein complex on (Z/m)^2, every row loop, column loop and (1,1)-diagonal loop is a GF(2)
+    cycle (empty boundary), every one is non-trivial in H_1 (not a boundary), and dim H_1(T^2; GF(2)) = 2.
+    Blind m = 17, 19, 23 (m = 5, 7, 11, 13 are confirmations). PASS iff all clauses hold for every m tested.
+ Q2 THEOREM. All m rows lie in ONE homology class, and all m columns lie in one class. PASS iff so for every m.
+ Q3 THEOREM. The diagonal class is the sum of the row and column classes over GF(2), since (1,1) = (1,0) + (0,1).
+    PASS iff so for every m.
+ Q4 THE HONEST NEGATIVE, and the point of the round. GF(2) homology CANNOT explain the square's behaviour: over GF(2)
+    the directions (1,1) and (1,-1) reduce to the SAME class, yet the square is constant-sum along (1,1) and not
+    along (1,-1). So the three constant-sum directions are a statement about INTEGER winding numbers, not about the
+    Z_2 toric code. PASS iff the harness confirms both halves: (1,-1) is not a lattice loop of the complex, AND the
+    square's (1,-1) sums are non-constant while its (1,1) sums are constant.
+ Q5 BLIND EXTENSION of the square property to orders not yet seen. For every odd m tested, the Siamese square is
+    constant-sum along (1,0), (0,1) and (1,1), and NOT along (1,-1), where it takes exactly m distinct values.
+    Blind m = 15, 21, 25, 27, 33. PASS iff all five satisfy every clause.
+ Q6 GENUINE FORECAST. Fully pandiagonal magic squares do not exist for orders divisible by 3, so m = 15, 21, 27 and
+    33 are the real test of Q5: I predict the single-direction (1,1) constancy SURVIVES there anyway, because it is
+    weaker than pandiagonality. PASS iff sq_diag_constant is true for every m divisible by 3 in the blind set.
+    I rate this 65%.
+
+EXPECTATION: Q1, Q2, Q3 should pass (theorems). Q4 I rate 90% and it is deliberately framed so that a pass is a
+NEGATIVE result about the toric-code reading. Q5 I rate 70%, Q6 65%. If Q6 fails it kills the clean "three lattice
+directions" statement for orders divisible by 3, and that failure will stand.
+HARNESS dcf_homology_L4197.py; GRADER dcf_grade_L4197.py reads only the raw output. Raw output committed before
+grading. Failures stand.
