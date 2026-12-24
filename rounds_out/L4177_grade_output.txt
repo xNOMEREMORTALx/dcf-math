@@ -1,0 +1,8 @@
+D1: violations=0 -> PASS
+D2: violations=0 -> PASS
+D3: violations=0 -> PASS
+D4: violations=0 -> PASS
+D5: sd(A/sqrt L)=2.683432 over 5728 cases -> PASS
+D6: share |A|=11 at L>=100 is 0.12565 over 1154 cases -> PASS
+D7: share A>0 is 0.801514 over 1189 cases -> PASS
+TOTAL 7 of 7
