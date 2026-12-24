@@ -1,0 +1,4 @@
+H1: violations=0 over 8875 cases -> PASS
+H2: disagreements=0 over 3227 checks -> PASS
+H3: share W=0 when gcd>1 is 0.055905 over 1431 cases -> PASS
+TOTAL 3 of 3
