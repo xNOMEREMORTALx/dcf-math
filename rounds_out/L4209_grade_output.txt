@@ -1,0 +1,7 @@
+U1: 176/176 cases: permutation iff gcd(D,n)=1 -> PASS
+U2: 142/142 unit-determinant cases exclude exactly 2 points per prime -> PASS
+U3: 11/11 even orders admit NO rows+columns construction -> PASS
+U4: 7/7 orders divisible by 3 admit NO rows+columns+diagonal construction -> PASS
+U5: 8/8 orders coprime to 6 admit a fully pandiagonal construction -> PASS
+U6: 7/7 orders: de la Loubere excludes exactly the two diagonals mod 3 -> PASS
+TOTAL 6 of 6
