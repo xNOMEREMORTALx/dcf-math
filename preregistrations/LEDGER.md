@@ -495,3 +495,6 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | preregistrations/PREREGISTERED_L4241_spectra.txt | `042f67906224f4b1aae4c7a4c4bda7e9c2ba034d36e16396f2c2c3d49dd50eff` |
 | rounds/dcf_spectra_L4241.py | `aa2eac6856a2887bde85d6652f94aa04065e9e345d251736d19c77b784f9f9f9` |
 | rounds/dcf_grade_L4241.py | `ee8fe21453d3019de299861410156913a339f82ea98c4a8d13ea53a0916e7573` |
+| preregistrations/PREREGISTERED_L4245_tonnetz_spec.txt | `e2ddb2524dc0f8d0e851bc49aabe5fc0cc16c038fbf311a4e909ade49ad29e11` |
+| rounds/dcf_tonnetz_spec_L4245.py | `ca6eaaa4b7cd4f51820b9150b012f6ae35c9bd84b7100a428e9f2ef732beaf8e` |
+| rounds/dcf_grade_L4245.py | `8729b96d2f80df67dccbf8d23ae72937e5619559222d122ae24cb9e1fa507a41` |

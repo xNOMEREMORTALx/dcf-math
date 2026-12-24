@@ -1,0 +1,32 @@
+DCF L4245 - Lead E46: where do hydrogen's 5-limit transitions sit on the Tonnetz lattice?
+Gary NOMEREMORTAL Mason - frozen 2026-12-24 BEFORE computing any coordinate.
+
+BACKGROUND. L4241 proved hydrogen's wavenumbers are exact rationals (n2-n1)(n2+n1)/(n1 n2)^2, that a transition is
+ 5-limit exactly when n1, n2, n2-n1 and n2+n1 are all 5-smooth, and that 56 of the 435 transitions with n2 <= 30
+ qualify. A 5-limit rational is 2^a 3^b 5^c, and the Tonnetz quotients out the octave, so each such transition has
+ a POINT (b, c) on the Tonnetz lattice. This round asks what that set of points looks like - the one place the
+ spectral work can genuinely join the torus work.
+
+DEVELOPMENT ALREADY SEEN: the 56 transitions and their fractions from L4241. No (b, c) coordinate has been computed,
+ and nothing about connectivity, compactness or pitch classes has been looked at.
+
+PREDICTIONS
+ J1 BLIND. The 56 transitions collapse onto far fewer distinct lattice points, because many share a ratio up to
+    octaves: the number of distinct (b, c) is at most 30. PASS iff so. I rate this 75%.
+ J2 BLIND, the question Gary's lead asks. The point set is CONNECTED under the three Tonnetz edge directions
+    (1,0), (0,1), (1,1) - that is, it forms one contiguous patch of harmonic space rather than scattered islands.
+    PASS iff the component count is 1. I rate this 60%.
+ J3 THE CONTROL, applying lead E47 so this round is not decided by an unfair baseline. The hydrogen point set is
+    NOT more compact than chance: against sets of the SAME SIZE drawn from the SAME per-axis exponent ranges, the
+    fill-fraction enrichment lies in [0.7, 1.4]. PASS iff so. I rate this 70%. If hydrogen's points were markedly
+    more compact than matched random sets, THAT would be the finding; I predict they are not, and J2 passing
+    without J3 would mean only that small lattice sets are usually connected.
+ J4 BLIND. Mapping each transition to a pitch class by 7b + 4c mod 12 - the standard Tonnetz-to-twelve-tone map -
+    the 56 transitions hit at least 8 of the 12 classes. PASS iff so. I rate this 65%.
+
+HONEST NOTE recorded now: J2 alone proves nothing. A set of about twenty points inside a small bounding box is
+ connected most of the time by accident, which is exactly what J3's control measures. I will report the pair
+ together and will NOT describe a connected set as meaningful unless J3 also shows enrichment.
+EXPECTATION: J1 75%, J2 60%, J3 70%, J4 65%.
+HARNESS dcf_tonnetz_spec_L4245.py; GRADER dcf_grade_L4245.py reads only the raw output. Raw output committed before
+grading. Failures stand.
