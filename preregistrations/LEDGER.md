@@ -471,3 +471,6 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | preregistrations/PREREGISTERED_L4209_build.txt | `4ac19a3872f727dde1ac957a4a8bfd95a184a373c47cdf1f514d22d7ca47c8e8` |
 | rounds/dcf_build_L4209.py | `d5e9cc6a4185320d40e1accf0d51ae347ab88d9f98826f34efcc4d8c57a1f09f` |
 | rounds/dcf_grade_L4209.py | `42d78be0cca6b1a396504aa9ce473eec51872a618a2424459b94f8cc902e6f85` |
+| preregistrations/PREREGISTERED_L4213_qameah.txt | `34d4510c19564d1d8d59c4c9ac85246cd8fc3638452b778a5153afdfcefb8328` |
+| rounds/dcf_qameah_L4213.py | `7ce7816906d91d4b51b6c4ba11f1181e67706c8bae544a025709c7b76cb3cfe2` |
+| rounds/dcf_grade_L4213.py | `00004b509f876221783043651dc2c6df85d36e952d383bf75295d25a6ecbbb30` |
