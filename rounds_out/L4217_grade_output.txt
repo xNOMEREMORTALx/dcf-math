@@ -1,0 +1,6 @@
+Y1: 7 orders: twist with gcd(c,m)=1 gives cyclic Z/m^2, c=0 gives (Z/m)^2 -> PASS
+Y2: 7/7 orders: cube roots exist iff m = 1 mod 3 -> PASS
+Y3: free involutions found = 0 over 7 odd orders -> PASS
+Y4: Klein bottles with exactly 121 degree-6 cells found = 3 -> FAIL
+Y5: Mobius strips with chi=0 and one boundary circle = 3 of 3 sizes -> PASS
+TOTAL 4 of 5
