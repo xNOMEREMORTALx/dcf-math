@@ -1,0 +1,50 @@
+{
+ "range": [
+  400,
+  1500
+ ],
+ "bases": [
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
+ "amax": 6,
+ "master_moduli": [
+  3,
+  7,
+  11,
+  13,
+  17,
+  19,
+  23,
+  37,
+  41,
+  73,
+  101,
+  137
+ ],
+ "cases": 20668,
+ "K1_identity_violations": 0,
+ "K1_examples": [],
+ "K2_vanish_disagreements": 0,
+ "K6_L4181_violations": 0,
+ "K6_examples": [],
+ "K3_master_cases": 21467,
+ "K3_master_violations": 0,
+ "K4_zero_count": 5676,
+ "K4_share_zero": 0.274627,
+ "K5_explained": 2503,
+ "K5_share_explained": 0.44098
+}
