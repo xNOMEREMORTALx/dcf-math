@@ -1,0 +1,19 @@
+{
+ "range": [
+  301,
+  20000
+ ],
+ "D1_violations": 0,
+ "D2_violations": 0,
+ "D3_violations": 0,
+ "D4_violations": 0,
+ "examples": [],
+ "even_L_cases": 5728,
+ "sd_A_over_sqrtL": 2.683432,
+ "mean_A_over_sqrtL": 1.115213,
+ "share_A_zero": 0.26676,
+ "midy2_cases": 1189,
+ "midy2_share_A_positive": 0.801514,
+ "midy2_longL_cases": 1154,
+ "midy2_longL_share_absA_11": 0.12565
+}
