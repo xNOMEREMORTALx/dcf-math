@@ -1,0 +1,5 @@
+Z1: torus121 dims by prime {'2': 2, '3': 2, '5': 2, '7': 2, '11': 2, '13': 2} -> PASS
+Z2: klein121 dims by prime {'2': 2, '3': 1, '5': 1, '7': 1, '11': 1, '13': 1} -> PASS
+Z3: p = 2 is the unique prime failing to separate the two surfaces -> PASS
+Z4: 384 tori (F_3 dims [2]) vs 63 non-tori (F_3 dims [2]) -> FAIL
+TOTAL 3 of 4
