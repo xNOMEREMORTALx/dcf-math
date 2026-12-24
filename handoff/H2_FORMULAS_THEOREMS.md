@@ -81,6 +81,14 @@
   - **Every number with period exactly 24 divides 10²⁴ − 1:** there are 1,756 such numbers. **Exactly three are triangular:** 2701 (T₇₃), 37401 (T₂₇₃), 862641 (T₁₃₁₃).
   - **153 = T₁₇** is the smallest triangular number with period 16 (L3985, exact; descriptive).
 - **Fibonacci digital roots [P]:** they repeat every 24 (the Pisano period mod 9). One cycle sums to **117**.
+- **Alternating digit sums, the mod-11 companions [P][B, L4177]:** write A = Σᵢ (−1)ⁱ dᵢ over the period, the first digit negative. Since 10 ≡ −1 (mod 11), A ≡ R (mod 11) for even L, where R is the repetend integer. Hence, all **determined** (audit clause 9), never to be reported as findings:
+  - **L even and 11 ∤ n ⇒ 11 | A.**
+  - **Reversing the period, or rotating it by an odd number of places, negates A.**
+  - **Midy with L ≡ 0 (mod 4) ⇒ A = 0 exactly.**
+  - **Midy with L ≡ 2 (mod 4) and 11 ∤ n ⇒ A is an odd multiple of 11**, so |A| ≥ 11. This forces 1/7 (L = 6) to A = ±11.
+  - **Otherwise A is unstructured:** its spread is 2.68√L against a random-digit model's 2.872√L (blind, 5,728 periods), and only 12.6% of long Midy L ≡ 2 periods still give exactly ±11.
+  - **Only 11 | A, the parity of A, and A = 0 are invariant;** the sign and size depend on where the cycle is cut.
+  - **Together with the digit-sum laws: the digit sum is governed by 9, the alternating digit sum by 11.**
 - **Repdigit identity [P] (L3709):** 444·12 = 666·8 = 888·6 = 5,328 = 144·37.
 
 ## A4. π positions (all mpmath-verified, L3985)
