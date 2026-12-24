@@ -446,3 +446,6 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | preregistrations/PREREGISTERED_L4177_alternating_sums.txt | `20ae717e7d53af60103ba4e04b15f50d14acc854c00b1742bd86c37d7832dbc2` |
 | rounds/dcf_altsum_L4177.py | `9e1fb6e209264fe9ac335c59b2fd15744a2a4e0e4d515d80ce800d42a4b732aa` |
 | rounds/dcf_grade_L4177.py | `396b7e400393404630c4e8477635c567fe66bff404550215ee680e2bb9854af0` |
+| preregistrations/PREREGISTERED_L4181_alt_block_sums.txt | `05a1d22c883819d7bfeb0eb474db3529491e95d140b72fe063d63cd7d4867348` |
+| rounds/dcf_altblock_L4181.py | `8ad8e86f09e92d2aa872cddca67ee4e635d949f4daff32f50d9d8190193504fc` |
+| rounds/dcf_grade_L4181.py | `caad261ce4d4a987d525e5ce05dacc22274c7567bd1f96251bd07d5b352b8650` |

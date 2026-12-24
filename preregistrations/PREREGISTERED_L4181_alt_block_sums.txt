@@ -1,0 +1,40 @@
+DCF L4181 - The b^a + 1 companion to Midy/Martin block sums: base-b generalisation and alternating block sums.
+Gary NOMEREMORTAL Mason - frozen 2026-12-23 BEFORE computing anything in the blind ranges.
+
+ORIGIN. Leads [E2] and [E3] of L4177. L4177 proved four laws about the alternating DIGIT sum in base 10, governed by 11.
+This round generalises them in two directions at once and tests the result blind.
+
+THE THEOREM (proved in the report). Let 1/n have strict period of length L in base b (gcd(n, b) = 1), split into c
+blocks of a digits, L = a*c, with B_k the k-th block read as a base-b number. Write S = sum_k (-1)^k B_k.
+ Since b^a = -1 (mod b^a + 1), the repetend integer R = (b^L - 1)/n satisfies R = +-S (mod b^a + 1). If c is even then
+ (b^a + 1) divides b^L - 1 = n*R, so:
+    if c is EVEN and gcd(n, b^a + 1) = 1, then (b^a + 1) divides S.
+ This is the exact companion of Martin's theorem (the PLAIN block sum is a multiple of b^a - 1). The a = 1 case is the
+ mod-(b+1) digit law; a = 1, b = 10 is the mod-11 law of L4177; a = 4, b = 10 has modulus 10001 = 73 * 137.
+ NOTE a correction to L4177 that this round makes: the right hypothesis is gcd(n, b+1) = 1, NOT "b+1 does not divide n".
+ They coincide in base 10 only because 11 is prime, which is why L4177 did not see it. Development in bases 2..16 with
+ n < 400 shows violations of the weaker form in bases 5, 7, 8, 9, 11, 13, 14, 15, and none of the corrected form.
+
+BLIND RANGES (nothing in them computed before this file was hashed and pushed)
+ Part A: bases 2..16, n = 400..2000.          Development already seen: n < 400 in those bases.
+ Part B: base 10, n = 3001..30000, block sizes a = 1..8.   Development already seen: n < 3000.
+
+PREDICTIONS
+ G1 Part A: L even and gcd(n, b+1) = 1  =>  (b+1) | A.  PASS iff 0 violations.
+ G2 Part A: Midy and L = 0 (mod 4)  =>  A = 0 exactly.  PASS iff 0 violations.
+ G3 Part A: Midy and L = 2 (mod 4)  =>  A has the parity of b-1 (so A is odd exactly when b is even, which is why base
+    10 forces |A| >= 11 but base 3 allows A = 0).  PASS iff 0 violations.
+ G4 Part A: L even => reversing the period negates A, in every base.  PASS iff 0 violations.
+ G5 Part B: c even and gcd(n, 10^a + 1) = 1  =>  (10^a + 1) | S, for every a = 1..8.  PASS iff 0 violations.
+ G6 Part B, the 73/137 case: among all n in the blind range with 8 | L, the alternating 4-digit block sum is divisible
+    by 10001 EXACTLY when gcd(n, 10001) = 1; that is, the exceptions are precisely the multiples of 73 or of 137.
+    PASS iff 0 counterexamples in both directions. (Development: n = 73 and n = 137 are the only failures below 3000.)
+ G7 Part B, GENUINE FORECAST, not a theorem: the share of blind cases with S exactly 0 lies in [0.20, 0.45], and the
+    share among c = 0 (mod 4) exceeds the share among c = 2 (mod 4) by at least 0.15. (Development: 0.342 overall,
+    0.501 against 0.170, a gap of 0.33. A one-directional implication is provable - complementary blocks with
+    c = 0 mod 4 force S = 0 - but the converse is FALSE, with 369 development counterexamples, so the size of the
+    share is not determined.)  PASS iff both hold.
+
+EXPECTATION RECORDED NOW: G1-G6 should pass (all are theorems). G7 is the real content and I rate it 75%.
+HARNESS dcf_altblock_L4181.py; GRADER dcf_grade_L4181.py reads only the raw output. Raw output committed before
+grading. Failures stand.
