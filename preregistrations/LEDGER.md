@@ -477,3 +477,6 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | preregistrations/PREREGISTERED_L4217_twist.txt | `55a1df2c66609ca4ddea8b236a470ab1e9a27d0097056ba86d66c72b67bfea16` |
 | rounds/dcf_twist_L4217.py | `c2b4647adcd3f9772b29366f9ee931776f3b8bb98197f472cff848abd5bb7ed5` |
 | rounds/dcf_grade_L4217.py | `918a3cfb9b27e04aa9a0c34f8d206a390aba3e06843f1528b4d0d79df703089c` |
+| preregistrations/PREREGISTERED_L4221_zn.txt | `432f46a34306bf99709bf2aab5631db696d695a20cd43a5277d36a3ef62ec8b9` |
+| rounds/dcf_zn_L4221.py | `5211782e4c3497e3ab18184f145e2dd76f89c5d2e8001ec7661ff5b9e36eeb56` |
+| rounds/dcf_grade_L4221.py | `fe9a07284c2b9014928a1a092b94af77ee7da6d15930e29fefc8135cbd0f710f` |

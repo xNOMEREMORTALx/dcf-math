@@ -1,0 +1,36 @@
+DCF L4221 - Leads E35 and A6: a Z_N code that separates orientable from non-orientable, and the even-n Tonnetz
+over-count. Gary NOMEREMORTAL Mason - frozen 2026-12-24 BEFORE computing anything about the Klein bottle or the
+Tonnetz complexes.
+
+BACKGROUND. L4197 found that GF(2) homology cannot separate the directions (1,1) and (1,-1), which retired the
+ toric-code reading of the magic square. L4217 found the same blindness again: the 121-cell torus and the 121-cell
+ Klein bottle have identical V = 121, E = 363, F = 242 and chi = 0, so the GF(2) count E - rank A - rank B = 2 - chi
+ gives GSD 4 for BOTH. Orientation lives in the SIGNS of the boundary maps, which GF(2) discards. L4173 left the
+ same shape of problem open as lead A6: at n = 20 there are 22 Tonnetz complexes with GSD 4 that are not tori.
+
+THE CLAIM. Compute dim H1(X; F_p) from the SIGNED integer boundary maps reduced mod p. For a closed surface,
+ H1(torus; Z) = Z^2 with no torsion, while H1(Klein; Z) = Z + Z/2. Tensoring with F_p kills the Z/2 for odd p but
+ keeps it for p = 2, so the Z_p quantum-double ground-state count should be p^2 for the torus at every p, and p^2
+ for the Klein bottle ONLY at p = 2, dropping to p^1 for every odd p.
+
+DEVELOPMENT ALREADY SEEN: the signed computation on small tori m = 3, 4, 5 at p = 2, 3, 5, all giving dim 2.
+ NOTHING about the Klein bottle or about any Tonnetz complex has been computed with signs.
+
+PREDICTIONS
+ Z1 THEOREM. The 121-cell torus gives dim H1 = 2 at every prime p in {2,3,5,7,11,13}, so Z_p GSD = p^2.
+    PASS iff all six give 2.
+ Z2 THEOREM, the point of the round. The 121-cell Klein bottle gives dim H1 = 2 at p = 2 - reproducing the GSD 4
+    that L4217 could not distinguish - and dim H1 = 1 at every odd prime, so Z_p GSD = p. PASS iff dim is 2 at p = 2
+    and 1 at p = 3, 5, 7, 11, 13.
+ Z3 CONSEQUENCE. p = 2 is therefore the UNIQUE prime that fails to separate the two surfaces; every odd prime
+    separates them, the smallest being 3 with 9 against 3. PASS iff Z1 and Z2 both hold, which makes this exact.
+ Z4 GENUINE FORECAST, lead A6. Among Tonnetz complexes on Z/n for n = 20, 22, 24 whose F_2 dimension is 2, the ones
+    that are NOT tori are separated from the tori by the F_3 dimension: every torus gives F_3 dimension 2, and at
+    least one non-torus gives something other than 2. PASS iff every torus gives 2 AND the non-tori do not all give
+    2. I rate this 65%: the non-tori may fail to be closed surfaces at all, in which case their dimensions could
+    scatter for reasons that have nothing to do with orientability, and I would then be separating them for the
+    wrong reason. If that happens I will say so rather than claim A6 closed.
+
+EXPECTATION: Z1 at 95%, Z2 at 85%, Z4 at 65%.
+HARNESS dcf_zn_L4221.py; GRADER dcf_grade_L4221.py reads only the raw output. Raw output committed before grading.
+Failures stand.
