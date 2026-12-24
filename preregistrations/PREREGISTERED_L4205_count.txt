@@ -1,0 +1,40 @@
+DCF L4205 - Leads E24 and E25: a closed-form count of the constant-sum directions of a linear magic-square
+construction, and what decides pandiagonality.
+Gary NOMEREMORTAL Mason - frozen 2026-12-24 BEFORE computing anything in the blind range.
+
+BACKGROUND. L4201 proved the de la Loubere square is A(i,j) = n*((i+j+(n+1)/2) mod n) + ((i+2j+1) mod n) + 1, and that
+ a loop in direction (p,q) has an offset-independent sum iff gcd(p+q, n) = 1 and gcd(p+2q, n) = 1. Generalise: a
+ LINEAR construction is a pair of forms u = a1 p + b1 q and v = a2 p + b2 q with determinant D = a1 b2 - a2 b1; a
+ direction counts iff both forms are units mod n.
+
+THE CLAIM. The map (p,q) -> (u,v) has determinant D. When gcd(D, n) = 1 it is a BIJECTION on (Z/n)^2, so the pairs
+ with both coordinates units number exactly phi(n)^2. For de la Loubere D = 1*2 - 1*1 = 1, a unit mod EVERY n, which
+ is why the count is always exactly phi(n)^2 pairs and, dividing by the free action of the units, phi(n) lines.
+ When a prime l divides both D and n the two forms become dependent mod l, and the condition collapses to "u is a
+ unit", giving l(l-1) pairs mod l in place of (l-1)^2. Hence the general count
+     phi(n)^2 * PRODUCT over primes l | gcd(D, n) of l/(l-1),
+ and 0 if either row vanishes mod such an l, since then one form is never a unit.
+
+DEVELOPMENT ALREADY SEEN: the de la Loubere count and line count for n = 3..25, and the gcd(n,6) comparison over the
+ same range. NOTHING about other coefficient matrices has been computed.
+
+BLIND RANGE: n = 26..80, matrices (a1,b1,a2,b2) = (1,1,1,2) de la Loubere, (1,2,2,1), (1,1,2,3), (1,3,2,1),
+ (2,1,1,3), (1,1,3,1), (1,4,2,3), (3,1,1,2). Determinants 1, -3, 1, -5, 5, -2, -5, 5.
+
+PREDICTIONS
+ S1 THEOREM. For de la Loubere the pair count is exactly phi(n)^2 and the line count exactly phi(n), for every blind
+    n. PASS iff both hold for all 55 orders.
+ S2 THEOREM. For de la Loubere the (1,1) diagonal is constant iff gcd(n,6) = 1, and the (1,-1) anti-diagonal is
+    constant for NO n (its u-coefficient is 0). PASS iff both hold for all 55 orders.
+ S3 THE GENUINE TEST, lead E25. For EVERY matrix and every blind n the pair count equals
+    phi(n)^2 * prod_{l | gcd(D,n)} l/(l-1), with the vanishing-row exception. PASS iff 0 disagreements across all
+    440 (matrix, order) cases. I rate this 75%: the singular-prime factor is derived but not checked, and prime
+    POWERS dividing both D and n are the case I am least sure of.
+ S4 CONSISTENCY. Wherever gcd(D, n) = 1 the count is exactly phi(n)^2, with no exceptions. PASS iff so.
+
+HONEST LIMIT RECORDED NOW. S2 reproduces the CONDITION of the classical theorem that pandiagonal magic squares exist
+ only for n coprime to 6, but it does NOT prove that theorem: mine is a statement about one construction's diagonal,
+ the classical one is about the existence of any pandiagonal square. The conditions coincide because the coefficient
+ pair is (1,1 | 1,2); I claim the coincidence, not the theorem.
+HARNESS dcf_count_L4205.py; GRADER dcf_grade_L4205.py reads only the raw output. Raw output committed before grading.
+Failures stand.
