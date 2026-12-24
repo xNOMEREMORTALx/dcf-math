@@ -1,0 +1,559 @@
+{
+ "n_transitions_with_dn": 7,
+ "fits": [
+  {
+   "from": [
+    5,
+    0,
+    0
+   ],
+   "to": [
+    4,
+    0,
+    0
+   ],
+   "npts": 8,
+   "rms": {
+    "linear": 0.1273,
+    "smoothstep": 0.1167,
+    "cosine": 0.1172,
+    "radial": 0.1134,
+    "energy": 0.1727
+   },
+   "best": "radial",
+   "best_physical": "radial",
+   "best_animation": "smoothstep",
+   "phys_gap": 0.0593
+  },
+  {
+   "from": [
+    4,
+    1,
+    1
+   ],
+   "to": [
+    5,
+    0,
+    0
+   ],
+   "npts": 11,
+   "rms": {
+    "linear": 0.2157,
+    "smoothstep": 0.2044,
+    "cosine": 0.2043,
+    "radial": 0.1996,
+    "energy": 0.2679
+   },
+   "best": "radial",
+   "best_physical": "radial",
+   "best_animation": "cosine",
+   "phys_gap": 0.0683
+  },
+  {
+   "from": [
+    5,
+    3,
+    1
+   ],
+   "to": [
+    6,
+    0,
+    0
+   ],
+   "npts": 7,
+   "rms": {
+    "linear": 0.0583,
+    "smoothstep": 0.0501,
+    "cosine": 0.0527,
+    "radial": 0.0495,
+    "energy": 0.0912
+   },
+   "best": "radial",
+   "best_physical": "radial",
+   "best_animation": "smoothstep",
+   "phys_gap": 0.0417
+  },
+  {
+   "from": [
+    6,
+    2,
+    1
+   ],
+   "to": [
+    5,
+    1,
+    1
+   ],
+   "npts": 18,
+   "rms": {
+    "linear": 0.5785,
+    "smoothstep": 0.5501,
+    "cosine": 0.5474,
+    "radial": 0.5898,
+    "energy": 0.5482
+   },
+   "best": "cosine",
+   "best_physical": "energy",
+   "best_animation": "cosine",
+   "phys_gap": 0.0416
+  },
+  {
+   "from": [
+    5,
+    1,
+    1
+   ],
+   "to": [
+    4,
+    1,
+    1
+   ],
+   "npts": 8,
+   "rms": {
+    "linear": 0.0582,
+    "smoothstep": 0.0083,
+    "cosine": 0.0128,
+    "radial": 0.0621,
+    "energy": 0.0819
+   },
+   "best": "smoothstep",
+   "best_physical": "radial",
+   "best_animation": "smoothstep",
+   "phys_gap": 0.0198
+  },
+  {
+   "from": [
+    4,
+    1,
+    1
+   ],
+   "to": [
+    3,
+    1,
+    1
+   ],
+   "npts": 7,
+   "rms": {
+    "linear": 0.0537,
+    "smoothstep": 0.0492,
+    "cosine": 0.0522,
+    "radial": 0.0409,
+    "energy": 0.1074
+   },
+   "best": "radial",
+   "best_physical": "radial",
+   "best_animation": "smoothstep",
+   "phys_gap": 0.0665
+  },
+  {
+   "from": [
+    3,
+    1,
+    1
+   ],
+   "to": [
+    2,
+    0,
+    0
+   ],
+   "npts": 6,
+   "rms": {
+    "linear": 0.0176,
+    "smoothstep": 0.0349,
+    "cosine": 0.04,
+    "radial": 0.0322,
+    "energy": 0.0727
+   },
+   "best": "linear",
+   "best_physical": "radial",
+   "best_animation": "smoothstep",
+   "phys_gap": 0.0405
+  }
+ ],
+ "best_counts": {
+  "radial": 4,
+  "cosine": 1,
+  "smoothstep": 1,
+  "linear": 1
+ },
+ "animation_wins": 2,
+ "physical_wins": 4,
+ "linear_wins": 1,
+ "mean_best_residual": 0.1395,
+ "phys_gaps": [
+  0.0593,
+  0.0683,
+  0.0417,
+  0.0416,
+  0.0198,
+  0.0665,
+  0.0405
+ ],
+ "E43_pairs": [
+  {
+   "dist": 0,
+   "duration": 3,
+   "from": [
+    5,
+    0,
+    0
+   ],
+   "to": [
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "dist": 1,
+   "duration": 7,
+   "from": [
+    5,
+    0,
+    0
+   ],
+   "to": [
+    4,
+    0,
+    0
+   ]
+  },
+  {
+   "dist": 0,
+   "duration": 3,
+   "from": [
+    4,
+    0,
+    0
+   ],
+   "to": [
+    4,
+    0,
+    0
+   ]
+  },
+  {
+   "dist": 1,
+   "duration": 3,
+   "from": [
+    4,
+    0,
+    0
+   ],
+   "to": [
+    4,
+    1,
+    0
+   ]
+  },
+  {
+   "dist": 1,
+   "duration": 5,
+   "from": [
+    4,
+    1,
+    0
+   ],
+   "to": [
+    4,
+    1,
+    1
+   ]
+  },
+  {
+   "dist": 3,
+   "duration": 10,
+   "from": [
+    4,
+    1,
+    1
+   ],
+   "to": [
+    5,
+    0,
+    0
+   ]
+  },
+  {
+   "dist": 2,
+   "duration": 6,
+   "from": [
+    5,
+    0,
+    0
+   ],
+   "to": [
+    5,
+    1,
+    1
+   ]
+  },
+  {
+   "dist": 0,
+   "duration": 2,
+   "from": [
+    5,
+    1,
+    1
+   ],
+   "to": [
+    5,
+    1,
+    1
+   ]
+  },
+  {
+   "dist": 1,
+   "duration": 5,
+   "from": [
+    5,
+    1,
+    1
+   ],
+   "to": [
+    5,
+    2,
+    1
+   ]
+  },
+  {
+   "dist": 0,
+   "duration": 2,
+   "from": [
+    5,
+    2,
+    1
+   ],
+   "to": [
+    5,
+    2,
+    1
+   ]
+  },
+  {
+   "dist": 1,
+   "duration": 4,
+   "from": [
+    5,
+    2,
+    1
+   ],
+   "to": [
+    5,
+    3,
+    1
+   ]
+  },
+  {
+   "dist": 5,
+   "duration": 6,
+   "from": [
+    5,
+    3,
+    1
+   ],
+   "to": [
+    6,
+    0,
+    0
+   ]
+  },
+  {
+   "dist": 2,
+   "duration": 14,
+   "from": [
+    6,
+    0,
+    0
+   ],
+   "to": [
+    6,
+    1,
+    1
+   ]
+  },
+  {
+   "dist": 1,
+   "duration": 7,
+   "from": [
+    6,
+    1,
+    1
+   ],
+   "to": [
+    6,
+    2,
+    1
+   ]
+  },
+  {
+   "dist": 1,
+   "duration": 5,
+   "from": [
+    6,
+    2,
+    1
+   ],
+   "to": [
+    6,
+    3,
+    1
+   ]
+  },
+  {
+   "dist": 0,
+   "duration": 2,
+   "from": [
+    6,
+    3,
+    1
+   ],
+   "to": [
+    6,
+    3,
+    1
+   ]
+  },
+  {
+   "dist": 1,
+   "duration": 4,
+   "from": [
+    6,
+    3,
+    1
+   ],
+   "to": [
+    6,
+    4,
+    1
+   ]
+  },
+  {
+   "dist": 0,
+   "duration": 2,
+   "from": [
+    6,
+    4,
+    1
+   ],
+   "to": [
+    6,
+    4,
+    1
+   ]
+  },
+  {
+   "dist": 1,
+   "duration": 5,
+   "from": [
+    6,
+    4,
+    1
+   ],
+   "to": [
+    6,
+    3,
+    1
+   ]
+  },
+  {
+   "dist": 0,
+   "duration": 2,
+   "from": [
+    6,
+    3,
+    1
+   ],
+   "to": [
+    6,
+    3,
+    1
+   ]
+  },
+  {
+   "dist": 1,
+   "duration": 5,
+   "from": [
+    6,
+    3,
+    1
+   ],
+   "to": [
+    6,
+    2,
+    1
+   ]
+  },
+  {
+   "dist": 0,
+   "duration": 4,
+   "from": [
+    6,
+    2,
+    1
+   ],
+   "to": [
+    6,
+    2,
+    1
+   ]
+  },
+  {
+   "dist": 2,
+   "duration": 17,
+   "from": [
+    6,
+    2,
+    1
+   ],
+   "to": [
+    5,
+    1,
+    1
+   ]
+  },
+  {
+   "dist": 1,
+   "duration": 7,
+   "from": [
+    5,
+    1,
+    1
+   ],
+   "to": [
+    4,
+    1,
+    1
+   ]
+  },
+  {
+   "dist": 1,
+   "duration": 6,
+   "from": [
+    4,
+    1,
+    1
+   ],
+   "to": [
+    3,
+    1,
+    1
+   ]
+  },
+  {
+   "dist": 3,
+   "duration": 5,
+   "from": [
+    3,
+    1,
+    1
+   ],
+   "to": [
+    2,
+    0,
+    0
+   ]
+  }
+ ],
+ "E43_corr": 0.5195
+}
