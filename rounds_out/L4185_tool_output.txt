@@ -1,0 +1,35 @@
+{
+ "range": [
+  601,
+  6000
+ ],
+ "moduli": [
+  7,
+  11,
+  13,
+  17,
+  19,
+  23,
+  29,
+  31,
+  37,
+  41,
+  43,
+  73,
+  89,
+  101,
+  137,
+  239,
+  271,
+  353,
+  449,
+  9091
+ ],
+ "cases": 8875,
+ "H1_violations": 0,
+ "examples": [],
+ "H2_special_checked": 3227,
+ "H2_disagreements": 0,
+ "H3_hypothesis_fails_cases": 1431,
+ "H3_share_W_zero": 0.055905
+}
