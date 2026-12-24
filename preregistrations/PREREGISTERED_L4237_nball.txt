@@ -1,0 +1,35 @@
+DCF L4237 - Leads E42 and E43: is the n ball's easing physical, and do transition durations scale with distance?
+Gary NOMEREMORTAL Mason - frozen 2026-12-24 BEFORE fitting any physical model.
+
+BACKGROUND. L4233 closed E41: the animation's interpolation is LINEAR, which no physical population transfer is,
+ so the blending is cosmetic. But one asymmetry stood out - the n ball was the ONLY eased component, best fitted by
+ smoothstep or cosine in 6 of 7 cases, while the l and m balls were straight lines. E42 asks whether that easing is
+ the one genuinely physical element: a plot whose radial scale follows <r> ~ n^2, or whose interpolation is linear
+ in energy E ~ -1/n^2, would make n(t) non-linear without any animator's easing.
+
+WHAT IS ALREADY SEEN: that the n ball is eased rather than linear, and the three animation models' residuals. The
+ two PHYSICAL parameterisations have NOT been computed or compared against anything.
+
+THE FIVE MODELS for n(t) across a transition n1 -> n2:
+  linear, smoothstep (3t^2-2t^3), cosine ((1-cos pi t)/2)   - animation
+  radial: n = sqrt(n1^2 + t(n2^2-n1^2))        - linear in <r>, physical
+  energy: n = 1/sqrt(1/n1^2 + t(1/n2^2-1/n1^2)) - linear in E, physical
+
+PREDICTIONS
+ G1 BLIND. The best model for the n ball is an ANIMATION ease - smoothstep or cosine - not a physical one. PASS iff
+    animation wins strictly more transitions than physical. I rate this 70%: everything else in L4233 said cosmetic,
+    but the n asymmetry is the one place a physical element could hide, which is why the lead was worth opening.
+ G2 BLIND, A LIMIT I EXPECT TO HOLD. The two physical models cannot be told apart at this precision: their RMS
+    residuals differ by less than the mean best-fit residual, so even if a physical model won, the round could not
+    say WHICH. PASS iff every computed radial-vs-energy gap is smaller than the mean best residual. Recorded so that
+    a physical win cannot later be reported as identifying a specific mechanism.
+ G3 BLIND, lead E43. Transition DURATION scales with the quantum-number distance travelled, |dn|+|dl|+|dm|:
+    the Pearson correlation over all transitions is positive and at least 0.30. PASS iff so. I rate this 65% - the
+    two long gaps of 14 and 17 frames may be editorial pauses unrelated to distance, which would flatten it.
+
+HONEST NOTE ON POWER, recorded now: there are only about seven transitions in which n changes at all. That is thin,
+and the ball position carries roughly 0.05 of measurement noise against a unit step, so a null result here means
+"cannot tell", not "no physical element". I will say so rather than claim E42 closed if the models tie.
+EXPECTATION: G1 at 70%, G2 at 80%, G3 at 65%.
+HARNESS dcf_nball_L4237.py; GRADER dcf_grade_L4237.py reads only the raw output. Raw output committed before
+grading. Failures stand.
