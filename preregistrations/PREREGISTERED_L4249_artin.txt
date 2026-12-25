@@ -1,0 +1,41 @@
+DCF L4249 - Gary's question: does the Riemann result touch our work, and were we close?
+Gary NOMEREMORTAL Mason - frozen 2026-12-24 BEFORE computing any density.
+
+THE NEWS, verified by web search before writing this file, not taken from memory. On 20 November 2026 Levent Alpoge,
+ a mathematician at Anthropic, announced an AI-assisted proof of the Riemann hypothesis developed with Claude,
+ INCLUDING the generalized Riemann hypothesis for Dirichlet L-functions. The Lean FRO and the Mathlib Initiative
+ certified the Lean statement and proof the following day. Science named AI in mathematics its 2026 Breakthrough of
+ the Year, citing it. Caveat recorded: as of late November no proof in ordinary mathematical prose existed, and
+ Smale's problem list calls it "formally proven but not yet digested". A separate, weaker August 2026 Anthropic
+ result had raised the proportion of zeros known to lie on the critical line from about 42 per cent to over 66 per
+ cent, and that report said plainly it was not a proof of RH.
+
+WERE WE CLOSE? No, and this round does not pretend otherwise. Nothing in L4153-L4245 bears on zeta zeros. Our
+ decimal-period work is about ord_n(b), our lattice work about Z[w] and the Tonnetz, our magic-square work about
+ linear constructions mod n. None of it approaches RH.
+
+BUT THERE IS ONE REAL CONNECTION, and it is downstream, not upstream. A prime p is FULL REPTEND in base b exactly
+ when 1/p has period p-1, i.e. when b is a PRIMITIVE ROOT mod p. The density of such primes is the subject of
+ ARTIN'S PRIMITIVE ROOT CONJECTURE, and Hooley proved Artin's conjecture in 1967 ASSUMING GRH. So every statement
+ this project has made about how often a reciprocal attains full period has been GRH-conditional all along. If the
+ certified proof stands, those statements become unconditional. That is the integration, and it is testable now.
+
+PREDICTIONS, all blind - no density has been computed.
+ L1 For base 10 the density of full reptend primes below 10^6 is Artin's constant A = 0.3739558136..., to within
+    0.004 absolute. PASS iff so.
+ L2 The Heilbronn-Lehmer correction is real and detectable. For bases whose squarefree part d is NOT 1 mod 4
+    (2, 3, 6, 7, 10, 11) the density is A; for bases with d = 1 mod 4 it is A(1 - prod_{q|d} 1/(q^2-q-1)), which
+    for base 5 is A*18/19 = 0.35427 and for base 13 is A*154/155 = 0.37155. PASS iff every one of the eight
+    non-perfect-power bases is within 0.004 of its own predicted value.
+ L3 Base 5 is measurably BELOW base 10: the observed density for 5 is at least 0.010 lower than for 10. PASS iff
+    so. This is the sharp test - it separates the corrected from the uncorrected case using our own arithmetic.
+ L4 Perfect powers have density exactly 0: bases 4 and 9 yield no full reptend primes at all, since a square is a
+    quadratic residue and its order divides (p-1)/2. PASS iff both counts are 0.
+
+HONEST LIMITS recorded now. (a) These are densities measured below 10^6, so agreement confirms Artin numerically,
+ not the proof. (b) A passing L1 does NOT mean our earlier work assumed GRH knowingly - it did not; the dependence
+ was implicit and this round is the first time the project has said so. (c) I am NOT claiming any part of our work
+ contributed to or anticipated the Riemann result. It did not.
+EXPECTATION: L1 85%, L2 70%, L3 80%, L4 95%.
+HARNESS dcf_artin_L4249.py; GRADER dcf_grade_L4249.py reads only the raw output. Raw output committed before
+grading. Failures stand.
