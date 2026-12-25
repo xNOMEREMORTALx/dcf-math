@@ -82,8 +82,20 @@ L4241 showed DNA's *lengths* carry no Bohr-radius quantisation. The remaining ca
 - **[E50] recorded**: exact rationals yes, lattice geometry no, nanometres never.
 - **[E48] closed negative**: pitch/rise = 10 is the base-pair count restated; every other DNA ratio needs a denominator of 17, 47 or 51.
 
+## [E54] UPDATE, same day — the condition can be struck, not merely annotated [L]
+Checked rather than assumed, as the sweep itself recommended. **ERH for Dedekind zeta functions over all number fields is formalised and independently verified.**
+
+- **12 December 2026** — OpenAI released a **145-page** manuscript, *The extended Riemann hypothesis for Dedekind zeta functions*, proving ERH **for every number field**, with a Lean formalisation of **1,081 modules and 199,784 lines** on top of Mathlib.
+- **Independently verified the same day** by Michael Rubinstein: *"complete; every check passed"* — all **1,083 files compile with no errors**, the theorems depend only on Lean's three standard axioms, and a full kernel replay accepted every file. A second outside check passed under Lean v4.34.1.
+- The method is **arithmetic tensor geometry**, wholly different from Alpöge's approach three weeks earlier.
+- Separately, **Alpöge announced ERH with Claude on 7 December**; those Lean statements are public but **the proofs were not at the time of writing**, so that announcement carries no weight here.
+
+> **ERH for Dedekind zeta over all number fields is exactly the hypothesis Hooley (1967) assumes.** So **Artin's primitive root conjecture is now unconditional**, and with it the density of full reptend primes — **0.3739558…** in base 10. **The condition on L4249's 37.4% figure can be struck, not merely annotated.**
+
+**Caveat kept [D]:** this rests on one group's proof, three weeks old, verified formally rather than digested mathematically. **The honest tag is now "unconditional given the December 2026 ERH formalisation (OpenAI), independently Lean-verified"** — which states what it rests on rather than hiding it.
+
 ## Potential leads for future research
-- **[E54 watch the Dedekind results]** Whether our density condition can be struck depends on the **December 2026 Dedekind/ERH formalisations**, not on the November one. They are weeks old and from a different group. **Re-check their status before any manuscript quotes an unconditional density.** This is now the only live dependency between this project and the Riemann news.
+- **[E56 recheck ERH digestion]** The formal verification is complete, but **mathematical digestion is not**. Before a manuscript asserts the full-reptend density flatly, re-check whether the community has accepted the ERH proof in prose as well as in Lean. The difference matters for how the claim is worded, not for whether it is true.
 - **[E55 a conditional-results register]** The GRH sweep found that almost nothing needed tagging — but only because someone looked. **A short standing list of which catalogue claims rest on unproved hypotheses, kept beside the collision register, would make the next such question a lookup instead of a sweep.**
 - **[E45, E40 carried]** The anomalous animation transition at frames 150–165; the colour-template frame reader.
 - **[E38, E39, E37, A6 reframed, E34, E32, E36, E16, E17, E4, E19, E20, A7, A8 carried]** As listed in `LEADS_consolidated_20261224.md`.
