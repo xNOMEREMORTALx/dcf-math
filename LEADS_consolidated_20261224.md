@@ -35,6 +35,13 @@ Open leads after rounds L4153–L4201. **Closed leads are listed at the end so t
 | **Quarantine** | Confirm the inventory list and add any Drive files that are LLM outputs; supply exact layouts for the 216-digit cube and the wheel-of-60 cardinal points so their sums can be verified. | **needs Gary** |
 | **Release** | `CITATION.cff` and the README DOI line are current for v1.4.0. A v1.5.0 release covering L4153–L4201 is ready to prepare when Gary wants to press Publish. | awaiting Gary |
 
+## Closed 25 December (see `notes/DCF_lead_sweep_20261225.md`)
+- **[E48]** DNA ratios — closed negative. Only pitch/rise = 10 is simple, and it restates the base-pairs-per-turn count.
+- **[E50]** spectral boundary — recorded: exact rationals usable, lattice geometry not, nanometres never.
+- **[E51]** GRH tagging — far narrower than proposed: per-prime facts are unconditional, and only L4249's density carries the condition.
+- **[E52]** corrected Artin law δ(a) = A·(1 − μ(d)·∏ 1/(q²−q−1)) recorded; the frozen pre-registration's version is wrong.
+- **[E53]** answered: Hooley needs ERH for Kummer extensions; the November Dirichlet GRH proof is insufficient, the December Dedekind results would suffice. The proof's "Artin" citation is Booker on Turing's method, not the primitive root conjecture.
+
 ## Closed in this stretch — do not re-open
 
 - **[T2]** Tonnetz characterisation — closed L4157/L4161; criterion then found to be **Catanzaro (2011)** prior art (L4165).
