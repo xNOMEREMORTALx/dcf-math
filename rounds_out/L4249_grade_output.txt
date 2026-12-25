@@ -1,0 +1,5 @@
+L1: base 10 density 0.375815 vs Artin 0.373956, error 0.00186 -> PASS
+L2: max error over the 8 non-perfect-power bases = 0.039173 -> FAIL
+L3: base 10 0.375815 minus base 5 0.393447 = -0.017632 -> FAIL
+L4: base 4 count 0, base 9 count 0 -> PASS
+TOTAL 2 of 4
