@@ -1,0 +1,31 @@
+{
+ "V": 120,
+ "edges": 720,
+ "faces": 1200,
+ "cells": 600,
+ "euler_V_E_F_C": 0,
+ "closed120": true,
+ "closed24": true,
+ "n_without_phi": 24,
+ "n_with_phi": 96,
+ "pisano_9": 24,
+ "pisano_10": 60,
+ "j_coeff": 196884,
+ "j_factorisation": {
+  "2": 2,
+  "3": 3,
+  "1823": 1
+ },
+ "j_divisible_by": {
+  "24": false,
+  "60": false,
+  "120": false,
+  "240": false
+ },
+ "j_any_divisible": false,
+ "monster_dim_196883_factors": {
+  "47": 1,
+  "59": 1,
+  "71": 1
+ }
+}
