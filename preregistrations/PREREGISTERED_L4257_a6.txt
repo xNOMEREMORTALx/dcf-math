@@ -1,0 +1,31 @@
+DCF L4257 - Lead A6 REFRAMED: is the even-n Tonnetz over-count entirely made of non-surfaces?
+Gary NOMEREMORTAL Mason - frozen 2026-12-26 BEFORE computing anything in the blind range.
+
+BACKGROUND. L4173 counted Tonnetz complexes on Z/n with toric-code GSD = 4 and found the count equals the closed
+ form f(n) = (J2(n) - c(n) phi(n))/2 EXACTLY for odd n, but EXCEEDS it for even n - 130 against f(20)=108, 145
+ against 120, 172 against 156, 210 against 180, 267 against 234, 260 against 240. That excess has been open as lead
+ A6 ever since. L4221 then found that the complexes making up the excess ARE NOT CLOSED SURFACES at all: they have
+ vertices of degree 2, 4 or 5, edges lying in 1 or 4 faces, and chi of 10 or 12. The GF(2) formula
+ E - rank A - rank B was being applied outside its domain, where it has no topological meaning. L4221's report
+ reframed A6 as: among complexes satisfying the FULL surface conditions, is the count exactly f(n)?
+
+ This round answers that. The f(n) values were re-derived independently today and match the L4165 closed form
+ exactly for n = 7..19, and Gary's OEIS lookup for that sequence returned NO MATCH, so f(n) is not catalogued there.
+
+PREDICTIONS, blind on n = 31..44. (L4173 saw n = 20..30; those are development.)
+ N1 For ODD n the number of complexes passing the FULL surface test equals f(n) exactly. PASS iff so for every odd
+    n in range. This reconfirms L4173 on fresh n with a stricter test.
+ N2 THE CLAIM THAT CLOSES A6. For EVEN n the number of complexes passing the FULL surface test ALSO equals f(n)
+    exactly - the excess disappears once non-surfaces are excluded. PASS iff so for every even n in range.
+    I rate this 80%. If it fails, the excess is real and A6 stays open with a genuine anomaly rather than a
+    misapplied formula.
+ N3 The GSD=4 count still EXCEEDS the surface count for even n and EQUALS it for odd n, confirming that the GF(2)
+    criterion alone over-counts exactly where L4173 said it did. PASS iff gsd4 > surfaces for every even n and
+    gsd4 == surfaces for every odd n.
+ N4 Every complex counted by GSD=4 but failing the surface test fails on an identifiable condition - degree,
+    edge-in-faces, connectivity or chi - and none passes all of them. This is reported as a breakdown, and PASSES
+    iff the excess count equals the total of the named reasons, i.e. nothing is unaccounted for.
+
+EXPECTATION: N1 90%, N2 80%, N3 85%, N4 95%.
+HARNESS dcf_a6_L4257.py; GRADER dcf_grade_L4257.py reads only the raw output. Raw output committed before grading.
+Failures stand.
