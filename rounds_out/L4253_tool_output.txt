@@ -1,0 +1,238 @@
+{
+ "G": 60,
+ "fib_dims": [
+  2,
+  5,
+  15,
+  50,
+  175,
+  625,
+  2250,
+  8125,
+  29375,
+  106250,
+  384375,
+  1390625,
+  5031250,
+  18203125
+ ],
+ "closed_form": [
+  2,
+  5,
+  15,
+  50,
+  175,
+  625,
+  2250,
+  8125,
+  29375,
+  106250,
+  384375,
+  1390625,
+  5031250,
+  18203125
+ ],
+ "M1_closed_form_exact": true,
+ "M1_mismatches": [],
+ "M2_identity": [
+  {
+   "k": 0,
+   "recurrence": 2,
+   "phi_identity": 2,
+   "equal": true
+  },
+  {
+   "k": 1,
+   "recurrence": 5,
+   "phi_identity": 5,
+   "equal": true
+  },
+  {
+   "k": 2,
+   "recurrence": 15,
+   "phi_identity": 15,
+   "equal": true
+  },
+  {
+   "k": 3,
+   "recurrence": 50,
+   "phi_identity": 50,
+   "equal": true
+  },
+  {
+   "k": 4,
+   "recurrence": 175,
+   "phi_identity": 175,
+   "equal": true
+  },
+  {
+   "k": 5,
+   "recurrence": 625,
+   "phi_identity": 625,
+   "equal": true
+  },
+  {
+   "k": 6,
+   "recurrence": 2250,
+   "phi_identity": 2250,
+   "equal": true
+  },
+  {
+   "k": 7,
+   "recurrence": 8125,
+   "phi_identity": 8125,
+   "equal": true
+  },
+  {
+   "k": 8,
+   "recurrence": 29375,
+   "phi_identity": 29375,
+   "equal": true
+  },
+  {
+   "k": 9,
+   "recurrence": 106250,
+   "phi_identity": 106250,
+   "equal": true
+  },
+  {
+   "k": 10,
+   "recurrence": 384375,
+   "phi_identity": 384375,
+   "equal": true
+  },
+  {
+   "k": 11,
+   "recurrence": 1390625,
+   "phi_identity": 1390625,
+   "equal": true
+  },
+  {
+   "k": 12,
+   "recurrence": 5031250,
+   "phi_identity": 5031250,
+   "equal": true
+  },
+  {
+   "k": 13,
+   "recurrence": 18203125,
+   "phi_identity": 18203125,
+   "equal": true
+  },
+  {
+   "k": 14,
+   "recurrence": 65859375,
+   "phi_identity": 65859375,
+   "equal": true
+  },
+  {
+   "k": 15,
+   "recurrence": 238281250,
+   "phi_identity": 238281250,
+   "equal": true
+  },
+  {
+   "k": 16,
+   "recurrence": 862109375,
+   "phi_identity": 862109375,
+   "equal": true
+  },
+  {
+   "k": 17,
+   "recurrence": 3119140625,
+   "phi_identity": 3119140625,
+   "equal": true
+  },
+  {
+   "k": 18,
+   "recurrence": 11285156250,
+   "phi_identity": 11285156250,
+   "equal": true
+  },
+  {
+   "k": 19,
+   "recurrence": 40830078125,
+   "phi_identity": 40830078125,
+   "equal": true
+  },
+  {
+   "k": 20,
+   "recurrence": 147724609375,
+   "phi_identity": 147724609375,
+   "equal": true
+  },
+  {
+   "k": 21,
+   "recurrence": 534472656250,
+   "phi_identity": 534472656250,
+   "equal": true
+  },
+  {
+   "k": 22,
+   "recurrence": 1933740234375,
+   "phi_identity": 1933740234375,
+   "equal": true
+  },
+  {
+   "k": 23,
+   "recurrence": 6996337890625,
+   "phi_identity": 6996337890625,
+   "equal": true
+  },
+  {
+   "k": 24,
+   "recurrence": 25312988281250,
+   "phi_identity": 25312988281250,
+   "equal": true
+  },
+  {
+   "k": 25,
+   "recurrence": 91583251953125,
+   "phi_identity": 91583251953125,
+   "equal": true
+  },
+  {
+   "k": 26,
+   "recurrence": 331351318359375,
+   "phi_identity": 331351318359375,
+   "equal": true
+  },
+  {
+   "k": 27,
+   "recurrence": 1198840332031250,
+   "phi_identity": 1198840332031250,
+   "equal": true
+  },
+  {
+   "k": 28,
+   "recurrence": 4337445068359375,
+   "phi_identity": 4337445068359375,
+   "equal": true
+  },
+  {
+   "k": 29,
+   "recurrence": 15693023681640625,
+   "phi_identity": 15693023681640625,
+   "equal": true
+  }
+ ],
+ "M2_all_equal": true,
+ "M3_ising_dims": [
+  3,
+  10,
+  36,
+  136,
+  528,
+  2080,
+  8256,
+  32896,
+  131328,
+  524800,
+  2098176,
+  8390656
+ ],
+ "M3_ising_any_divisible_by_5": true,
+ "M3_ising_count_div5": 15,
+ "M4_ising_formula_exact": true,
+ "fib_all_div5_from_g2": true
+}
