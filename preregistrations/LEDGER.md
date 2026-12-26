@@ -510,3 +510,6 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | preregistrations/PREREGISTERED_L4261_e8.txt | `9f74fd041b3b5469f40c73c455010ed3ae14729bd0e02620260a19cf03334d66` |
 | rounds/dcf_e8b_L4261.py | `e85958361367470b760a2ad4d4dd2d9e1312f3e2da8e970b2bf2e85c4c2a66fb` |
 | rounds/dcf_grade_L4261.py | `255b773b32cebcfff055706045723014db05aa3a4e37b49594312e92e4b369e0` |
+| preregistrations/PREREGISTERED_L4265_mult.txt | `ff55a8d876f431f387ce0f8c20c1288a306d53f9ff14b97fda54b459a9104144` |
+| rounds/dcf_mult_L4265.py | `d6fbeeaf58fd9d4590b66c0b1cc0e16f72d9f25a438bceb9038132fc4db8a886` |
+| rounds/dcf_grade_L4265.py | `7b4a423e32230543ce0b1648889835ed558739bb1b8e0ecd3cd868fe7ae129dd` |
