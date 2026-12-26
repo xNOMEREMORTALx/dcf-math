@@ -1,0 +1,5 @@
+M1: closed form exact over 60 genera; mismatches [] -> PASS
+M2: phi-identity equals the recurrence for all 30 values of k -> PASS
+M3: Ising dims divisible by 5: 15 of 60 (want 0); first dims [3, 10, 36, 136, 528, 2080] -> FAIL
+M4: Ising closed form 2*4^(g-1)+2^(g-1) exact: True -> PASS
+TOTAL 3 of 4

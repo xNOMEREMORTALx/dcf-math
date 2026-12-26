@@ -43,5 +43,5 @@ Gary supplied the genus search only. **The Tonnetz torus counts `6, 6, 18, 12, 3
 
 ## Potential leads for future research
 - **[A7b]** The Tonnetz f(n) OEIS lookup, URL above.
-- **[E57 the Lucas/Fibonacci split]** a(2n) = L(2n)·5ⁿ and a(2n+1) = F(2n+1)·5^(n+1) means **even and odd genus behave differently** in a way the Verlinde formula does not make obvious. Pre-register whether that split has a topological reading — orientable double covers, say — before looking.
-- **[E58 the third OEIS result]** Three sequences matched; A020876 and A093129 are the same values shifted. **Check what the third is** before assuming it adds nothing.
+- **[E57] ANSWERED NEGATIVELY in L4253**: the split is a golden-ratio identity, not topology. The dimensions reduce to φ^k + φ^(−k), which is L(k) for even k and √5·F(k) for odd k. The Ising control has no such structure — its 5-adic valuation never exceeds 2 while the Fibonacci one grows unbounded. **The orientable-double-cover guess is withdrawn.**
+- **[E58] ANSWERED in L4253**: the third is **A228343**, ordered trees with bicolored boundary edges. It matches for exactly six terms then diverges — **2251 against our 2250, 8142 against our 8125**. A six-term agreement proved nothing, and this is now a standing caution.
