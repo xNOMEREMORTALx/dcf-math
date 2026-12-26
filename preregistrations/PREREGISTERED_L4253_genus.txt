@@ -1,0 +1,33 @@
+DCF L4253 - Lead E57: is the Lucas/Fibonacci split in the genus dimensions topological, or just algebra?
+Gary NOMEREMORTAL Mason - frozen 2026-12-26 BEFORE running the harness.
+
+BACKGROUND. The OEIS lookup Gary supplied identified the L4173 chiral Fibonacci genus dimensions as A020876, whose
+ entry carries a striking split: a(2n) = L(2n)*5^n with Lucas numbers, and a(2n+1) = F(2n+1)*5^(n+1) with Fibonacci
+ numbers. In our indexing dim(g) = A020876(g-1), so ODD genus carries a Lucas number and EVEN genus a Fibonacci
+ number. The A7 note asked whether that parity split has a topological reading - orientable double covers were the
+ obvious guess - and said to pre-register before looking. This is that pre-registration.
+
+MY POSITION, STATED BEFORE TESTING: I expect the split is ALGEBRAIC, not topological. The Verlinde dimension is
+ (D^2)^(g-1) * (1 + phi^(2-2g)) and D^2 = 1 + phi^2 = sqrt(5)*phi, so the whole quantity reduces to
+ phi^k + phi^(-k) with k = g-1. That expression is L(k) for even k and sqrt(5)*F(k) for odd k - a standard identity
+ about the golden ratio with no surface in it. If so, the split says something about phi, not about genus.
+
+PREDICTIONS
+ M1 The closed form is exact: dim(g) = L(g-1)*5^((g-1)/2) for odd g, and F(g-1)*5^(g/2) for even g, for every
+    genus up to 60, checked against the recurrence a(n) = 5a(n-1) - 5a(n-2). PASS iff zero mismatches.
+ M2 The split follows from the phi identity alone, with NO TQFT input: (sqrt5*phi)^k + (sqrt5/phi)^k equals
+    5^(k/2)*L(k) for even k and 5^((k+1)/2)*F(k) for odd k. PASS iff the two agree for every k tested.
+ M3 THE CONTROL, and the point of the round. A DIFFERENT modular category shows NO such structure. The Ising
+    category has quantum dimensions 1, sqrt(2), 1, so D^2 = 4 and the Verlinde dimension is 2*4^(g-1) + 2^(g-1).
+    PASS iff NONE of its genus dimensions is divisible by 5 - that is, no power-of-5 factor and so no Lucas or
+    Fibonacci decomposition of the A020876 kind. If Ising showed the same shape, the split would be about genus;
+    if it does not, the split is about phi.
+ M4 The Ising genus dimensions are exactly 2*4^(g-1) + 2^(g-1), giving 3, 10, 36, 136, 528, ... PASS iff exact for
+    every genus tested.
+
+CONSEQUENCE RECORDED NOW, not separately graded: if M1-M4 all pass, E57 closes NEGATIVELY - the Lucas/Fibonacci
+ split is a property of the golden ratio, not of surfaces, and should not be read as topological content. I will
+ say so plainly rather than leaving the suggestion standing.
+EXPECTATION: M1 95%, M2 95%, M3 85%, M4 95%.
+HARNESS dcf_genus_L4253.py; GRADER dcf_grade_L4253.py reads only the raw output. Raw output committed before
+grading. Failures stand.
