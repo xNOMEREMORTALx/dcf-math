@@ -1,0 +1,33 @@
+DCF L4261 - Gary's chain: E8, the 600-cell, 240 nodes, phi, the 24 and 60 Fibonacci patterns, moonshine.
+Gary NOMEREMORTAL Mason - frozen 2026-12-26.
+
+WHAT I HAVE ALREADY SEEN, declared so the blind part is honest. A probe this session established: E8 has 240 roots
+ all of norm 2; the 600-cell has 120 vertices, 720 edges and vertex degree 12; 96 of those vertices carry a phi
+ coordinate; Zamolodchikov's eight E8 masses pair off with ratio exactly phi, (m1,m2), (m3,m6), (m4,m7), (m5,m8);
+ Pisano(10) = 60, Pisano(9) = 24, and the Fibonacci digital-root period is 24. Those are development, not graded.
+ The probe's group-closure test FAILED on float rounding, so closure is genuinely unknown to me and is blind here.
+
+SCOPE, STATED PLAINLY. This round tests the arithmetic and geometry in Gary's chain. It does NOT test, and cannot
+ test, the claim that metal lattice structures drive consciousness. That is not a statement this method can reach:
+ there is no pre-registerable numeric prediction in it, and I will say so in the report rather than dress it up.
+ The RNA and metal biochemistry is real - Mg2+ is structural in ribosomal RNA folding, Zn in zinc fingers - but
+ nothing here connects those facts to E8 or to phi, and I am not going to assert that it does.
+
+PREDICTIONS, all blind.
+ R1 The 120 vertices of the 600-cell are CLOSED under quaternion multiplication, forming a group of order 120 -
+    the binary icosahedral group 2I. PASS iff closure holds under a tolerance test.
+ R2 THE 24 IS STRUCTURAL, and this is the interesting one. The 24 vertices WITHOUT a phi coordinate are themselves
+    closed under quaternion multiplication - the binary tetrahedral group 2T, order 24 - and form a 24-cell inside
+    the 600-cell. So 120 = 24 + 96 splits the 600-cell into a phi-free 24-cell and 96 phi-carrying vertices.
+    PASS iff there are exactly 24 phi-free vertices, exactly 96 with phi, and the 24 are closed.
+ R3 The 600-cell has 1200 triangular faces and 600 tetrahedral cells, with V - E + F - C = 0. PASS iff all three.
+ R4 THE MOONSHINE CONTROL. The first non-trivial j-function coefficient 196884 is NOT divisible by 24, 60, 120 or
+    240. PASS iff none divides it. If the 24 and 60 of Gary's chain were doing work in moonshine, the smallest
+    moonshine number would be the place to see it; I predict it is not there.
+ R5 CONSEQUENCE, recorded not graded. If R2 passes and R4 passes, then the 24 in this chain is the order of 2T and
+    the dimension of the Leech lattice, while the 24 in the Fibonacci chain is Pisano(9). Two different 24s, no
+    shared cause shown - a COLLISION for the register, not a link.
+
+EXPECTATION: R1 90%, R2 85%, R3 90%, R4 80%.
+HARNESS dcf_e8b_L4261.py; GRADER dcf_grade_L4261.py reads only the raw output. Raw output committed before grading.
+Failures stand.
