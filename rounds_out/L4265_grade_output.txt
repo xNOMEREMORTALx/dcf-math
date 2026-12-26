@@ -1,0 +1,5 @@
+V1: 395 violations over 9208 window pairs in 212 (prime, k) cases -> FAIL
+V2: non-full-reptend: 71 violations over 1579 pairs in 132 cases -> FAIL
+V3: cases where k has no discrete log: 99, clean pairs found there: 38 (want 0) -> FAIL
+TOTAL 0 of 3
+by multiplier: {'2': {'pairs': 5110, 'violations': 0}, '3': {'pairs': 2518, 'violations': 65}, '5': {'pairs': 990, 'violations': 161}, '7': {'pairs': 590, 'violations': 169}}
