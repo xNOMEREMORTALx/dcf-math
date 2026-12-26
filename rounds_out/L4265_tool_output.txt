@@ -1,0 +1,697 @@
+{
+ "range": [
+  101,
+  400
+ ],
+ "ks": [
+  2,
+  3,
+  5,
+  7
+ ],
+ "cases": 212,
+ "total_pairs": 9208,
+ "total_violations": 395,
+ "full_reptend_cases": 80,
+ "non_full_reptend_cases": 132,
+ "fr_pairs": 7629,
+ "fr_violations": 324,
+ "nfr_pairs": 1579,
+ "nfr_violations": 71,
+ "no_dlog_cases": 99,
+ "no_dlog_pairs": 38,
+ "by_k": {
+  "2": {
+   "pairs": 5110,
+   "violations": 0
+  },
+  "3": {
+   "pairs": 2518,
+   "violations": 65
+  },
+  "5": {
+   "pairs": 990,
+   "violations": 161
+  },
+  "7": {
+   "pairs": 590,
+   "violations": 169
+  }
+ },
+ "results": [
+  {
+   "p": 101,
+   "L": 4,
+   "full_reptend": false,
+   "k": 2,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 101,
+   "L": 4,
+   "full_reptend": false,
+   "k": 3,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 101,
+   "L": 4,
+   "full_reptend": false,
+   "k": 5,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 101,
+   "L": 4,
+   "full_reptend": false,
+   "k": 7,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 103,
+   "L": 34,
+   "full_reptend": false,
+   "k": 2,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 103,
+   "L": 34,
+   "full_reptend": false,
+   "k": 3,
+   "dlog": 19,
+   "n_pairs": 20,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 103,
+   "L": 34,
+   "full_reptend": false,
+   "k": 5,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 103,
+   "L": 34,
+   "full_reptend": false,
+   "k": 7,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 107,
+   "L": 53,
+   "full_reptend": false,
+   "k": 2,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 107,
+   "L": 53,
+   "full_reptend": false,
+   "k": 3,
+   "dlog": 39,
+   "n_pairs": 27,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 107,
+   "L": 53,
+   "full_reptend": false,
+   "k": 5,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 107,
+   "L": 53,
+   "full_reptend": false,
+   "k": 7,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 109,
+   "L": 108,
+   "full_reptend": true,
+   "k": 2,
+   "dlog": 93,
+   "n_pairs": 101,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 109,
+   "L": 108,
+   "full_reptend": true,
+   "k": 3,
+   "dlog": 28,
+   "n_pairs": 46,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 109,
+   "L": 108,
+   "full_reptend": true,
+   "k": 5,
+   "dlog": 16,
+   "n_pairs": 15,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 109,
+   "L": 108,
+   "full_reptend": true,
+   "k": 7,
+   "dlog": 88,
+   "n_pairs": 6,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 113,
+   "L": 112,
+   "full_reptend": true,
+   "k": 2,
+   "dlog": 52,
+   "n_pairs": 99,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 113,
+   "L": 112,
+   "full_reptend": true,
+   "k": 3,
+   "dlog": 79,
+   "n_pairs": 28,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 113,
+   "L": 112,
+   "full_reptend": true,
+   "k": 5,
+   "dlog": 61,
+   "n_pairs": 12,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 113,
+   "L": 112,
+   "full_reptend": true,
+   "k": 7,
+   "dlog": 72,
+   "n_pairs": 5,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 127,
+   "L": 42,
+   "full_reptend": false,
+   "k": 2,
+   "dlog": 6,
+   "n_pairs": 31,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 127,
+   "L": 42,
+   "full_reptend": false,
+   "k": 3,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 127,
+   "L": 42,
+   "full_reptend": false,
+   "k": 5,
+   "dlog": 37,
+   "n_pairs": 9,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 127,
+   "L": 42,
+   "full_reptend": false,
+   "k": 7,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 131,
+   "L": 130,
+   "full_reptend": true,
+   "k": 2,
+   "dlog": 83,
+   "n_pairs": 126,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 131,
+   "L": 130,
+   "full_reptend": true,
+   "k": 3,
+   "dlog": 126,
+   "n_pairs": 51,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 131,
+   "L": 130,
+   "full_reptend": true,
+   "k": 5,
+   "dlog": 48,
+   "n_pairs": 21,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 131,
+   "L": 130,
+   "full_reptend": true,
+   "k": 7,
+   "dlog": 38,
+   "n_pairs": 13,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 137,
+   "L": 8,
+   "full_reptend": false,
+   "k": 2,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 137,
+   "L": 8,
+   "full_reptend": false,
+   "k": 3,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 137,
+   "L": 8,
+   "full_reptend": false,
+   "k": 5,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 137,
+   "L": 8,
+   "full_reptend": false,
+   "k": 7,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 139,
+   "L": 46,
+   "full_reptend": false,
+   "k": 2,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 139,
+   "L": 46,
+   "full_reptend": false,
+   "k": 3,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 139,
+   "L": 46,
+   "full_reptend": false,
+   "k": 5,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 139,
+   "L": 46,
+   "full_reptend": false,
+   "k": 7,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 149,
+   "L": 148,
+   "full_reptend": true,
+   "k": 2,
+   "dlog": 117,
+   "n_pairs": 136,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 149,
+   "L": 148,
+   "full_reptend": true,
+   "k": 3,
+   "dlog": 115,
+   "n_pairs": 58,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 149,
+   "L": 148,
+   "full_reptend": true,
+   "k": 5,
+   "dlog": 32,
+   "n_pairs": 20,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 149,
+   "L": 148,
+   "full_reptend": true,
+   "k": 7,
+   "dlog": 38,
+   "n_pairs": 13,
+   "violations": 2,
+   "example_bad": [
+    {
+     "w": 3,
+     "posB": 8,
+     "posA": 146,
+     "offset": 138
+    },
+    {
+     "w": 3,
+     "posB": 39,
+     "posA": 140,
+     "offset": 101
+    }
+   ]
+  },
+  {
+   "p": 151,
+   "L": 75,
+   "full_reptend": false,
+   "k": 2,
+   "dlog": 35,
+   "n_pairs": 77,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 151,
+   "L": 75,
+   "full_reptend": false,
+   "k": 3,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 151,
+   "L": 75,
+   "full_reptend": false,
+   "k": 5,
+   "dlog": 41,
+   "n_pairs": 13,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 151,
+   "L": 75,
+   "full_reptend": false,
+   "k": 7,
+   "dlog": null,
+   "n_pairs": 1,
+   "violations": 1,
+   "example_bad": [
+    {
+     "w": 3,
+     "posB": 31,
+     "posA": 59,
+     "offset": 28
+    }
+   ]
+  },
+  {
+   "p": 157,
+   "L": 78,
+   "full_reptend": false,
+   "k": 2,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 157,
+   "L": 78,
+   "full_reptend": false,
+   "k": 3,
+   "dlog": 61,
+   "n_pairs": 45,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 157,
+   "L": 78,
+   "full_reptend": false,
+   "k": 5,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 157,
+   "L": 78,
+   "full_reptend": false,
+   "k": 7,
+   "dlog": null,
+   "n_pairs": 1,
+   "violations": 1,
+   "example_bad": [
+    {
+     "w": 3,
+     "posB": 61,
+     "posA": 76,
+     "offset": 15
+    }
+   ]
+  },
+  {
+   "p": 163,
+   "L": 81,
+   "full_reptend": false,
+   "k": 2,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 163,
+   "L": 81,
+   "full_reptend": false,
+   "k": 3,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 163,
+   "L": 81,
+   "full_reptend": false,
+   "k": 5,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 163,
+   "L": 81,
+   "full_reptend": false,
+   "k": 7,
+   "dlog": null,
+   "n_pairs": 1,
+   "violations": 1,
+   "example_bad": [
+    {
+     "w": 3,
+     "posB": 36,
+     "posA": 66,
+     "offset": 30
+    }
+   ]
+  },
+  {
+   "p": 167,
+   "L": 166,
+   "full_reptend": true,
+   "k": 2,
+   "dlog": 86,
+   "n_pairs": 150,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 167,
+   "L": 166,
+   "full_reptend": true,
+   "k": 3,
+   "dlog": 144,
+   "n_pairs": 60,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 167,
+   "L": 166,
+   "full_reptend": true,
+   "k": 5,
+   "dlog": 81,
+   "n_pairs": 18,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 167,
+   "L": 166,
+   "full_reptend": true,
+   "k": 7,
+   "dlog": 96,
+   "n_pairs": 19,
+   "violations": 10,
+   "example_bad": [
+    {
+     "w": 3,
+     "posB": 2,
+     "posA": 30,
+     "offset": 28
+    },
+    {
+     "w": 3,
+     "posB": 7,
+     "posA": 101,
+     "offset": 94
+    }
+   ]
+  },
+  {
+   "p": 173,
+   "L": 43,
+   "full_reptend": false,
+   "k": 2,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 173,
+   "L": 43,
+   "full_reptend": false,
+   "k": 3,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 173,
+   "L": 43,
+   "full_reptend": false,
+   "k": 5,
+   "dlog": null,
+   "n_pairs": 0,
+   "violations": 0,
+   "example_bad": []
+  },
+  {
+   "p": 173,
+   "L": 43,
+   "full_reptend": false,
+   "k": 7,
+   "dlog": null,
+   "n_pairs": 1,
+   "violations": 1,
+   "example_bad": [
+    {
+     "w": 3,
+     "posB": 23,
+     "posA": 15,
+     "offset": 35
+    }
+   ]
+  }
+ ]
+}
