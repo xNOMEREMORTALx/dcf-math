@@ -1,0 +1,5 @@
+R1: 120 vertices closed under quaternion multiplication: True -> PASS
+R2: phi-free 24 (want 24), with-phi 96 (want 96), 24 closed: True -> PASS
+R3: V=120 E=720 F=1200 C=600, V-E+F-C=0 -> PASS
+R4: 196884 = {'2': 2, '3': 3, '1823': 1}; divisible by 24/60/120/240: {'24': False, '60': False, '120': False, '240': False} -> PASS
+TOTAL 4 of 4
