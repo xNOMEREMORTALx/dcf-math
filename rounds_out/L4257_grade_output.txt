@@ -1,0 +1,5 @@
+N1: 7/7 odd n: surface count == f(n) -> PASS
+N2: 7/7 even n: surface count == f(n) -> PASS
+N3: even n with gsd4 > surfaces: 7/7; odd n with gsd4 == surfaces: 7/7 -> PASS
+N4: excess fully accounted for in 14/14 orders -> PASS
+TOTAL 4 of 4

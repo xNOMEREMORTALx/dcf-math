@@ -35,6 +35,12 @@ Open leads after rounds L4153–L4201. **Closed leads are listed at the end so t
 | **Quarantine** | Confirm the inventory list and add any Drive files that are LLM outputs; supply exact layouts for the 216-digit cube and the wheel-of-60 cardinal points so their sums can be verified. | **needs Gary** |
 | **Release** | `CITATION.cff` and the README DOI line are current for v1.4.0. A v1.5.0 release covering L4153–L4201 is ready to prepare when Gary wants to press Publish. | awaiting Gary |
 
+## Closed 26 December
+- **[A6]** reframed and closed in L4257: the surface count equals f(n) exactly for **all** n; the even-n excess was non-surfaces, all 267 failing on degree alone.
+- **[A7]** closed: the genus dimensions are OEIS A020876 (L4253); **f(n) is NOT in OEIS** (L4257), values independently re-verified, prior art not excluded.
+- **[E57]** closed negatively: the Lucas/Fibonacci genus split is a golden-ratio identity, not topology.
+- **[E58]** closed: the third OEIS hit A228343 diverges at term 7.
+
 ## Closed 25 December (see `notes/DCF_lead_sweep_20261225.md`)
 - **[E48]** DNA ratios — closed negative. Only pitch/rise = 10 is simple, and it restates the base-pairs-per-turn count.
 - **[E50]** spectral boundary — recorded: exact rationals usable, lattice geometry not, nanometres never.
