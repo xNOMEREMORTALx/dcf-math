@@ -31,7 +31,7 @@ def primes(lo, hi):
         if s[i]: s[i * i::i] = bytearray(len(s[i * i::i]))
         i += 1
     return [i for i in range(lo, hi + 1) if s[i]]
-def run(bases  # L4277: w<=L guard added, lo, hi, ks, widths):
+def run(bases, lo, hi, ks, widths):  # L4277: w<=L guard added
     inb = inbv = out = outv = 0
     by_b = defaultdict(lambda: {'in': 0, 'inv': 0, 'out': 0, 'outv': 0})
     for b in bases:
