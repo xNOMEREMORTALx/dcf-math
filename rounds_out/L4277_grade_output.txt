@@ -1,0 +1,5 @@
+Z1: in-bound violations 0 over 427403 pairs across 15 bases -> PASS
+Z2: out-of-bound violations 3497559 over 3622946 pairs -> PASS
+Z3: composite bases with in-bound violations: none -> PASS
+TOTAL 3 of 3
+by base: {"2": {"in": 9567, "inv": 0, "out": 2752189, "outv": 2707799}, "3": {"in": 21162, "inv": 0, "out": 574925, "outv": 547405}, "4": {"in": 8078, "inv": 0, "out": 68801, "outv": 63669}, "5": {"in": 35612, "inv": 0, "out": 109760, "outv": 94980}, "6": {"in": 31642, "inv": 0, "out": 46998, "outv": 38530}, "7": {"in": 34779, "inv": 0, "out": 29780, "outv": 23092}, "8": {"in": 29590, "inv": 0, "out": 14111, "outv": 9088}, "9": {"in": 14013, "inv": 0, "out": 4960, "outv": 2859}, "10": {"in": 37100, "inv": 0, "out": 8221, "outv": 3929}, "11": {"in": 37705, "inv": 0, "out": 6006, "outv": 2948}, "12": {"in": 38122, "inv": 0, "out": 3275, "outv": 1401}, "13": {"in": 39519, "inv": 0, "out": 1891, "outv": 957}, "14": {"in": 39059, "inv": 0, "out": 1238, "outv": 540}, "15": {"in": 43396, "inv": 0, "out": 702, "outv": 322}, "16": {"in": 8059, "inv": 0, "out": 89, "outv": 40}}
