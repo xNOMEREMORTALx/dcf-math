@@ -30,6 +30,11 @@ def check(path):
         if re.search(r'\[\s*\w+\s*:\s*\w+\s*\+\s*w\s*\]', src) and not re.search(r'w\s*>\s*L|len\(.*\)\s*[<!]=?\s*w|w\s*<=\s*L', src):
             errs.append('slices a window [i:i+w] but never guards w against the sequence length '
                         '(the L4273 defect). Add an explicit guard or assert.')
+        # the L4289/L4293 lesson (E84): a Spearman over few samples is a mirage. L4289 gave +0.964 and
+        # L4293 gave +0.000 for quantities that later moved to +0.650 and +0.517 on larger sets.
+        if re.search(r'spear|rho|correl', src, re.I) and not re.search(r'len\(rows\)\s*>=\s*(1[0-9]|[2-9][0-9])|n\s*>=\s*(1[0-9]|[2-9][0-9])', src):
+            errs.append('computes a correlation but asserts no sample-size floor of 10 or more '
+                        '(the E84 lesson from L4289/L4293). Add a quality gate.')
         if 'def ' in src and 'assert' not in src:
             warns.append('contains no assert; domain conditions are easier to trust when asserted')
     else:
@@ -39,6 +44,9 @@ def check(path):
                           ('development', 'does not declare what development data was already seen')]:
             if want not in low: errs.append('pre-registration %s' % why)
         if not re.search(r'\d+\s*%', src): warns.append('states no probability for any prediction')
+        if re.search(r'spearman|correlat', low) and not re.search(r'void|quality gate', low):
+            errs.append('pre-registration rests on a correlation but states no quality gate voiding '
+                        'the round below a usable sample size (the E84 lesson)')
     return errs, warns
 
 def main(paths):
