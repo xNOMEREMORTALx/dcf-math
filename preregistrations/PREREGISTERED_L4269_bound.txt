@@ -1,0 +1,35 @@
+DCF L4269 - Leads E65 and E66: the bound that governs the multiplier-offset law, and why k = 2 was clean.
+Gary NOMEREMORTAL Mason - frozen 2026-12-26 BEFORE computing anything above p = 400.
+
+BACKGROUND. L4265 scored 0 of 3. I had predicted that every clean equal-length window pair A = k*B in the period
+ of 1/p must sit at offset dlog10(k); 395 of 9,208 pairs violated it, at rates rising with k - 0.0000 at k = 2,
+ 0.0258 at k = 3, 0.1626 at k = 5, 0.2864 at k = 7. I called it carry accident and left it there.
+
+THE MISSING PIECE, derived since. Write x_a = r/p with r = 10^(a-1) mod p, so the w-digit window at position a is
+ floor(10^w x_a), and x_b = 10^(b-a) x_a mod 1. Setting floor(10^w x_b) = k*floor(10^w x_a) and clearing the floors
+ gives |(10^(b-a) - k) r mod p| <= k*p/10^w. When k*p/10^w < 1 the left side must be exactly 0, and since r is
+ invertible mod p that forces 10^(b-a) = k (mod p), i.e. offset = dlog10(k). Hence:
+
+    THEOREM CANDIDATE: if 10^w > k*p, a clean pair A = k*B forces offset = dlog10(k) mod L.
+    Below that bound accidents are possible.
+
+DEVELOPMENT ALREADY SEEN: re-checking the L4265 data (primes 101..400, k = 2,3,5,7, w = 3..6) against this bound
+ gives 395 violations, ALL of them with 10^w <= k*p, and ZERO with 10^w > k*p. That is confirmation on seen data.
+ The blind range below has not been computed.
+
+PREDICTIONS, blind on primes 401..900, k = 2, 3, 5, 7, 11, widths w = 2..6.
+ X1 THE THEOREM. Zero violations among pairs with 10^w > k*p. PASS iff in-bound violations = 0. This is the whole
+    claim and I rate it 90%.
+ X2 THE BOUND IS TIGHT, NOT VACUOUS. Violations DO occur among pairs with 10^w <= k*p. PASS iff out-of-bound
+    violations > 0. Without this X1 could pass merely because the bound excludes everything interesting.
+ X3 IT EXPLAINS L4265's k = 2 RESULT. In L4265, w >= 3 and p <= 400 gave 10^3 = 1000 > 2*400 = 800, so the bound
+    applied to every k = 2 case - which is why there were zero violations, not because k = 2 is special. Extending
+    to p >= 500 at w = 3 puts k = 2 BELOW the bound, so violations should appear there.
+    PASS iff k=2, w=3 violations with p >= 500 is greater than zero while those with p < 500 remain zero.
+    I rate this 75%; it is the prediction that turns a coincidence into a mechanism.
+
+If X1-X3 pass, L4265's failure is fully explained: my law was right but I omitted its hypothesis, and the
+"carry accident" rate rising with k is exactly k entering the bound 10^w > k*p.
+EXPECTATION: X1 90%, X2 90%, X3 75%.
+HARNESS dcf_bound_L4269.py; GRADER dcf_grade_L4269.py reads only the raw output. Raw output committed before
+grading. Failures stand.
