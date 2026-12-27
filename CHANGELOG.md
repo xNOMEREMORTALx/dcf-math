@@ -43,3 +43,13 @@ All notable changes to this repository. Rounds are numbered L####, in steps of 4
 
 ## v1.4.0 — 2026-12-12
 - Phone bundle 6.24 (gene finder v2.35, self-test 270/270); Manuscripts 1–3; rounds up to L4109. Zenodo: 10.5281/zenodo.25116756.
+
+## L4269-L4277 (26 December 2026)
+- **L4269 (3 of 3)**: proved and blind-confirmed the bound **10^w > k*p** under which a clean window pair A = k*B
+  has offset dlog10(k). 25,190 in-bound pairs, zero violations. Explains L4265's 0 of 3 as a dropped hypothesis;
+  k = 2 was never special.
+- **L4273 (1 of 3, failure stands)**: base-general test failed on a missing `w <= L` guard in my harness; all 4
+  violations at p = 127 (period 7 in bases 4 and 8). Harness defect, not grader, so no amendment permitted.
+- **L4277 (3 of 3)**: corrected harness, fresh range. **The bound is base-general: b^w > k*p.** 427,403 in-bound
+  pairs across bases 2-16 with zero violations; 3,497,559 of 3,622,946 out-of-bound pairs fail. Composite bases
+  show no asymmetry. Amendment a (disclosed): harness syntax fixed before it had ever executed.
