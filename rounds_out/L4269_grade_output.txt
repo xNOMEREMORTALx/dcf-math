@@ -1,0 +1,5 @@
+X1: in-bound violations 0 over 25190 pairs with 10^w > k*p -> PASS
+X2: out-of-bound violations 163534 over 179015 pairs -> PASS
+X3: k=2 w=3 violations: p<500 -> 0, p>=500 -> 2092 -> PASS
+TOTAL 3 of 3
+by k: {"2": {"in_bound_pairs": 14833, "in_bound_viol": 0, "out_pairs": 68965, "out_viol": 60554}, "3": {"in_bound_pairs": 6403, "in_bound_viol": 0, "out_pairs": 46973, "out_viol": 42684}, "5": {"in_bound_pairs": 2269, "in_bound_viol": 0, "out_pairs": 28360, "out_viol": 26774}, "7": {"in_bound_pairs": 1253, "in_bound_viol": 0, "out_pairs": 20514, "out_viol": 19653}, "11": {"in_bound_pairs": 432, "in_bound_viol": 0, "out_pairs": 14203, "out_viol": 13869}}
