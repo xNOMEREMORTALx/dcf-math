@@ -48,7 +48,7 @@ def run(bases, lo, hi, ks, widths):  # L4277: w<=L guard added
                 d = dlogb(k, p, b)
                 for w in widths:
                     if b ** w > 10 ** 12: continue
-                if w > L: continue  # L4277 guard: a window must fit inside one period
+                    if w > L: continue  # L4277 guard: window must fit in one period
                     for a in range(L):
                         B = digits_to_int(dd[a:a + w], b)
                         A = k * B
