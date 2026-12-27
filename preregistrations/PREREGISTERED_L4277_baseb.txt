@@ -1,0 +1,27 @@
+DCF L4277 - Lead E69 re-run: is the multiplier-offset bound base-general? Corrected harness, fresh blind range.
+Gary NOMEREMORTAL Mason - frozen 2026-12-26 BEFORE running, after L4273 scored 1 of 3.
+
+WHY THIS ROUND EXISTS. L4273 predicted zero in-bound violations and got 4, all at p=127 (period 7 in both base 4
+ and base 8) with w = 10 or 12. The cause was a defect in MY HARNESS, not in the mathematics: with w > L the
+ window slice dd[a:a+w] ran off the end of the doubled period and compared truncated strings of unequal length.
+ The defect is in the harness, not the grader, so no amendment is available and L4273 STANDS AT 1 OF 3.
+ This is a new round with the guard w <= L, a wider set of bases, and a prime range not yet touched.
+
+DEVELOPMENT ALREADY SEEN: base 10 (L4265, L4269); bases 2-16 at primes 101..300 (L4273). Hence the new range.
+
+PREDICTIONS, blind on bases 2,3,4,5,6,7,8,9,10,11,12,13,14,15,16; primes 301..700; k = 2,3,5,7,11;
+ widths 3,4,5,6,8,10,12; windows restricted to w <= L.
+ Z1 THE BOUND IS BASE-GENERAL. Zero violations among pairs with b^w > k*p, in every base tested.
+    PASS iff in-bound violations = 0. I rate this 93% - higher than L4273's 90%, because the one failure mode
+    L4273 exposed is now excluded and the derivation itself was confirmed sound on inspection.
+ Z2 THE BOUND IS STILL TIGHT: violations occur below it. PASS iff out-of-bound violations > 0.
+ Z3 COMPOSITE AND PRIME BASES BEHAVE ALIKE. Zero in-bound violations in each of the composite bases
+    4,6,8,9,10,12,14,15,16 taken individually. PASS iff all nine are zero. Recorded separately because L4273's
+    only in-bound violations fell in composite bases, and I want it on record whether that was the defect alone
+    or a real asymmetry. If Z3 fails while Z1 passes, something base-structural is present and I have missed it.
+
+HONEST NOTE carried forward from L4273: a law about the periods of 1/p in base 4 says NOTHING by itself about
+ DNA. A genome is a base-4 string but it is not the period of a reciprocal. The gene-finder work pursued
+ alongside this round is METHODOLOGICAL - building a null floor for a detector - not numerical.
+EXPECTATION: Z1 93%, Z2 95%, Z3 90%.
+HARNESS dcf_baseb_L4277.py; GRADER dcf_grade_L4277.py. Raw output committed before grading. Failures stand.
