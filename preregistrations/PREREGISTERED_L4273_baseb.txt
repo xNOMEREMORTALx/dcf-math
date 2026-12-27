@@ -1,0 +1,27 @@
+DCF L4273 - Lead E69: is the multiplier-offset bound base-general, and does it hold in base 4?
+Gary NOMEREMORTAL Mason - frozen 2026-12-26 BEFORE running the harness.
+
+BACKGROUND. L4269 proved and blind-confirmed, in base 10: if 10^w > k*p then a clean equal-length window pair
+ A = k*B in the period of 1/p has offset exactly dlog10(k) mod L. 25,190 in-bound pairs gave zero violations;
+ 163,534 of 179,015 out-of-bound pairs failed. The derivation used base 10 only through 10^w and dlog10, so it
+ should read b^w > k*p in base b. Base 4 is of particular interest to this project because a genome is a base-4
+ string, and the gene finder's open problem (L4141) is a FALSE POSITIVE rate - exactly the kind of thing a bound
+ separating forced from accidental agreement speaks to.
+
+DEVELOPMENT ALREADY SEEN: base 10 only, from L4265 and L4269. No other base has been computed.
+
+PREDICTIONS, blind on bases 2,3,4,5,6,7,8,9,11,12,13,16; primes 101..300; k = 2,3,5,7; widths 3,4,5,6,8,10,12.
+ Y1 THE BOUND IS BASE-GENERAL. Zero violations among pairs with b^w > k*p, in EVERY base tested. PASS iff
+    in-bound violations = 0. I rate this 90% - the derivation does not use anything peculiar to 10.
+ Y2 THE BOUND REMAINS TIGHT in the general setting: violations do occur below it. PASS iff out-of-bound
+    violations > 0.
+ Y3 BASE 4 SPECIFICALLY behaves like the others: zero in-bound violations and a nonzero out-of-bound count.
+    PASS iff both. Recorded separately because base 4 is the one this project will want to apply.
+
+HONEST NOTE recorded now, so it cannot be claimed later: a law about the periods of 1/p in base 4 says NOTHING by
+ itself about DNA. A genome is a base-4 string but it is not the period of a reciprocal, and no result here
+ transfers to sequence analysis without an argument that is not being made. The gene-finder connection pursued
+ alongside this round is a METHODOLOGICAL one - building a null floor for a detector - not a numerical one.
+EXPECTATION: Y1 90%, Y2 90%, Y3 90%.
+HARNESS dcf_baseb_L4273.py; GRADER dcf_grade_L4273.py reads only the raw output. Raw output committed before
+grading. Failures stand.
