@@ -1,0 +1,59 @@
+{
+ "range": [
+  401,
+  900
+ ],
+ "ks": [
+  2,
+  3,
+  5,
+  7,
+  11
+ ],
+ "widths": [
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "in_bound_pairs": 25190,
+ "in_bound_violations": 0,
+ "out_of_bound_pairs": 179015,
+ "out_of_bound_violations": 163534,
+ "examples_in_bound_violations": [],
+ "k2_w3_violations_p_lt_500": 0,
+ "k2_w3_violations_p_ge_500": 2092,
+ "by_k": {
+  "2": {
+   "in_bound_pairs": 14833,
+   "in_bound_viol": 0,
+   "out_pairs": 68965,
+   "out_viol": 60554
+  },
+  "3": {
+   "in_bound_pairs": 6403,
+   "in_bound_viol": 0,
+   "out_pairs": 46973,
+   "out_viol": 42684
+  },
+  "5": {
+   "in_bound_pairs": 2269,
+   "in_bound_viol": 0,
+   "out_pairs": 28360,
+   "out_viol": 26774
+  },
+  "7": {
+   "in_bound_pairs": 1253,
+   "in_bound_viol": 0,
+   "out_pairs": 20514,
+   "out_viol": 19653
+  },
+  "11": {
+   "in_bound_pairs": 432,
+   "in_bound_viol": 0,
+   "out_pairs": 14203,
+   "out_viol": 13869
+  }
+ }
+}
