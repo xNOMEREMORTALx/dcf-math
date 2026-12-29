@@ -1,0 +1,17 @@
+G0 -> PASS
+G1 -> PASS
+G2 -> PASS
+  n=16: closed=True chi=0 orientable=True deg=[6] E=48 F=32 nonface3=0 shift=glide aut=64 order_n_translations=8
+  n=20: closed=True chi=0 orientable=True deg=[6] E=60 F=40 nonface3=0 shift=glide aut=80 order_n_translations=0
+  n=24: closed=True chi=0 orientable=True deg=[6] E=72 F=48 nonface3=0 shift=glide aut=96 order_n_translations=8
+  n=28: closed=True chi=0 orientable=True deg=[6] E=84 F=56 nonface3=0 shift=glide aut=112 order_n_translations=0
+  n=32: closed=True chi=0 orientable=True deg=[6] E=96 F=64 nonface3=0 shift=glide aut=128 order_n_translations=16
+  n=36: closed=True chi=0 orientable=True deg=[6] E=108 F=72 nonface3=0 shift=glide aut=144 order_n_translations=0
+  n=40: closed=True chi=0 orientable=True deg=[6] E=120 F=80 nonface3=0 shift=glide aut=160 order_n_translations=16
+P1 orientable torus, degree 6: PASS
+P2 shift is a glide: PASS
+P3 no order-n translation: FAIL at n=[16, 24, 32, 40]
+P4 no non-face 3-cycle: PASS
+P5 |Aut| = 4n: PASS
+
+RESULT L4309: 4 of 5 pass
