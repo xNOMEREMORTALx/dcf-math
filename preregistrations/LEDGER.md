@@ -523,3 +523,6 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | rounds/dcf_baseb_L4277.py | `7c06abb71d474b9d63edd0148efedabbcf6e5a1b49a217bfe9fd6517ab6d3325` |
 | rounds/dcf_grade_L4277.py | `c59afe0e79ef3d80f463abeb4cefe538b8ab808d628715b9531c09aa36b5dbd6` |
 | rounds/dcf_baseb_L4277.py (amendment a, corrected indentation, still never executed) | `00d28695a726683a2ef9001a2bed13496210f6b2427ff6eca68f03c4b4efe5d8` |
+| preregistrations/PREREGISTERED_L4309_lutz_A6_glide.txt | `811f0547aceda15355738e79a2049ae1673c05ac686c39d82e84513d235b5ed0` |
+| rounds/dcf_lutzA6_L4309.py | `a577477362386949599cbbb1df3702ba06f20cb57d289483c62b7c36ebe69eec` |
+| rounds/dcf_grade_L4309.py | `79f5696e1d7f06d8db2c50fdd2b498bf6ac8139913941a4a1e642e76ae854a9f` |
