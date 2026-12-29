@@ -126,6 +126,15 @@ Microtonal systems: 19-TET has 3 distinct triadic tori, 31-TET has 5, 53-TET has
 
 It has the same counts as the neo-Riemannian Tonnetz, but it is built from two chord types, and moving every note up a semitone is a mirror-glide rather than a slide.
 
+**Figure 1** (`notes/tonnetz_note_code/tonnetz_two_tori_fig.png`, script `fig_tonnetz.py`). The neo-Riemannian Tonnetz (left) and A₆(12) (right), each shown as one unwrapped period of the hexagonal tiling.
+
+![Figure 1](tonnetz_note_code/tonnetz_two_tori_fig.png)
+
+- In A₆(12) the horizontal rows are **whole-tone scales**, alternating between the two scales {C, D, E, F♯, G♯, A♯} and {C♯, D♯, F, G, A, B}.
+- Cluster strips and sus strips alternate between those rows.
+- Moving up a semitone swaps the two whole-tone rows, which is the glide.
+- So this torus is literally built from Gary's two hexagrams: each whole-tone scale is one hexagram (two augmented triads, Tonnetz v2 §2), stacked in alternation.
+
 **Relation to L4217.** L4217 found a 121-cell *Klein bottle* with a glide gluing. Theorem 3 concerns *orientable* tori whose symmetry, not whose gluing, is a glide.
 
 ## 5. Discussion
@@ -167,5 +176,5 @@ The code is committed with the note. Prior art is mapped, and novelty is claimed
 ## Potential leads for future research
 - **[TN1 literature]** The two searches in §6. They decide whether the note is publishable as new.
 - **[TN2 outside check]** Have one combinatorialist check the three proofs, especially the lifting step (Altshuler / Negami).
-- **[TN3 figure]** Draw A₆(12) and T(3,4,5) side by side on the hexagonal tiling, with the glide axis marked.
+- **[TN3 figure — done]** Figure 1. Optional: mark the glide axis explicitly.
 - **[TN4 musical reading]** Ask a music theorist whether the 012/027 torus has been used analytically (e.g. in post-tonal voice-leading spaces).
