@@ -1,0 +1,13 @@
+DCF L4313 tool output - A6(n) relabelling law
+GATE0 A6 n=16 aut=64 order_n_translations=8 phi=8 tau_ok=True types=[(1, 6, 9)] law=(1, 6, 9) match=True
+GATE0 A6 n=24 aut=96 order_n_translations=8 phi=8 tau_ok=True types=[(1, 10, 13)] law=(1, 10, 13) match=True
+GATE0 A6 n=32 aut=128 order_n_translations=16 phi=16 tau_ok=True types=[(1, 14, 17)] law=(1, 14, 17) match=True
+GATE0 A6 n=40 aut=160 order_n_translations=16 phi=16 tau_ok=True types=[(1, 18, 21)] law=(1, 18, 21) match=True
+GATE1 TONNETZ n=12 aut=24 order_n_translations=4 phi=4 tau_ok=False types=[(1, 3, 8)] law=(1, 3, 8) match=True
+TEST A6 n=68 aut=272 order_n_translations=0 phi=32 tau_ok=True types=None law=(1, 32, 35) match=None
+TEST A6 n=72 aut=288 order_n_translations=24 phi=24 tau_ok=True types=[(1, 34, 37)] law=(1, 34, 37) match=True
+TEST A6 n=76 aut=304 order_n_translations=0 phi=36 tau_ok=True types=None law=(1, 36, 39) match=None
+TEST A6 n=80 aut=320 order_n_translations=32 phi=32 tau_ok=True types=[(1, 38, 41)] law=(1, 38, 41) match=True
+TEST A6 n=84 aut=336 order_n_translations=0 phi=24 tau_ok=True types=None law=(1, 40, 43) match=None
+TEST A6 n=88 aut=352 order_n_translations=40 phi=40 tau_ok=True types=[(1, 42, 45)] law=(1, 42, 45) match=True
+END
