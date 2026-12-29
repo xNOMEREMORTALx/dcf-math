@@ -1,0 +1,15 @@
+G0 -> PASS
+G1 -> PASS
+G2 -> PASS
+  n=68: {'aut': 272, 'tr': 0, 'phi': 32, 'tau': True, 'match': 'None'}
+  n=72: {'aut': 288, 'tr': 24, 'phi': 24, 'tau': True, 'match': 'True'}
+  n=76: {'aut': 304, 'tr': 0, 'phi': 36, 'tau': True, 'match': 'None'}
+  n=80: {'aut': 320, 'tr': 32, 'phi': 32, 'tau': True, 'match': 'True'}
+  n=84: {'aut': 336, 'tr': 0, 'phi': 24, 'tau': True, 'match': 'None'}
+  n=88: {'aut': 352, 'tr': 40, 'phi': 40, 'tau': True, 'match': 'True'}
+P1 relabelling law (72, 80, 88): PASS
+P2 no order-n translation (68, 76, 84): PASS
+P3 |Aut| = 4n (all six): PASS
+P4 order-n translations = phi(n) (72, 80, 88): PASS
+
+RESULT L4313: 4 of 4 pass
