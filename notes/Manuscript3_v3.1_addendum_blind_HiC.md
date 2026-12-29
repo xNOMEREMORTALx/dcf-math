@@ -50,6 +50,13 @@ Genes: GENCODE v49 basic. Gene sets: KPORE 79, Kaux 17. Method: `dcf_anchor.py` 
 - **Reading:** the muscle pattern of §3.33 is read as sample variation, not tissue biology.
 - **Gap:** held in both graded maps.
 
+### 3.34b A lineage-matched reference (L4333, L4337; 2 of 4, one map)
+Colon had no unseen map left (L4333 void). Of the organs with a lineage-matched ENCODE CTCF ChIA-PET, only prostate
+gland was eligible (L4337, RWPE1 reference). The matched ChIA-PET excess was +0.048 (p = 0.14), smaller than with the
+T-cell ChIA-PET reference (+0.075, p = 0.049). The all-loop deficit replicated (p = 0.0019). One map leaves the
+lineage question open. The matched "peaks" comparison was uninformative because the ChIA-PET peak call covered 84% of
+loops.
+
 ### 3.35 Summary of the blind Hi-C extension
 
 | quantity | blind result |
@@ -57,7 +64,7 @@ Genes: GENCODE v49 basic. Gene sets: KPORE 79, Kaux 17. Method: `dcf_anchor.py` 
 | pore K⁺ excess, loops on T-cell CTCF **peaks** (Rp) | 0 of 8 pre-registered maps significant (L4121, L4309, L4317, L4321) |
 | excess larger with ChIA-PET anchors (Rc) than with Rp | **7 of 8** pre-registered (L4321, L4325, L4329); 5 of 5 more as development |
 | Rc excess beyond size-matched Rp subsets | 2 of 3 pre-registered; 10 of 10 more as development or descriptive |
-| all-loop pore K⁺ deficit | **8 of 13** blind Hi-C maps (L4121, L4309–L4329), all 3 misses in L4325 plus heart RV |
+| all-loop pore K⁺ deficit | **9 of 14** blind Hi-C maps (L4121, L4309–L4337); misses: 3 in L4325, heart RV (L4321), esophagus muscularis (L4329) |
 | pore > auxiliary excess | 4 of 5 pre-registered (L4121; L4309 ×2, Th1 failed; L4317 ×2) |
 
 ---
@@ -70,10 +77,10 @@ Genes: GENCODE v49 basic. Gene sets: KPORE 79, Kaux 17. Method: `dcf_anchor.py` 
 
 The claim is therefore limited to **ChIA-PET-confirmed CTCF loops**. Both references come from T cells, so a cell-matched ChIA-PET reference is the decisive next test.
 
-The all-loop deficit (8 of 13) is the more general result. It varies between samples of the same tissue (two heart-RV maps disagree). The T-cell exception (§3.25) reproduced blind in two further T-cell subtypes.
+The all-loop deficit (9 of 14) is the more general result. It varies between samples of the same tissue (two heart-RV maps disagree). The T-cell exception (§3.25) reproduced blind in two further T-cell subtypes.
 
 ### Abstract sentence (add after the T-cell sentence)
-"In twelve further blind Hi-C maps from new tissues, the excess was absent when CTCF anchors were defined by ChIP-seq peaks from another cell type, but larger in 7 of 8 pre-registered maps when anchors required CTCF ChIA-PET support. A size-matched control attributed this to loop identity rather than loop number. The all-loop deficit replicated in 8 of 13 maps."
+"In twelve further blind Hi-C maps from new tissues, the excess was absent when CTCF anchors were defined by ChIP-seq peaks from another cell type, but larger in 7 of 8 pre-registered maps when anchors required CTCF ChIA-PET support. A size-matched control attributed this to loop identity rather than loop number. The all-loop deficit replicated in 9 of 14 maps."
 
 ---
 
@@ -82,7 +89,7 @@ This addendum folds L4305–L4329 into Manuscript 3 as §§3.31–3.35, a new li
 - the pore K⁺ excess lives at **ChIA-PET-confirmed** CTCF loops, not at loops that merely overlap CTCF peaks;
 - the all-loop deficit is the more general, replicated result.
 
-Record contribution: 32 graded, 20 passed.
+Record contribution: 36 graded, 22 passed (L4305–L4337).
 
 ## Potential leads for future research
 - **[L4333 cell-matched ChIA-PET reference]** For the remaining eligible tissues, use a CTCF ChIA-PET reference from a *matched* lineage (e.g. a muscle or neural ChIA-PET from ENCODE, if one exists) instead of T-cell anchors. This is the decisive test of the reference-dependence limit.
