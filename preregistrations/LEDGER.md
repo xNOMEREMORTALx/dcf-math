@@ -526,3 +526,6 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | preregistrations/PREREGISTERED_L4309_lutz_A6_glide.txt | `811f0547aceda15355738e79a2049ae1673c05ac686c39d82e84513d235b5ed0` |
 | rounds/dcf_lutzA6_L4309.py | `a577477362386949599cbbb1df3702ba06f20cb57d289483c62b7c36ebe69eec` |
 | rounds/dcf_grade_L4309.py | `79f5696e1d7f06d8db2c50fdd2b498bf6ac8139913941a4a1e642e76ae854a9f` |
+| preregistrations/PREREGISTERED_L4313_A6_relabelling.txt | `792fa69a93d6be7cde6e488f32cd32943ad6f3c00cc65274898f4de85b74ca37` |
+| rounds/dcf_relabel_L4313.py | `7e4e9e8705b2087d5616fbd510f25bb351d01e104ad04add726d08a613980e7d` |
+| rounds/dcf_grade_L4313.py | `18be4d2c2e50e83fe70349918e26e6ab3bbeca76efe97659f6de7ac2432b2b83` |

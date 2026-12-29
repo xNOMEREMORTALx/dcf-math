@@ -1,0 +1,25 @@
+PRE-REGISTRATION L4313 (lead E93): for 8 | n, is Lutz's torus A6(n) exactly the Catanzaro generalised Tonnetz T(1, n/2-2, n/2+1)?
+Gary NOMEREMORTAL Mason, Digital Cosmos Framework. Frozen 29 December 2026, before A6(n) was built for any n above 64.
+Harness rounds/dcf_relabel_L4313.py; grader rounds/dcf_grade_L4313.py. Round number: next free after L4309 (dcf-math) / L4305 (dcf-genefinder).
+
+Seen (development, not graded): the relabelling law held for n = 16, 24, 32, 40 (L4309 development); order-n translations present
+  iff 8 | n for n = 12..64; |Aut| = 4n for n = 16..64. Proved since (notes/E92_A6_mod8_theorem.md): the translation group is cyclic iff
+  8 | n, with explicit translation tau(x) = x + 1 + (n/2)[x odd]. The relabelling law itself is NOT proved.
+
+Method: build A6(n) (faces {x,x+1,x+2}, {x,x+2,x+n/2+1}); full automorphism group by face propagation; take an order-n
+  orientation-preserving vertex-free automorphism u (a translation); relabel vertex u^i(0) as i; read every face as a cyclic
+  interval triple (a,b,c), a+b+c = n; canonicalise up to multiplication by units of Z/n and permutation; compare with the canonical
+  form of (1, n/2-2, n/2+1).
+
+Gates (void if any fails): G0 n = 16, 24, 32, 40 reproduce the development law; G1 the Tonnetz T(3,4,5) relabelled the same way gives
+  type (3,4,5) up to units (detector positive control); G2 tau(x) = x+1+(n/2)[x odd] is reported as an orientation-preserving
+  automorphism for every test n (checks the E92 construction inside the harness).
+
+Predictions, on n in {68, 72, 76, 80, 84, 88}. Pass rule: a prediction will pass iff it holds for every n it names. Priors in brackets.
+  [90%] P1 for n = 72, 80, 88 every face of the relabelled A6(n) has canonical type equal to that of (1, n/2-2, n/2+1).
+  [98%] P2 for n = 68, 76, 84 there is no order-n translation (the E92 theorem; a harness check).
+  [85%] P3 |Aut(A6(n))| = 4n for all six n.
+  [80%] P4 for n = 72, 80, 88 the number of order-n translations equals phi(n).
+
+Fixed interpretation: P1 passes -> the relabelling law enters the record as blind-confirmed (proof still owed, lead E93b); P1 fails ->
+  report the observed type and retire the law. Failures stand; a parser-only grader fix is "amendment a".
