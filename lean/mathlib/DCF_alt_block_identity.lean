@@ -191,6 +191,38 @@ theorem T_zero_imp_dvd (q n c m : ℕ) (hmn : m ∣ n) (hmq : m ∣ q + 1)
   have h := (Int.modEq_zero_iff_dvd.mp this.symm)
   exact_mod_cast h
 
+/-- E17u: exact congruence.  T ≡ Σ_{k<c} (-q)^k (mod n), and (q+1) · Σ (-q)^k = 1 - (-q)^c. -/
+theorem T_modEq_geom (q n c : ℕ) :
+    ∑ k ∈ range c, (-1:ℤ)^k * rq q n k ≡ ∑ k ∈ range c, (-(q:ℤ))^k [ZMOD n] := by
+  apply Int.ModEq.sum
+  intro k _
+  have h1 : ((rq q n k : ℕ) : ℤ) ≡ (q:ℤ)^k [ZMOD n] := by
+    unfold rq
+    have : ((q ^ k % n : ℕ) : ℤ) = ((q^k : ℕ) : ℤ) % (n:ℤ) := by push_cast; rfl
+    rw [this]
+    exact Int.mod_modEq _ _ |>.trans (by push_cast; exact Int.ModEq.refl _)
+  have h2 := h1.mul_left ((-1:ℤ)^k)
+  have h3 : (-1:ℤ)^k * (q:ℤ)^k = (-(q:ℤ))^k := by rw [← mul_pow]; simp
+  rwa [h3] at h2
+
+theorem geom_neg (q c : ℕ) :
+    ((q:ℤ) + 1) * ∑ k ∈ range c, (-(q:ℤ))^k = 1 - (-(q:ℤ))^c := by
+  have := geom_sum_mul (-(q:ℤ)) c
+  linear_combination (-1 : ℤ) * this
+
+/-- Necessary condition for vanishing (c even): n·(q+1) ∣ q^c - 1. -/
+theorem T_zero_imp_n_dvd (q n c : ℕ) (hc : Even c)
+    (hz : ∑ k ∈ range c, (-1:ℤ)^k * rq q n k = 0) :
+    ((n:ℤ) * ((q:ℤ) + 1)) ∣ (q:ℤ)^c - 1 := by
+  have h1 := T_modEq_geom q n c
+  rw [hz] at h1
+  have h2 : (n:ℤ) ∣ ∑ k ∈ range c, (-(q:ℤ))^k := (Int.modEq_zero_iff_dvd.mp h1.symm)
+  obtain ⟨t, ht⟩ := h2
+  have h3 := geom_neg q c
+  rw [ht, hc.neg_pow] at h3
+  refine ⟨-t, ?_⟩
+  nlinarith [h3]
+
 /-- sanity: q = 10, n = 11, c = 2 (period of 1/11 = .0909…, blocks of one digit): S = 0 - 9 = -9, T = 1 - 10 = -9 -/
 example : (11:ℤ) * ∑ k ∈ range 2, (-1:ℤ)^k * Bq 10 11 k = (∑ k ∈ range 2, (-1:ℤ)^k * rq 10 11 k) * (10 + 1) := by decide
 
@@ -202,4 +234,7 @@ example : (11:ℤ) * ∑ k ∈ range 2, (-1:ℤ)^k * Bq 10 11 k = (∑ k ∈ ran
 #print axioms T_mod_four
 #print axioms T_mod_gcd
 #print axioms T_zero_imp_dvd
+#print axioms T_modEq_geom
+#print axioms geom_neg
+#print axioms T_zero_imp_n_dvd
 #print axioms T_ne_zero_of_c_two_mod_four

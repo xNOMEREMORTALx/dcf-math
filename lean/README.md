@@ -42,3 +42,5 @@ Proof idea: `10·r_k = p·d_k + r_{k+1}`; summing over a full period telescopes 
 **Addition to `mathlib/DCF_alt_block_identity.lean` (31 Dec 2026):** `T_mod_four`: if 4 ∣ n and q ≡ 3 (mod 4) then T ≡ c (mod 4) (every term (−1)^k r_k ≡ 1 mod 4). `T_ne_zero_of_c_two_mod_four`: if moreover c = 2h with h odd, then T ≠ 0 (T ≡ 2 mod 4). Standard axioms only, no `sorry`.
 
 **Addition to `mathlib/DCF_alt_block_identity.lean` (31 Dec 2026):** `T_mod_gcd`: if m ∣ n and m ∣ q+1 then T ≡ c (mod m) (generalises `T_mod_four`). `T_zero_imp_dvd`: if T = 0 then every such m divides c, i.e. **gcd(n, bᵃ+1) ∣ c** is necessary for the alternating block sum to vanish. Standard axioms only, no `sorry`.
+
+**Addition to `mathlib/DCF_alt_block_identity.lean` (31 Dec 2026, E17u):** `T_modEq_geom`, `geom_neg`, `T_zero_imp_n_dvd`: T ≡ Σ(−q)^k (mod n) and, for c even, T = 0 ⇒ n(q+1) ∣ q^c − 1. Standard axioms only, no `sorry`.
