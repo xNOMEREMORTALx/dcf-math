@@ -26,3 +26,5 @@ Toolchain: Lean 4.34.1 (`leanprover/lean4:v4.34.1`, the version `constantterm/gl
 
 No `sorry`, no `native_decide`. Three `example`s tie the definitions to the finite cases (S(1/7) = 27 over period 6; S(1/37) = 9 over 3; S(1/163) = 360 over 81) and specialise the theorems. `DR9` does not need p prime; it is stated for any modulus p > 1 not divisible by 3.
 Proof idea: `10·r_k = p·d_k + r_{k+1}`; summing over a full period telescopes (r_T = r_0 = 1) to `p·S = 9·Σ r_k`; since gcd(p,9) = 1, 9 ∣ S. For `midy_even`, 10^m ≡ −1 so r_k + r_{k+m} = p and d_k + d_{k+m} = 9.
+
+**`mathlib/DCF_weyl_vector_general.lean`** (same toolchain, standard axioms only, no `sorry`): for A_{n−1} = GL_n with doubled Weyl-vector coordinates 2ρ_i = n−1−2i, `strange_formula` proves 3·Σ(n−1−2i)² = n(n²−1) for **all** n (so |ρ|² = n(n²−1)/12, the quantity behind the (n³−n)/24 bound in `constantterm/gln`); `rho_in_root_lattice_iff` proves ρ has integer coordinates iff n is odd (n ≥ 1); `rho_sum_zero` proves the coordinates sum to 0. This replaces the finite n ≤ 40 check in `DCF_rho_strange_finite.lean`.
