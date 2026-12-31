@@ -5,6 +5,7 @@ All notable changes to this repository. Rounds are numbered L####, in steps of 4
 ## Unreleased
 
 ### Added
+- **Development (31 Dec 2026), E17ag** — leftover ℤ/3 eigenmode vanishing (after ℤ/2 complementation) falls with c (0.13→0.03 even, 0.06→0.01 odd); consistent with small-c coincidence (`notes/gln_intake_20261230/34_…`, `tools/dcf_E17ag_*.py`).
 - **Development (31 Dec 2026), E17ae** — exact ℤ/3 eigenmode (R0=R1=R2) vanishes in 22.5% of cases but 2,312 of 3,199 are forced by ℤ/2 complementation with 6 | c (proved on paper); cube-complementary adds nothing (`notes/gln_intake_20261230/33_…`, `tools/dcf_E17ae_*.py`).
 - **Development (31 Dec 2026), E17ad** — period-m neutral weights (m = 2..8) obey the same geometric-series congruence (0 vanishings when it fails); vanishing share set by arithmetic of m, period 3 not special (`notes/gln_intake_20261230/32_…`, `tools/dcf_E17ad_period_m_weights.py`).
 - **Development (31 Dec 2026), colour/triality test** — ℤ/3 period-3 weighted remainder sums obey the same geometric-series congruence and vanish at 0.27–0.47 vs shuffle null <0.01, like the ℤ/2 sum; nothing singles out 3; no energy/time scale in these identities (`notes/gln_intake_20261230/31_…`, `tools/dcf_E17tri_*.py`).
