@@ -544,3 +544,10 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | preregistrations/PREREGISTERED_L4321_vanishing_theorems_blind.txt | `badb64701c9a0b1737fedc519642d4b1bf5371ca794c708b1aa00d317299b0cb` |
 | rounds/dcf_vanish_L4321.py | `5edde1f946f26a4ff74776c653e8f75e9604422d370d9ce9b2de58b668fe2c40` |
 | rounds/dcf_grade_L4321.py | `e5757c066f53df25f12af0cb5001363d9901e30f1f73bdc92b56f283d821dd48` |
+
+## L4325 (frozen 31 Dec 2026, before the harness was run on n = 5001..7000)
+| file | SHA-256 |
+|---|---|
+| preregistrations/PREREGISTERED_L4325_share_decline_blind.txt | `6a4f635843d86afdc0634350e8c2b809e9cd6d89a9ff7c9093959aac2dfa017f` |
+| rounds/dcf_vanish_L4325.py | `64891e70e994ab15036b22d2adb776fe72241f73deb0f428163a1df3a1d636ea` |
+| rounds/dcf_grade_L4325.py | `2822da1c7721bf543f2a7c7000829f560bebaa31bf37e5c4169d2d7145557de2` |

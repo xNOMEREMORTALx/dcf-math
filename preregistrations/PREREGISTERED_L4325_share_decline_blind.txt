@@ -1,0 +1,24 @@
+PRE-REGISTRATION L4325 (lead E17ac): blind test of the vanishing theorems and of the declining vanishing share on n = 5001..7000.
+Gary NOMEREMORTAL Mason, Digital Cosmos Framework. Frozen 31 December 2026, before the harness was run on any n above 5000.
+Harness rounds/dcf_vanish_L4325.py; grader rounds/dcf_grade_L4325.py. Round number: next free after L4321.
+
+Seen (development / graded earlier): all n <= 5000. L4321 (n = 3001..5000, graded 8 of 8): n|M vanishing share 0.3200, split-nM share 0.2525,
+  complementary c=2 mod 4, 2||n, n|M share 0.2730. Development note 30 (n = 500..4999 in bins of 500): n|M vanishing share falls from 0.43 (n ~ 750) to 0.31 (n ~ 4750),
+  share * ln(n_mid) between 2.57 and 2.82; fit share = -0.099 + 3.460/ln n, R^2 = 0.956, extrapolating to 0.299 at n = 6000.
+Nothing above n = 5000 has been computed.
+
+Data and definitions: identical to PREREGISTERED_L4321_vanishing_theorems_blind.txt (same harness logic; only the range 5001..7000 differs; shuffle null: 10 shuffles per split-nM case, seed 20261231).
+Gates: G0 identity n*S = T*(b^a+1), 0 violations; G1 CASES >= 25,000; G2 nM cases >= 12,000; G3 split-nM cases >= 2,000. Any gate failing voids the round.
+Predictions (each graded independently):
+  P1: cases with n not dividing M: number with T = 0 is exactly 0.
+  P2: mixed cases with n | M: exactly 0.
+  P3: complementary, c = 2 mod 4, odd n: number with T = 0 exactly 0.
+  P4: complementary, c = 0 mod 4: every case has T = 0.
+  P5: among nM cases the share with T = 0 lies in [0.26, 0.33] AND is below 0.3200 (the L4321 value).
+  P6: among split-nM cases the share with T = 0 lies in [0.20, 0.2525) (below the L4321 value 0.2525).
+  P7: among complementary, c = 2 mod 4, n = 2 mod 4, nM cases (at least one) the share with T = 0 lies in [0.20, 0.40].
+  P8: the split-nM share is at least 5 times the shuffle null share (floored at 1/(cases*10)).
+  P9: (nM share) * ln(6000) lies in [2.4, 2.9].
+Pass rule: a prediction passes if its condition holds. Failures stand. P1-P4 are theorems; a failure would indicate a harness or proof error.
+Amendments: a parser-only fix to the grader is allowed as 'amendment a'; the original output is kept.
+Not for medical use.
