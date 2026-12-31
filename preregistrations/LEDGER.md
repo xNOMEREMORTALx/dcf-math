@@ -529,3 +529,18 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | preregistrations/PREREGISTERED_L4313_A6_relabelling.txt | `792fa69a93d6be7cde6e488f32cd32943ad6f3c00cc65274898f4de85b74ca37` |
 | rounds/dcf_relabel_L4313.py | `7e4e9e8705b2087d5616fbd510f25bb351d01e104ad04add726d08a613980e7d` |
 | rounds/dcf_grade_L4313.py | `18be4d2c2e50e83fe70349918e26e6ab3bbeca76efe97659f6de7ac2432b2b83` |
+
+**L4317 pre-registration (E17l: vanishing of the alternating block sum when Midy complementation fails; n = 1501..3000, unseen).** Frozen 31 December 2026 before the harness was run on any n above 1500 (a dry run on the already-seen range 400..1500 reproduced the development counts and is development data, not graded).
+
+| file | SHA-256 |
+|---|---|
+| preregistrations/PREREGISTERED_L4317_vanishing_composite.txt | `fe89ed244b8a5eba088c001a02819c8b23b5e71f35d481187708485530b5da8c` |
+| rounds/dcf_vanish_L4317.py | `a76725df891a9bb040fe8aa256789ec165fdc721b0f453ba7954df887ee9e988` |
+| rounds/dcf_grade_L4317.py | `081882d7bbd414f64b89128a79be7b568722b607f5e24b9cdfbef62151c6ca6d` |
+
+## L4321 (frozen 31 Dec 2026, before the harness was run on n = 3001..5000)
+| file | SHA-256 |
+|---|---|
+| preregistrations/PREREGISTERED_L4321_vanishing_theorems_blind.txt | `badb64701c9a0b1737fedc519642d4b1bf5371ca794c708b1aa00d317299b0cb` |
+| rounds/dcf_vanish_L4321.py | `5edde1f946f26a4ff74776c653e8f75e9604422d370d9ce9b2de58b668fe2c40` |
+| rounds/dcf_grade_L4321.py | `e5757c066f53df25f12af0cb5001363d9901e30f1f73bdc92b56f283d821dd48` |

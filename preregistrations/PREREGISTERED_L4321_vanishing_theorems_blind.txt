@@ -1,0 +1,31 @@
+PRE-REGISTRATION L4321 (leads E17u/E17w/E17x/E17v): blind test of the proved vanishing theorems and of the vanishing shares on fresh n.
+Gary NOMEREMORTAL Mason, Digital Cosmos Framework. Frozen 31 December 2026, before the harness was run on any n above 3000.
+Harness rounds/dcf_vanish_L4321.py; grader rounds/dcf_grade_L4321.py. Round number: next free after L4317 (dcf-math) / L4305 (dcf-genefinder).
+
+Seen (development, not graded): all n <= 3000 (notes/gln_intake_20261230/20-29; L4317 graded n = 1501..3000). Seen figures that motivate the predictions:
+  n = 400..3000, bases 2..16: 50,029 even-c cases; n | (q^c-1)/(q+1) in 34,135, of which 12,751 vanish (0.3735); 15,894 with n not dividing M, 0 vanish;
+  complementary with c = 2 mod 4: odd n never vanishes (theorem, Lean); 2||n and n|M vanishes about 0.337 (1,026 of 3,044, bases 2..30, n <= 3000);
+  'mixed' cases (some prime power p^k || n with x = q^(c/2) neither +1 nor -1 mod p^k) never satisfy n | M (theorem, Lean).
+Nothing above n = 3000 has been computed, except a plumbing smoke test of the harness on n = 3001..3010 (only the identity gate and the grader ROUND VOID line were looked at; those ten n remain in the graded range).
+
+Data: bases b = 2..16, n = 3001..5000 with gcd(n, b) = 1, strict period length L of 1/n in base b, block sizes a = 1..6 with a | L and c = L/a even;
+  q = b^a; r_k = q^k mod n; T = sum_{k<c} (-1)^k r_k; S = sum (-1)^k B_k (B_k the k-th a-digit block).
+  nM: n | (q^c-1)/(q+1), computed as pow(q, c, n*(q+1)) == 1. Complementary: (q^(c/2)+1) mod n == 0. x = q^(c/2) mod n.
+  Mixed: non-complementary and some prime power p^k exactly dividing n has x != 1, -1 (mod p^k). Split-nM: non-complementary, not mixed, nM.
+  Shuffle null: for every split-nM case, 10 shuffles of the c remainder values with alternating signs (numpy default_rng seed 20261231);
+  null share = zero counts / (cases*10), floored at 1/(cases*10).
+
+Predictions (all numeric; every prediction is graded independently):
+  Gate G0 (identity): n*S = T*(b^a+1) in every case, 0 violations.  Gate G1: CASES >= 25,000.  Gate G2: nM cases >= 12,000.  Gate G3: split-nM cases >= 2,000.
+  If any gate fails the round is void and is not scored.
+  P1: among cases with n not dividing M, the number with T = 0 is exactly 0.
+  P2: the number of mixed cases with n | M is exactly 0.
+  P3: among complementary cases with c = 2 mod 4 and odd n, the number with T = 0 is exactly 0.
+  P4: among complementary cases with c = 0 mod 4, every case has T = 0.
+  P5: among nM cases, the share with T = 0 lies in [0.30, 0.45].
+  P6: among split-nM cases, the share with T = 0 lies in [0.25, 0.45].
+  P7: among complementary cases with c = 2 mod 4, n = 2 mod 4 and nM, the share with T = 0 lies in [0.25, 0.45] (and there is at least one such case).
+  P8: the split-nM share is at least 5 times the shuffle null share.
+Pass rule: a prediction passes if its condition holds. Failures stand. P1-P4 are theorems; a failure would indicate a harness or proof error.
+Amendments: a parser-only fix to the grader is allowed as 'amendment a'; the original output is kept.
+Not for medical use.

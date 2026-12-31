@@ -1,0 +1,28 @@
+PRE-REGISTRATION L4317 (lead E17l): which cases of the L4189 alternating block sum vanish when Midy complementation fails?
+Gary NOMEREMORTAL Mason, Digital Cosmos Framework. Frozen 31 December 2026, before the harness was run on any n above 1500.
+Harness rounds/dcf_vanish_L4317.py; grader rounds/dcf_grade_L4317.py. Round number: next free after L4313 (dcf-math) / L4305 (dcf-genefinder).
+
+Seen (development, not graded; notes/gln_intake_20261230/22 and the exploratory E17l scripts, n = 400..1500, bases 2..16, block size a <= 6):
+  20,668 even-c cases; 5,676 with S = 0; 2,503 complementary (n | q^(c/2)+1, all vanish when c = 0 mod 4);
+  14,391 non-complementary, ALL with composite n; of these 2,996 vanish (0.2082);
+  1,295 'mixed' cases (some prime-power factor p^k of n has x = q^(c/2) neither +1 nor -1 mod p^k) never vanished (0 of 1,295);
+  the 13,096 non-mixed ('split') cases vanish at 0.2288 (2,996 of 13,096);
+  shuffle baseline for non-complementary cases (20 shuffles per case): 0.0138 (c = 0 mod 4), 0.0031 (c = 2 mod 4).
+Nothing above n = 1500 has been computed.
+
+Data: bases b = 2..16, n = 1501..3000 with gcd(n, b) = 1, strict period length L of 1/n in base b, block sizes a = 1..6 with a | L and
+  c = L/a even; q = b^a; r_k = q^k mod n; T = sum_{k<c} (-1)^k r_k; S = sum_{k<c} (-1)^k B_k with B_k the k-th a-digit block.
+  Complementary: (q^(c/2) + 1) mod n = 0. Non-complementary: not complementary. x = q^(c/2) mod n.
+  'mixed': non-complementary and some prime power p^k exactly dividing n has x != 1 and x != -1 (mod p^k). 'split': non-complementary, not mixed.
+
+Predictions (all numeric; every prediction is graded independently):
+  Gate G0 (identity): n*S = T*(b^a + 1) in every case, 0 violations, and the number of even-c cases is at least 15,000.
+  Gate G1 (power): the number of 'mixed' cases is at least 500. If not, the round is void.
+  P1: among 'mixed' cases, the number with T = 0 is exactly 0.
+  P2: among 'split' cases, the share with T = 0 lies in [0.15, 0.30].
+  P3: the 'split' vanishing share is at least 5 times the shuffle share (same cases, 20 shuffles each of the c remainder values, numpy
+      default_rng seed 20261231, share = zero counts / (cases * 20); if the shuffle count is 0, use 1/(cases*20) as its floor).
+  P4: among non-complementary cases, the number with prime n is exactly 0.
+Pass rule: a prediction passes if its condition holds. Failures stand. If G0 or G1 fails, the round is void and is not scored.
+Amendments: a parser-only fix to the grader is allowed as 'amendment a'; the original output is kept.
+Not for medical use.
