@@ -36,3 +36,5 @@ Proof idea: `10·r_k = p·d_k + r_{k+1}`; summing over a full period telescopes 
 **`mathlib/DCF_master_law_1001.lean`** (standalone: contains `master_law` again; standard axioms only, no `sorry`): the **1001 = 7·11·13 trick** as three corollaries of the master law, base 10: `trick7` (7 ∣ digit polynomial at x = 3 when 6 ∣ L), `trick11` (11 ∣ at x = −1 when L is even), `trick13` (13 ∣ at x = −3 when 6 ∣ L), each requiring n·R + 1 = 10^L and gcd(modulus, n) = 1. Checked on 1/19 (L = 18, R = 52631578947368421).
 
 **Addition to `mathlib/DCF_alt_block_identity.lean` (31 Dec 2026):** `T_zero_two_odd_periods` and `S_zero_two_odd_periods` prove that if the period m of the block orbit is odd (q^m ≡ 1 mod n), then over two periods (c = 2m) both T and S vanish. Reason: r_{k+m} = r_k while (−1)^{k+m} = −(−1)^k.
+
+**Addition to `mathlib/DCF_alt_block_identity.lean` (31 Dec 2026):** `T_dvd_of_half` proves the pairing divisibility: for c = 2h and m ∣ n with q^h ≡ (−1)^(h+1) (mod m), m divides T. (h even with q^h ≡ −1 gives the complementary factor d; h odd with q^h ≡ +1 gives the cofactor e.) Standard axioms only, no `sorry`.

@@ -88,6 +88,43 @@ theorem S_zero_two_odd_periods (q n m : ℕ) (hn : 1 < n) (hm : rq q n m = 1) (h
     rw [two_mul]; rw [this]; exact hm
   exact (alt_S_zero_iff q n (2 * m) hn hc h2).mpr (T_zero_two_odd_periods q n m hn hm hodd)
 
+/-- E17n: pairing divisibility.  If c = 2h and m ∣ n with q^h ≡ (-1)^(h+1) (mod m) then m ∣ T.
+    (h even: q^h ≡ -1, the complementary factor d;  h odd: q^h ≡ +1, the cofactor e.) -/
+theorem T_dvd_of_half (q n h m : ℕ) (hmn : m ∣ n)
+    (hq : ((q:ℤ) ^ h) ≡ (-1) ^ (h + 1) [ZMOD m]) :
+    (m:ℤ) ∣ ∑ k ∈ range (2 * h), (-1:ℤ)^k * rq q n k := by
+  have hcast : ∀ k, ((rq q n k : ℕ) : ℤ) ≡ (q:ℤ)^k [ZMOD m] := by
+    intro k
+    unfold rq
+    have h1 : ((q ^ k % n : ℕ) : ℤ) = ((q^k : ℕ) : ℤ) % (n:ℤ) := by push_cast; rfl
+    rw [h1]
+    have : ((q^k : ℕ) : ℤ) % (n:ℤ) ≡ ((q^k : ℕ) : ℤ) [ZMOD m] := by
+      show ((q^k : ℕ) : ℤ) % (n:ℤ) % (m:ℤ) = ((q^k : ℕ) : ℤ) % (m:ℤ)
+      exact Int.emod_emod_of_dvd _ (Int.natCast_dvd_natCast.mpr hmn)
+    simpa using this
+  rw [two_mul, Finset.sum_range_add]
+  have key : ∀ k ∈ range h, (-1:ℤ)^k * rq q n k + (-1:ℤ)^(h + k) * rq q n (h + k)
+      = (-1:ℤ)^k * ((rq q n k : ℤ) + (-1:ℤ)^h * (rq q n (h + k) : ℤ)) := by
+    intro k _; rw [pow_add]; ring
+  rw [← Finset.sum_add_distrib, Finset.sum_congr rfl key]
+  apply Finset.dvd_sum
+  intro k _
+  apply Dvd.dvd.mul_left
+  have h2 : ((rq q n (h + k) : ℕ) : ℤ) ≡ (-1) ^ (h + 1) * (rq q n k : ℤ) [ZMOD m] := by
+    refine (hcast (h + k)).trans ?_
+    rw [pow_add]
+    exact (hq.mul_right _).trans ((Int.ModEq.refl _).mul_left _ |>.trans ((hcast k).symm.mul_left _))
+  have h3 : (-1:ℤ)^h * ((rq q n (h + k) : ℕ) : ℤ) ≡ (-1)^h * ((-1) ^ (h + 1) * (rq q n k : ℤ)) [ZMOD m] := h2.mul_left _
+  have h4 : (-1:ℤ)^h * ((-1) ^ (h + 1) * (rq q n k : ℤ)) = -(rq q n k : ℤ) := by
+    rw [← mul_assoc, ← pow_add]
+    have : (-1:ℤ)^(h + (h+1)) = -1 := by
+      rw [show h + (h+1) = 2*h+1 by ring, pow_succ, pow_mul]; simp
+    rw [this]; ring
+  rw [h4] at h3
+  have h5 : ((rq q n k : ℤ) + (-1:ℤ)^h * (rq q n (h + k) : ℤ)) ≡ (rq q n k : ℤ) + (-(rq q n k : ℤ)) [ZMOD m] :=
+    (Int.ModEq.refl _).add h3
+  simpa using (Int.modEq_zero_iff_dvd.mp (by simpa using h5))
+
 /-- sanity: q = 10, n = 11, c = 2 (period of 1/11 = .0909…, blocks of one digit): S = 0 - 9 = -9, T = 1 - 10 = -9 -/
 example : (11:ℤ) * ∑ k ∈ range 2, (-1:ℤ)^k * Bq 10 11 k = (∑ k ∈ range 2, (-1:ℤ)^k * rq 10 11 k) * (10 + 1) := by decide
 
@@ -95,3 +132,4 @@ example : (11:ℤ) * ∑ k ∈ range 2, (-1:ℤ)^k * Bq 10 11 k = (∑ k ∈ ran
 #print axioms alt_S_zero_iff
 #print axioms T_zero_two_odd_periods
 #print axioms S_zero_two_odd_periods
+#print axioms T_dvd_of_half
