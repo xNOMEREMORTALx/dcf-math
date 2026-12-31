@@ -16,6 +16,6 @@ This is the statement of `rounds/L4185_report.md` (§1, "[P][B]"; blind 3 of 3),
 The master law that unified the project's digit-sum rules is now a short machine-checked theorem; every listed rule is an instance of it.
 
 ## Potential leads for future research
-- **[G-1j Instances]** state the x = 3, m = 7 and x = −3, m = 13 corollaries in Lean to close the 1001 trick explicitly.
+- **[G-1j Instances] DONE (31 Dec):** `mathlib/DCF_master_law_1001.lean` states the x = 3 (m = 7), x = −1 (m = 11) and x = −3 (m = 13) corollaries, with the 1/19 check.
 - **[G-1h]** T as a Gauss or Jacobi sum for prime n (lead E17).
 - **[G-1i / G-1c]** Tonnetz torus definition, then triality.
