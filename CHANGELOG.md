@@ -5,6 +5,7 @@ All notable changes to this repository. Rounds are numbered L####, in steps of 4
 ## Unreleased
 
 ### Added
+- **Development (31 Dec 2026), E17x** — Lean-proved: for odd n, odd h, n | q^h+1, the alternating block sum over 2h terms is never 0 (T = 2U − n); so complementary vanishing for odd n happens iff c ≡ 0 mod 4 (`notes/gln_intake_20261230/29_…`, `lean/mathlib/DCF_complementary_odd.lean`).
 - **Development (31 Dec 2026), E17w** — Lean-proved: n | (q^c−1)/(q+1) forces q^{c/2} ≡ ±1 mod every prime power of n (odd p by coprimality; p=2 via the extra factor q+1), so the L4317 "mixed never vanishes" class is a theorem, not just data (`notes/gln_intake_20261230/28_…`, `lean/mathlib/DCF_two_adic_pm1.lean`).
 - **Development (31 Dec 2026), E17u** — Lean-proved T ≡ Σ(−q)^k (mod n), hence vanishing requires n(q+1) | q^c−1 (15,894 of 50,029 cases excluded, 0 vanishings; also excludes all 3,049 mixed cases in the data, unproved) (`notes/gln_intake_20261230/27_…`, `tools/dcf_E17u_geometric_congruence_check.py`).
 - **Development (31 Dec 2026), E17t** — Lean-proved `T ≡ c (mod m)` for every common divisor m of n and bᵃ+1; hence vanishing of the alternating block sum requires gcd(n, bᵃ+1) | c (11,722 of 50,029 cases excluded, 0 vanishings; 0 failures of the congruence) (`notes/gln_intake_20261230/26_…`, `tools/dcf_E17t_gcd_congruence_check.py`).

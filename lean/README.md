@@ -46,3 +46,5 @@ Proof idea: `10·r_k = p·d_k + r_{k+1}`; summing over a full period telescopes 
 **Addition to `mathlib/DCF_alt_block_identity.lean` (31 Dec 2026, E17u):** `T_modEq_geom`, `geom_neg`, `T_zero_imp_n_dvd`: T ≡ Σ(−q)^k (mod n) and, for c even, T = 0 ⇒ n(q+1) ∣ q^c − 1. Standard axioms only, no `sorry`.
 
 **New `mathlib/DCF_two_adic_pm1.lean` (31 Dec 2026, E17w):** `two_adic_pm1` (2^(e+1) ∣ 4k(k+1) ⇒ 2^e ∣ 2k ∨ 2^e ∣ 2k+2) and `odd_pm1` (odd prime p, p^e ∣ a(a+2) ⇒ p^e ∣ a ∨ p^e ∣ a+2). Standard axioms only, no `sorry`.
+
+**New `mathlib/DCF_complementary_odd.lean` (31 Dec 2026, E17x):** `alt_sum_parity`, `pair_sum` (n ∣ q^h+1 ⇒ r_k + r_{k+h} = n), `T_ne_zero_complementary_odd` (n, h odd ⇒ T ≠ 0). Standard axioms only, no `sorry`.
