@@ -67,8 +67,31 @@ theorem alt_S_zero_iff (q n c : ℕ) (hn : 1 < n) (hc : Even c) (h : rq q n c = 
     · exact absurd (by exact_mod_cast h1) (by omega : n ≠ 0)
     · exact h1
 
+/-- E17f: if the period m is odd, then over two periods (c = 2m, even) T = 0, hence S = 0. -/
+lemma rq_periodic (q n m k : ℕ) (hm : rq q n m = 1) (hn : 1 < n) : rq q n (k + m) = rq q n k := by
+  unfold rq at *
+  rw [pow_add, Nat.mul_mod, hm]; simp [Nat.mod_mod]
+
+theorem T_zero_two_odd_periods (q n m : ℕ) (hn : 1 < n) (hm : rq q n m = 1) (hodd : Odd m) :
+    ∑ k ∈ range (2 * m), (-1:ℤ)^k * rq q n k = 0 := by
+  rw [two_mul, Finset.sum_range_add]
+  have : ∀ x ∈ range m, (-1:ℤ)^(m + x) * rq q n (m + x) = -((-1:ℤ)^x * rq q n x) := by
+    intro x _
+    rw [add_comm m x, rq_periodic q n m x hm hn, add_comm x m, pow_add, hodd.neg_one_pow]; ring
+  rw [Finset.sum_congr rfl this, Finset.sum_neg_distrib]; ring
+
+theorem S_zero_two_odd_periods (q n m : ℕ) (hn : 1 < n) (hm : rq q n m = 1) (hodd : Odd m) :
+    ∑ k ∈ range (2 * m), (-1:ℤ)^k * Bq q n k = 0 := by
+  have hc : Even (2 * m) := ⟨m, by ring⟩
+  have h2 : rq q n (2 * m) = 1 := by
+    have := rq_periodic q n m m hm hn
+    rw [two_mul]; rw [this]; exact hm
+  exact (alt_S_zero_iff q n (2 * m) hn hc h2).mpr (T_zero_two_odd_periods q n m hn hm hodd)
+
 /-- sanity: q = 10, n = 11, c = 2 (period of 1/11 = .0909…, blocks of one digit): S = 0 - 9 = -9, T = 1 - 10 = -9 -/
 example : (11:ℤ) * ∑ k ∈ range 2, (-1:ℤ)^k * Bq 10 11 k = (∑ k ∈ range 2, (-1:ℤ)^k * rq 10 11 k) * (10 + 1) := by decide
 
 #print axioms alt_block_identity
 #print axioms alt_S_zero_iff
+#print axioms T_zero_two_odd_periods
+#print axioms S_zero_two_odd_periods
