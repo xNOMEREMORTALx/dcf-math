@@ -5,6 +5,7 @@ All notable changes to this repository. Rounds are numbered L####, in steps of 4
 ## Unreleased
 
 ### Added
+- **Development (31 Dec 2026), E17t** — Lean-proved `T ≡ c (mod m)` for every common divisor m of n and bᵃ+1; hence vanishing of the alternating block sum requires gcd(n, bᵃ+1) | c (11,722 of 50,029 cases excluded, 0 vanishings; 0 failures of the congruence) (`notes/gln_intake_20261230/26_…`, `tools/dcf_E17t_gcd_congruence_check.py`).
 - **Development (31 Dec 2026), E17o** — Lean-proved `T ≡ c (mod 4)` when 4 | n and bᵃ ≡ 3 (mod 4), so the alternating block sum can never vanish when also c ≡ 2 (mod 4) (the 'c ≡ 2 mod 4 and 4 | d' exclusion from E17n, 0 of 802, is a special case); no blind round needed (`notes/gln_intake_20261230/25_…`).
 - **Development (31 Dec 2026), E17q** — beat-count test of the vanishing split cases: B = (cycles of the +1 component) − (cycles of the −1 component) per period is always odd (32,983 of 32,983; B = 6 impossible); vanishing is most common at small odd B (B = 3: 0.37, B = 5: 0.30, B = 7: 0.26) and 5, 6, 7 are not special in B or in |c_d − c_e| (`notes/gln_intake_20261230/24_…`, `tools/dcf_E17_beat_count_test.py`).
 - **Development (31 Dec 2026), E17n** — Lean-proved pairing divisibility: in every split case T is divisible by d (c ≡ 0 mod 4) or by e (c ≡ 2 mod 4), 0 exceptions in 32,983 cases; candidate rule for a blind round: c ≡ 2 mod 4 with 4 | d never vanishes (0 of 802, development) (`notes/gln_intake_20261230/23_…`, `tools/dcf_E17n_split_structure.py`).

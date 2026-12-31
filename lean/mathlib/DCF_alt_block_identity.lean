@@ -161,6 +161,36 @@ theorem T_ne_zero_of_c_two_mod_four (q n h : ℕ) (h4 : 4 ∣ n) (hq : q % 4 = 3
   push_cast at h'
   omega
 
+/-- E17t: general congruence.  If m ∣ n and m ∣ q+1 then T ≡ c (mod m).  (m = 4, q ≡ 3 mod 4 is `T_mod_four`.) -/
+theorem T_mod_gcd (q n c m : ℕ) (hmn : m ∣ n) (hmq : m ∣ q + 1) :
+    ∑ k ∈ range c, (-1:ℤ)^k * rq q n k ≡ (c:ℤ) [ZMOD m] := by
+  have hq' : (q:ℤ) ≡ -1 [ZMOD m] := by
+    have : (m:ℤ) ∣ (q:ℤ) + 1 := by exact_mod_cast hmq
+    exact (Int.modEq_iff_dvd.mpr (by simpa [sub_neg_eq_add] using this)).symm
+  have hterm : ∀ k : ℕ, (-1:ℤ)^k * (rq q n k : ℤ) ≡ 1 [ZMOD m] := by
+    intro k
+    have h1 : ((rq q n k : ℕ) : ℤ) ≡ (q:ℤ)^k [ZMOD m] := by
+      unfold rq
+      have : ((q ^ k % n : ℕ) : ℤ) = ((q^k : ℕ) : ℤ) % (n:ℤ) := by push_cast; rfl
+      rw [this]
+      show ((q^k : ℕ) : ℤ) % (n:ℤ) % (m:ℤ) = ((q:ℤ)^k) % (m:ℤ)
+      rw [Int.emod_emod_of_dvd _ (Int.natCast_dvd_natCast.mpr hmn)]; push_cast; rfl
+    have h2 : (q:ℤ)^k ≡ (-1)^k [ZMOD m] := hq'.pow k
+    have h3 : (-1:ℤ)^k * (rq q n k : ℤ) ≡ (-1)^k * (-1)^k [ZMOD m] := (h1.trans h2).mul_left _
+    have h4' : (-1:ℤ)^k * (-1)^k = 1 := by rw [← mul_pow]; simp
+    rwa [h4'] at h3
+  have hsum : ∑ k ∈ range c, (-1:ℤ)^k * rq q n k ≡ ∑ k ∈ range c, (1:ℤ) [ZMOD m] :=
+    Int.ModEq.sum (fun k _ => hterm k)
+  simpa using hsum
+
+/-- Necessary condition for vanishing: if T = 0 and m ∣ n, m ∣ q+1, then m ∣ c. -/
+theorem T_zero_imp_dvd (q n c m : ℕ) (hmn : m ∣ n) (hmq : m ∣ q + 1)
+    (hz : ∑ k ∈ range c, (-1:ℤ)^k * rq q n k = 0) : m ∣ c := by
+  have := T_mod_gcd q n c m hmn hmq
+  rw [hz] at this
+  have h := (Int.modEq_zero_iff_dvd.mp this.symm)
+  exact_mod_cast h
+
 /-- sanity: q = 10, n = 11, c = 2 (period of 1/11 = .0909…, blocks of one digit): S = 0 - 9 = -9, T = 1 - 10 = -9 -/
 example : (11:ℤ) * ∑ k ∈ range 2, (-1:ℤ)^k * Bq 10 11 k = (∑ k ∈ range 2, (-1:ℤ)^k * rq 10 11 k) * (10 + 1) := by decide
 
@@ -170,4 +200,6 @@ example : (11:ℤ) * ∑ k ∈ range 2, (-1:ℤ)^k * Bq 10 11 k = (∑ k ∈ ran
 #print axioms S_zero_two_odd_periods
 #print axioms T_dvd_of_half
 #print axioms T_mod_four
+#print axioms T_mod_gcd
+#print axioms T_zero_imp_dvd
 #print axioms T_ne_zero_of_c_two_mod_four
