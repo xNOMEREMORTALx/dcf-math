@@ -5,6 +5,7 @@ All notable changes to this repository. Rounds are numbered L####, in steps of 4
 ## Unreleased
 
 ### Added
+- **Development (31 Dec 2026), E17ad** — period-m neutral weights (m = 2..8) obey the same geometric-series congruence (0 vanishings when it fails); vanishing share set by arithmetic of m, period 3 not special (`notes/gln_intake_20261230/32_…`, `tools/dcf_E17ad_period_m_weights.py`).
 - **Development (31 Dec 2026), colour/triality test** — ℤ/3 period-3 weighted remainder sums obey the same geometric-series congruence and vanish at 0.27–0.47 vs shuffle null <0.01, like the ℤ/2 sum; nothing singles out 3; no energy/time scale in these identities (`notes/gln_intake_20261230/31_…`, `tools/dcf_E17tri_*.py`).
 - **Development (31 Dec 2026), E17aa** — vanishing share among n | (q^c−1)/(q+1) falls from 0.43 (n≈750) to 0.31 (n≈4750), ≈2.7/ln n (fit R² 0.956, descriptive) (`notes/gln_intake_20261230/30_…`, `tools/dcf_E17aa_share_trend.py`).
 - **L4321 (graded, 31 Dec 2026)** — blind test of the E17u/E17w/E17x vanishing theorems on n = 3001..5000 (40,479 cases): 8 of 8 predictions passed; share of vanishing among n | (q^c−1)/(q+1) was 0.3200 (development 0.3735), split share 0.2525 (band edge 0.25). `rounds/L4321_report.md`.
