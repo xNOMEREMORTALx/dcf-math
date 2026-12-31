@@ -125,6 +125,42 @@ theorem T_dvd_of_half (q n h m : ℕ) (hmn : m ∣ n)
     (Int.ModEq.refl _).add h3
   simpa using (Int.modEq_zero_iff_dvd.mp (by simpa using h5))
 
+/-- E17o: if 4 ∣ n and q ≡ 3 (mod 4), every term (-1)^k r_k is ≡ 1 (mod 4), so T ≡ c (mod 4).
+    In particular c ≡ 2 (mod 4) forces T ≡ 2 (mod 4), hence T ≠ 0 (and so S ≠ 0). -/
+theorem T_mod_four (q n c : ℕ) (h4 : 4 ∣ n) (hq : q % 4 = 3) :
+    ∑ k ∈ range c, (-1:ℤ)^k * rq q n k ≡ (c:ℤ) [ZMOD 4] := by
+  have hterm : ∀ k : ℕ, (-1:ℤ)^k * (rq q n k : ℤ) ≡ 1 [ZMOD 4] := by
+    intro k
+    have h1 : ((rq q n k : ℕ) : ℤ) ≡ (q:ℤ)^k [ZMOD 4] := by
+      unfold rq
+      have : ((q ^ k % n : ℕ) : ℤ) = ((q^k : ℕ) : ℤ) % (n:ℤ) := by push_cast; rfl
+      rw [this]
+      show ((q^k : ℕ) : ℤ) % (n:ℤ) % (4:ℤ) = ((q:ℤ)^k) % (4:ℤ)
+      rw [Int.emod_emod_of_dvd _ (by exact_mod_cast h4)]; push_cast; rfl
+    have hq' : (q:ℤ) ≡ -1 [ZMOD 4] := by
+      show (q:ℤ) % 4 = (-1:ℤ) % 4
+      omega
+    have h2 : (q:ℤ)^k ≡ (-1)^k [ZMOD 4] := hq'.pow k
+    have h3 : (-1:ℤ)^k * (rq q n k : ℤ) ≡ (-1)^k * (-1)^k [ZMOD 4] := (h1.trans h2).mul_left _
+    have h4' : (-1:ℤ)^k * (-1)^k = 1 := by rw [← mul_pow]; simp
+    rwa [h4'] at h3
+  have hsum : ∑ k ∈ range c, (-1:ℤ)^k * rq q n k ≡ ∑ k ∈ range c, (1:ℤ) [ZMOD 4] :=
+    Int.ModEq.sum (fun k _ => hterm k)
+  simpa using hsum
+
+theorem T_ne_zero_of_c_two_mod_four (q n h : ℕ) (h4 : 4 ∣ n) (hq : q % 4 = 3) (hodd : Odd h) :
+    ∑ k ∈ range (2 * h), (-1:ℤ)^k * rq q n k ≠ 0 := by
+  intro hz
+  have := T_mod_four q n (2 * h) h4 hq
+  rw [hz] at this
+  obtain ⟨j, hj⟩ := hodd
+  have h' : (0:ℤ) ≡ ((2 * h : ℕ) : ℤ) [ZMOD 4] := this
+  have := Int.emod_emod_of_dvd
+  unfold Int.ModEq at h'
+  subst hj
+  push_cast at h'
+  omega
+
 /-- sanity: q = 10, n = 11, c = 2 (period of 1/11 = .0909…, blocks of one digit): S = 0 - 9 = -9, T = 1 - 10 = -9 -/
 example : (11:ℤ) * ∑ k ∈ range 2, (-1:ℤ)^k * Bq 10 11 k = (∑ k ∈ range 2, (-1:ℤ)^k * rq 10 11 k) * (10 + 1) := by decide
 
@@ -133,3 +169,5 @@ example : (11:ℤ) * ∑ k ∈ range 2, (-1:ℤ)^k * Bq 10 11 k = (∑ k ∈ ran
 #print axioms T_zero_two_odd_periods
 #print axioms S_zero_two_odd_periods
 #print axioms T_dvd_of_half
+#print axioms T_mod_four
+#print axioms T_ne_zero_of_c_two_mod_four

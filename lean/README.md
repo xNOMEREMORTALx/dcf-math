@@ -38,3 +38,5 @@ Proof idea: `10·r_k = p·d_k + r_{k+1}`; summing over a full period telescopes 
 **Addition to `mathlib/DCF_alt_block_identity.lean` (31 Dec 2026):** `T_zero_two_odd_periods` and `S_zero_two_odd_periods` prove that if the period m of the block orbit is odd (q^m ≡ 1 mod n), then over two periods (c = 2m) both T and S vanish. Reason: r_{k+m} = r_k while (−1)^{k+m} = −(−1)^k.
 
 **Addition to `mathlib/DCF_alt_block_identity.lean` (31 Dec 2026):** `T_dvd_of_half` proves the pairing divisibility: for c = 2h and m ∣ n with q^h ≡ (−1)^(h+1) (mod m), m divides T. (h even with q^h ≡ −1 gives the complementary factor d; h odd with q^h ≡ +1 gives the cofactor e.) Standard axioms only, no `sorry`.
+
+**Addition to `mathlib/DCF_alt_block_identity.lean` (31 Dec 2026):** `T_mod_four`: if 4 ∣ n and q ≡ 3 (mod 4) then T ≡ c (mod 4) (every term (−1)^k r_k ≡ 1 mod 4). `T_ne_zero_of_c_two_mod_four`: if moreover c = 2h with h odd, then T ≠ 0 (T ≡ 2 mod 4). Standard axioms only, no `sorry`.
