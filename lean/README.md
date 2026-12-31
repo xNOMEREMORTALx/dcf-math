@@ -14,3 +14,15 @@ Toolchain: Lean 4.34.1 (`leanprover/lean4:v4.34.1`, the version `constantterm/gl
 **Limits.** These are finite checks, not general theorems. General Midy / DR = 9 for all primes needs Mathlib (orders in ZMod, etc.); not attempted, and whether the Mathlib cache is reachable from the workspace is untested. The Midy file's prime list starts at 7 by construction.
 
 `SHA256SUMS` lists the hashes of the three files as committed.
+
+## `mathlib/` — general theorems (30 Dec 2026, added later the same day)
+`mathlib/DCF_Midy_DR9_general.lean`, Lean 4.34.1 + Mathlib v4.34.1 (commit `d13f23b7…`, the same Mathlib revision that `constantterm/gln` pins). Check with `cd lean/mathlib && lake update && lake env lean DCF_Midy_DR9_general.lean` (`lake update` fetches the Mathlib cache; the file prints three `#print axioms` lines and no errors). Definitions: `rr p k = 10^k mod p`, `dd p k = 10·rr p k / p` (the k-th digit of 1/p), `SS p T` = sum of the first T digits.
+
+| theorem | statement (all hypotheses explicit) | axioms |
+|---|---|---|
+| `key_identity` | p > 1 and 10^T ≡ 1 (mod p) ⇒ p·S = 9·Σ_{k<T} rr p k | propext, Classical.choice, Quot.sound |
+| `DR9` | p > 1, 3 ∤ p, T > 0, 10^T ≡ 1 (mod p) ⇒ S > 0 and 9 ∣ S (digital root 9) | same |
+| `midy_even` | p prime, m > 0, 10^(2m) ≡ 1, 10^m ≢ 1 (mod p) ⇒ S(2m) = 9m, i.e. 2S = 9T | same |
+
+No `sorry`, no `native_decide`. Three `example`s tie the definitions to the finite cases (S(1/7) = 27 over period 6; S(1/37) = 9 over 3; S(1/163) = 360 over 81) and specialise the theorems. `DR9` does not need p prime; it is stated for any modulus p > 1 not divisible by 3.
+Proof idea: `10·r_k = p·d_k + r_{k+1}`; summing over a full period telescopes (r_T = r_0 = 1) to `p·S = 9·Σ r_k`; since gcd(p,9) = 1, 9 ∣ S. For `midy_even`, 10^m ≡ −1 so r_k + r_{k+m} = p and d_k + d_{k+m} = 9.
