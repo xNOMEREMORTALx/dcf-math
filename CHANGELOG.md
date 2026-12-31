@@ -5,6 +5,7 @@ All notable changes to this repository. Rounds are numbered L####, in steps of 4
 ## Unreleased
 
 ### Added
+- **L4325 (graded, 31 Dec 2026)** — blind test of the vanishing theorems and the declining share on n = 5001..7000 (40,931 cases): 9 of 9 predictions passed; n | (q^c−1)/(q+1) vanishing share 0.2954 (was 0.3200), split share 0.2280. `rounds/L4325_report.md`.
 - **Development (31 Dec 2026), E17ag** — leftover ℤ/3 eigenmode vanishing (after ℤ/2 complementation) falls with c (0.13→0.03 even, 0.06→0.01 odd); consistent with small-c coincidence (`notes/gln_intake_20261230/34_…`, `tools/dcf_E17ag_*.py`).
 - **Development (31 Dec 2026), E17ae** — exact ℤ/3 eigenmode (R0=R1=R2) vanishes in 22.5% of cases but 2,312 of 3,199 are forced by ℤ/2 complementation with 6 | c (proved on paper); cube-complementary adds nothing (`notes/gln_intake_20261230/33_…`, `tools/dcf_E17ae_*.py`).
 - **Development (31 Dec 2026), E17ad** — period-m neutral weights (m = 2..8) obey the same geometric-series congruence (0 vanishings when it fails); vanishing share set by arithmetic of m, period 3 not special (`notes/gln_intake_20261230/32_…`, `tools/dcf_E17ad_period_m_weights.py`).

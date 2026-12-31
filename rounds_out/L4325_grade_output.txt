@@ -1,0 +1,15 @@
+GATE G0 identity (0 violations) PASS
+GATE G1 power (CASES >= 25000) PASS
+GATE G2 power (NM_CASES >= 12000) PASS
+GATE G3 power (SPLIT_NM_CASES >= 2000) PASS
+PRED P1 n does not divide M => T != 0 (NOTM_ZERO == 0) PASS
+PRED P2 mixed with n|M never occurs (MIXED_NM_CASES == 0) PASS
+PRED P3 complementary, c=2 mod 4, odd n: no vanishing (COMP_C2_ODD_ZERO == 0) PASS
+PRED P4 complementary, c=0 mod 4: all vanish PASS
+PRED P5 n|M overall vanishing share in [0.26,0.33] and below 0.3200 (L4321 value) PASS
+PRED P6 split n|M vanishing share in [0.20,0.2525) (below the L4321 value) PASS
+PRED P7 complementary c=2, 2||n, n|M share in [0.20,0.40] PASS
+PRED P8 split n|M share >= 5x shuffle share PASS
+PRED P9 (1/ln n law) n|M share * ln(6000) in [2.4, 2.9] PASS
+VALUES nM_share=0.2954 split_share=0.2280 null_share=0.00176 c2_2par_share=0.2688
+SCORE 9 of 9
