@@ -1,0 +1,7 @@
+G0 identity: violations 0, cases 29361 -> PASS
+G1 power: mixed cases 1754 -> PASS
+P1 mixed vanishing 0 of 1754 (need 0): PASS
+P2 split vanishing share 0.1975 (3927/19887) in [0.15,0.30]: PASS
+P3 split share / shuffle share = 57.7 (need >= 5; shuffle 0.00342): PASS
+P4 prime non-complementary 0 (need 0): PASS
+SCORE 4 of 4
