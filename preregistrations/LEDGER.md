@@ -551,3 +551,10 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | preregistrations/PREREGISTERED_L4325_share_decline_blind.txt | `6a4f635843d86afdc0634350e8c2b809e9cd6d89a9ff7c9093959aac2dfa017f` |
 | rounds/dcf_vanish_L4325.py | `64891e70e994ab15036b22d2adb776fe72241f73deb0f428163a1df3a1d636ea` |
 | rounds/dcf_grade_L4325.py | `2822da1c7721bf543f2a7c7000829f560bebaa31bf37e5c4169d2d7145557de2` |
+
+## L4329 (frozen 1 Jan 2027, before the harness was run on n = 2000..9999)
+| file | SHA-256 |
+|---|---|
+| preregistrations/PREREGISTERED_L4329_DS27_swap_pairs.txt | `e8c63ff6302bffacd96bff619b5ccf832b29fdcd72d6986d0b522fd765d1c2d2` |
+| rounds/dcf_ds27_L4329.py | `c864bd1edaeabce87de64650a267f02b9ec9777bb15c25be086a3a14faf059cf` |
+| rounds/dcf_grade_L4329.py | `f55cae98676b40a682ad2309bc86fbd0981dd6302d265a037d58c43f34781649` |

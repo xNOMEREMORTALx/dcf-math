@@ -1,0 +1,21 @@
+PRE-REGISTRATION L4329 (lead DS27): do reciprocal digit sums of digit-swapped pairs differ by the pair's own difference, as 1369 and 1396 do?
+Gary NOMEREMORTAL Mason, Digital Cosmos Framework. Frozen 1 January 2027, before the harness was run on any n above 1999.
+Harness rounds/dcf_ds27_L4329.py; grader rounds/dcf_grade_L4329.py. Round number: next free after L4325 (dcf-math) and L4305 (dcf-genefinder).
+
+Origin: Gary, 1 Jan 2027: 1396 - 1369 = 27. Development (notes/DCF_1396_1369_note_20270101.md): ds(1/1369) = 495, ds(1/1396) = 522, difference 27;
+  among the 450 swap pairs with n = 1000..1999 this is the only one whose digit-sum difference equals the number difference. Seen: n <= 1999.
+
+Definitions.
+  ds(1/n): sum of the digits of the pre-period plus one full period of 1/n (a terminating decimal: its digits after the point).
+  Swap pair: n in 2000..9999 with tens digit a < units digit b; m = n + 9(b - a) (last two digits swapped). 8 * 450 = 3600 pairs.
+  Hit: ds(1/m) - ds(1/n) = m - n.
+  Matched control: for each swap pair, in order of n, draw n' uniformly from [2000, 9999 - d], d = m - n, with random.Random(20270101); control pair (n', n' + d); same hit rule.
+Gates (any failing voids the round):
+  G0: the harness run on n = 1000..1999 gives 450 pairs and exactly 1 hit, (1369, 1396).
+  G1: exactly 3600 swap pairs and 3600 control pairs in 2000..9999.
+Predictions (graded independently):
+  P1: swap-pair hits H satisfy H <= 24 (at most 3x the development rate of 1/450, whose expectation is 8).
+  P2: swap pairs are not enriched over the matched control: H <= max(3*C, 5), C = control hits.
+Pass rule: a prediction passes if its condition holds. Failures stand.
+Amendments: a parser-only fix to the grader is allowed as 'amendment a'; the original output is kept.
+Not for medical use.
