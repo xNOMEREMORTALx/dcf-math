@@ -1,0 +1,5 @@
+G0 pass
+G1 pass
+H = 3, C = 4
+P1 PASS (H = 3 <= 24)
+P2 PASS (H = 3 <= max(3*4, 5))

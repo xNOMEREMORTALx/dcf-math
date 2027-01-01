@@ -35,6 +35,12 @@ Open leads after rounds L4153–L4201. **Closed leads are listed at the end so t
 | **Quarantine** | Confirm the inventory list and add any Drive files that are LLM outputs; ~~supply exact layouts for the 216-digit cube and the wheel-of-60~~ **layouts found and verified 31 December**, see `notes/chat_export_20241017_20250129/00_REPORT.md`. | inventory list: **needs Gary** |
 | **Release** | `CITATION.cff` and the README DOI line are current for v1.4.0. A v1.5.0 release covering L4153–L4201 is ready to prepare when Gary wants to press Publish. | awaiting Gary |
 
+## Closed 1 January 2027
+- **[DS27]** closed negatively by L4329 (2 of 2 passed; swap pairs hit at the chance rate).
+- **[CX3]** answered by a proved criterion (equal coset sums); literature check still open as [CX3-lit].
+- **[CX4]** census done; 7 is the maximum, reached by 40 of 713,000 squares; description only.
+- **[CX1], [CX5]** closed. Open: [CX3-lit], [CX4-blind], [CX2-docs], [CX6].
+
 ## Closed 31 December (2024 chat export)
 - **Cube layout** closed: columns of 60 and total 1080 are forced by F(n+30) ≡ −F(n) (mod 10); the cross of 298 depends on row order (8 of 132) and has 56 cells, not 60.
 - **Retired:** 11×11 quadrants of 1441 (actual 1516, 1426, 1624, 1534) and perimeter of 1769 (actual 2440).

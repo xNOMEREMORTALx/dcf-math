@@ -5,6 +5,8 @@ All notable changes to this repository. Rounds are numbered L####, in steps of 4
 ## Unreleased
 
 ### Added
+- **L4329 (graded, 1 Jan 2027)** — DS27: swap pairs whose reciprocal digit sums differ by the pair difference. 3 hits in 3,600 against 4 in a matched control; 2 of 2 passed, both negatives; 1369/1396 is chance (`rounds/L4329_report.md`).
+- **Development (1 Jan 2027)** — CX3 theorem: grid columns are constant iff the cosets of ⟨10^w⟩ have equal residue sums (8,346/8,346 checked); CX4: 713,000 linear 11×11 magic squares, Gary's square is one of the 40 with 7 orbits summing to 47; the 4π rule for π-place sums; CX5 closed (`notes/DCF_CX3_CX4_4pi_20270101.md`, `notes/DCF_1396_1369_note_20270101.md`).
 - **Development, not graded (31 Dec 2026), 2024 chat export** — 142 conversations scanned; 216-digit cube layout found and its column sums proved; column rule for reciprocal grids (Midy corollary, 762 cases, 0 failures); original 11×11 square recovered; index of 1,269 numbers with 5,493 exact links against a random control of 4,977 ± 63. Retires the 1441 quadrants and the 1769 perimeter. Record unchanged (`notes/chat_export_20241017_20250129/`, `tools/chat_export/`).
 - **Development (31 Dec 2026), E17ab (negative)** — spread of t=T/n grows like √c but P(t=0) stays 0.24–0.33 for c≥30, so 1/√c does not explain the declining share; the decline persists at fixed c-class (`notes/gln_intake_20261230/35_…`, `tools/dcf_E17ab_*.py`).
 - **L4325 (graded, 31 Dec 2026)** — blind test of the vanishing theorems and the declining share on n = 5001..7000 (40,931 cases): 9 of 9 predictions passed; n | (q^c−1)/(q+1) vanishing share 0.2954 (was 0.3200), split share 0.2280. `rounds/L4325_report.md`.
