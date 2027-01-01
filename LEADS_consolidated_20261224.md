@@ -32,8 +32,13 @@ Open leads after rounds L4153–L4201. **Closed leads are listed at the end so t
 | **[L4141]** GC-rich `--draft` penalties | Frozen in `dcf-genefinder`, **awaiting three genomes from Gary**. Not counted in the record until it runs. | **needs Gary** |
 | **[R1]** reconcile cadence | Reconcile the record every fourth round, not in large batches. | policy |
 | **[R2]** grade-file convention | L4153, L4157 and L4161 have no `rounds_out/*_grade_output.txt`; their grades live only in prose. Back-fill so the tally can be scripted. | open |
-| **Quarantine** | Confirm the inventory list and add any Drive files that are LLM outputs; supply exact layouts for the 216-digit cube and the wheel-of-60 cardinal points so their sums can be verified. | **needs Gary** |
+| **Quarantine** | Confirm the inventory list and add any Drive files that are LLM outputs; ~~supply exact layouts for the 216-digit cube and the wheel-of-60~~ **layouts found and verified 31 December**, see `notes/chat_export_20241017_20250129/00_REPORT.md`. | inventory list: **needs Gary** |
 | **Release** | `CITATION.cff` and the README DOI line are current for v1.4.0. A v1.5.0 release covering L4153–L4201 is ready to prepare when Gary wants to press Publish. | awaiting Gary |
+
+## Closed 31 December (2024 chat export)
+- **Cube layout** closed: columns of 60 and total 1080 are forced by F(n+30) ≡ −F(n) (mod 10); the cross of 298 depends on row order (8 of 132) and has 56 cells, not 60.
+- **Retired:** 11×11 quadrants of 1441 (actual 1516, 1426, 1624, 1534) and perimeter of 1769 (actual 2440).
+- **Opened:** CX1–CX6, listed in the report.
 
 ## Closed 26 December
 - **[A6]** reframed and closed in L4257: the surface count equals f(n) exactly for **all** n; the even-n excess was non-surfaces, all 267 failing on degree alone.

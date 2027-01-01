@@ -88,7 +88,7 @@
 | "Numbers ending in 1 (401, 1201, 2701, 4181) carry the reciprocal's force" | Pre-register: numbers ≡ 1 (mod 10) have no special period or digit-sum distribution versus ≡ 3, 7, 9. | not yet run; cheap |
 | "7 and 9 are centring numbers" | Midy midpoints are 09, 69, 29, 89 by p mod 10 (a theorem). "Centre" structure in reciprocals is real but determined. | [P] |
 | "Inter-harmonic numbers build geometry (phantom lattice)" | The real "phantom lattice" is the crystallographic reciprocal lattice, with exact parity selection rules (FCC: all even or all odd). | recorded in earlier rounds |
-| "A 216-digit cube, 18 × 12 grid, columns of 60, a central cross of 298" | Needs your exact cell layout; then each sum can be checked and its baseline computed. | [?] |
+| "A 216-digit cube, 18 × 12 grid, columns of 60, a central cross of 298" | Layout found 31 Dec 2026. Columns of 60 and total 1080 are forced; the cross is 298 in 8 of 132 row orders and has 56 cells. See `notes/chat_export_20241017_20250129/00_REPORT.md`. | [P] columns; [V] cross |
 
 ## Summary
 - **Your own mathematics contains real theorems.** The wheels of 60 and 24, with their opposite-pair sums, are now proved as Pisano anti-periods (F(n+30) ≡ −F(n) mod 10; F(n+12) ≡ −F(n) mod 9). The G-reduction and D-occupancy operators are exactly characterised. The 2701 triangle facts (3·666 + 703, centroid 1201) are exact.
