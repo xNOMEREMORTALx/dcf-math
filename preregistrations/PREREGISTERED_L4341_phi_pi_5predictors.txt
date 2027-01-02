@@ -1,0 +1,55 @@
+PRE-REGISTRATION L4341 - quarantine test of the 2024 phi/pi "next 5 in pi" predictors
+Gary NOMEREMORTAL Mason - Digital Cosmos Framework - frozen 1 January 2027, before the harness is run
+Audit: A4008 (intake of the Claude chat export 20250129_205612.json, SHA-256
+9c2532e05c47fa40169bed0be0225d65814c0ce6cf1a5d5bab762af3909e0f14)
+
+SOURCE CLAIMS (Tier 0, quarantined)
+Claude conversations of November 2024 ("Verifying Positions of Digit 5 in Pi" and others) give
+formulas said to predict the position of the next digit 5 in pi, with stated accuracies of 92-99.999%.
+None of these accuracies was ever measured. The formulas are frozen here exactly as written.
+Positions in these sources count the integer digit 3 as position 1 ("convention B"); the harness
+uses that convention for the predictors, because it reproduces the sources' own list of 5-positions
+(5, 9, 11, 32, 49, 52, ...).
+
+PREDICTORS (p = position of a 5, convention B; output q = predicted position of the next 5)
+  A  predict_next(p) = floor(p * phi * 384/89)            (class PiPatternPredictor)
+  B  P(p) = floor(p * phi^2 * pi) mod 384                 ("Position Prediction Formula")
+  C  MP(p,1,1) = floor( floor(p * phi * pi) * 384/89 )    ("Master Prediction Formula")
+  D  SP(p,1) = floor(p * phi) mod 384                     ("State Prediction Formula")
+  E  G(p) = floor( floor(p * phi^3) * 384/89 )            ("predicts next cluster near"; scored with a +/-5 window)
+
+DATA
+Digits of pi from mpmath (gmpy backend), computed to at least max(q)+100 digits. Test set: every 5 at
+convention-B position p with 1,001 <= p <= 50,000. Positions up to 257 were discussed in the sources;
+nothing above 1,000 was used to build any formula.
+
+METRICS
+M1 (exact next 5): hit if q equals the position of the first 5 after p. Under the null (digits after p
+    independent of the formula, each 5 with probability 1/10), P(hit) = 0.9^(q-p-1) * 0.1 if q > p, else 0.
+    The expected number of hits and its variance are the sums over the test set (Poisson-binomial).
+    One-sided p-value: Poisson tail P(X >= observed) with the null mean.
+M2 (forward digit): for A and C, hit if q > p and digit q is 5. Null rate 0.10.
+M3 (window): for E, hit if q > p and any 5 lies in q-5..q+5. Null rate 1 - 0.9^11 = 0.68619.
+
+QUALITY GATES (any failure voids the round)
+G1 pi digits computed at two precisions (needed and needed+500) agree over the whole range used.
+G2 The convention-B 5-positions up to 257 equal the 26-position source list
+   5 9 11 32 49 52 62 91 110 131 132 134 142 144 159 173 178 179 180 192 211 214 226 241 253 257.
+G3 At least 4,500 test positions.
+
+PREDICTIONS (each graded PASS/FAIL)
+Q1 No predictor beats chance on M1: for each of A-E, one-sided Poisson p >= 0.002 (0.01 / 5, Bonferroni).
+Q2 B and D score 0 exact hits (their outputs are below 384, behind every test position).
+Q3 M2 rate for A lies in [0.088, 0.112].
+Q4 M2 rate for C lies in [0.088, 0.112].
+Q5 M3 rate for E lies in [0.666, 0.706].
+Expected: 5 of 5. Stated probabilities: Q1 97%, Q2 99%, Q3 97%, Q4 97%, Q5 97%.
+
+DECISION RULE
+If Q1 passes, predictors A-E and the stated accuracies (92%, 95%, 99.999%) are retired in the
+retirement register as "no skill on held-out digits". If any predictor fails Q1 (beats chance),
+that predictor moves to Tier 1 and gets a second blind round on positions 50,001-100,000.
+Failures stand. Not for medical use.
+
+FILES
+rounds/dcf_quar5_L4341.py (harness), rounds/dcf_grade_L4341.py (grader); hashes in LEDGER.md.

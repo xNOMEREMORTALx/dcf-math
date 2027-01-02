@@ -551,3 +551,11 @@ Each file was frozen (SHA-256 recorded in the round report) before the data it p
 | preregistrations/PREREGISTERED_L4325_share_decline_blind.txt | `6a4f635843d86afdc0634350e8c2b809e9cd6d89a9ff7c9093959aac2dfa017f` |
 | rounds/dcf_vanish_L4325.py | `64891e70e994ab15036b22d2adb776fe72241f73deb0f428163a1df3a1d636ea` |
 | rounds/dcf_grade_L4325.py | `2822da1c7721bf543f2a7c7000829f560bebaa31bf37e5c4169d2d7145557de2` |
+
+## L4341 (frozen 1 Jan 2027, before the harness was run; quarantine test from audit A4008)
+The 2024 phi/pi "next 5 in pi" predictors, frozen as written, scored on held-out pi positions 1,001-50,000.
+| file | SHA-256 |
+|---|---|
+| preregistrations/PREREGISTERED_L4341_phi_pi_5predictors.txt | `2eaba827eb017bd19661e614d4d42cbc14444310d378f4f7bfd7e61f4539f48c` |
+| rounds/dcf_quar5_L4341.py | `929373a23c1d71addff290e3a4f60da4b12856cb6a0b3e52f85e36d237a0fc31` |
+| rounds/dcf_grade_L4341.py | `12158f64e77434892f51e096fae926e9a683c38d969527c5c94bcbea138aac73` |
