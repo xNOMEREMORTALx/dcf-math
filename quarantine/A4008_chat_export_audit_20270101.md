@@ -192,6 +192,47 @@ Two apparent misses were my parser cutting the phrase short, and both are true:
 
 **Reading:** the gematria values Gary uses are reliable (97% as written, and 98% counting the two truncations). The 2024 assistant's values need checking every time.
 
+## Addendum 2 (2 January 2027): milui pass (lead A4008-Q2)
+
+Every milui claim in the export was checked with `quarantine/A4008_milui.py`. The script is deterministic, reads no data files, and tries 162 spelling tables: ה as הא/הי/הה, ו as ואו/ויו/וו, פ as פא/פה/פי, צ as צדי/צדיק, and ת as תאו/תו/תיו. All other letters use their standard names.
+
+### The Fibonacci letter-count claim is true, and it is now a theorem
+
+**The claim**, from a pasted source in a human turn: spell out Aleph again and again using Milui Aleph spellings, and the letter counts are 1, 3, 8, 21, 55, 144, … (the even-index Fibonacci numbers). Lamed gives the same sequence. Peh and Heh give 1, 2, 5, 13, 34, 89, … (the odd-index ones). The source also says no other spelling set works.
+
+**What the computation shows.**
+
+| start | counts after 0 to 12 expansions |
+|---|---|
+| א, ל | 1, 3, 8, 21, 55, 144, 377, 987, 2584, 6765, 17711, 46368, 121393 = F(2n+2) |
+| פ, ה | 1, 2, 5, 13, 34, 89, 233, 610, 1597, 4181, 10946, 28657, 75025 = F(2n+1) |
+
+- **The counts continue forever.** Starting from Aleph, only seven letters ever appear: א ד ו ל מ פ ת. Their 7 × 7 substitution matrix has characteristic polynomial (x − 2)(x − 1)(x² − 3x + 1)(x³ − 3x² + 2x + 1).
+  - By Cayley–Hamilton, the count sequence satisfies the degree-7 recurrence given by that polynomial.
+  - F(2n+2) satisfies it too, because x² − 3x + 1 divides the polynomial.
+  - The two sequences agree for n = 0 to 15, more than the 7 terms needed, so they agree for every n.
+  - Heh enters the same set after one step (ה → הא), so the same argument covers Heh and Peh.
+- **Only Milui Aleph works.** Just 2 of the 162 tables reproduce all four sequences: ה = הא, ו = ואו, פ = פא, ת = תאו. The two tables differ only in צ, and צ never appears in the expansion. This confirms the source's "only Milui Aleph" statement for this variant set.
+- **Status.** Proved. This is a fact about a substitution rule, not evidence about meaning. It is a candidate for the verified-results catalog as a combinatorial identity.
+
+### The other milui claims
+
+| claim | computed | verdict |
+|---|---|---|
+| ואת הארץ second-level milui = 2701 (pasted table) | 2701 with the table's spellings (הי, פי, ואו, תאו, צדי); every per-letter value (137, 275, 531, 35, 275, 890, 558) is right | **true as written, but the spelling was chosen.** Only 4 of the 162 tables give 2701. Values range from 2,442 to 3,069 across 135 distinct results, and pure Milui Aleph gives 2,765. The pasted table mixes a Yod filling for ה and פ with an Aleph filling for ו and ת. |
+| 9 of the 10 sefirot milui values (assistant, 2024) | 604, 544, 972, 1024, 1514, 628, 453, 587, 673 | true |
+| Keter כתר milui = 1096 (assistant) | 1016 | **false**. The assistant wrote כ = 100 inside כף; כף is 100 in total. |
+| Gevurah milui "11024" (human) | 1024 | typo for 1024 |
+| זהב milui 485 (assistant) | 485; the second layer, which the assistant never totalled, is 1,148 | true |
+| אלף = 111, מגדל בבל = 111, אל = 31 | 111, 111, 31 | true |
+| Pillar sums 293 and 298 (assistant) | 293 and 298 | true |
+| "293 corresponds to ארץ in full spelling" | ארץ = 291, and its milui is 725 | **false** |
+| "298 relates to פרץ" | פרץ = 370 | **false** |
+| Greek χρυσός ordinal 110 and standard 1,570 (assistant) | 110 and 1,570 | true |
+| Greek χρυσός milui: χι 608, ρω 700, υψιλον 1040, σιγμα 311, ομικρον 330, total 3,189 (assistant) | χι 610, ρω 900, υψιλον 1,260, σιγμα 254, ομικρον 360; total 3,638 (or 3,584 if the final ς stays 200) | **all five letter values false**, and the total is false |
+
+**Score.** The human turns hold 3 milui claims: 2 true as written and 1 typo. The assistant turns hold 19 checkable values: 13 true and 6 false, with 5 of the false ones in a single Greek answer. As in the gematria pass, the assistant's errors sit in invented connections ("corresponds to ארץ") and in values it did not show working for.
+
 ## Summary
 
 I scanned 142 old conversations and checked 3,881 numerical claims exactly, cross-checking 441 of them against the existing harness (440 agree).
@@ -200,12 +241,17 @@ I scanned 142 old conversations and checked 3,881 numerical claims exactly, cros
 - **The 2024 assistant's structural claims are false.** The φ/π prediction formulas fail on their own worked examples, and the accuracy figures were never measured.
 - **Blind test.** In L4341, the five frozen predictors land on 5s at exactly the chance rate in 4,955 held-out positions. They are retired (5 of 5 predictions passed).
 - **Worth keeping.** Several true curiosities move to Tier 1, led by the sum of squares of π's first 82 decimals = 2,701 and the self-locating 15235. The first baseline test shows the self-locating string is at chance level.
+- **Milui pass (Addendum 2).** The claim that iterated Milui Aleph spelling gives Fibonacci letter counts is true, and is proved here for every n. Only the Aleph-filling table works, 2 of 162. The 2701 milui of ואת הארץ is true, but only for a chosen mixed spelling (4 of 162 tables). The assistant's Greek milui values and its Keter milui were wrong.
 
 ## Potential leads for future research
 
-- **[A4008-B1 sum-of-squares baseline]** For k = 1 to 2,000, how often does the sum of squares of π's first k decimals hit a pre-registered framework set (triangular numbers, T₇₃ multiples, gematria values)? Freeze the set first. This decides whether "82 → 2,701" is special.
+- **[A4008-B1, B2 done in L4349]** Both curiosities are at chance level; √2 also reaches 2,701 (k = 83).
+- **[A4008-M1 milui Fibonacci, catalog entry]** Add the proved Milui Aleph Fibonacci identity (Addendum 2) to the verified-results catalog as a combinatorial identity, with the Cayley–Hamilton proof.
+- **[A4008-M2 spelling-choice null]** For a frozen list of verse phrases, test how often some spelling table among the 162 turns a value into a framework number (2701, 703, 37·k). This measures how much choosing the spelling inflates hits.
+- **[A4008-M3 other substitution identities]** Check whether other Milui tables (the fillings for the names of 63, 52 and 72) give other linear recurrences, such as Pell or tribonacci. This is pure computation.
+- **[A4008-B1 sum-of-squares baseline, superseded]** For k = 1 to 2,000, how often does the sum of squares of π's first k decimals hit a pre-registered framework set (triangular numbers, T₇₃ multiples, gematria values)? Freeze the set first. This decides whether "82 → 2,701" is special.
 - **[A4008-B2 triple-digit coincidence]** The 338th digits of π, φ and e are 5, 0, 3, and 503 is the count of "Iesous". Test how often the same-position digit triple of π, φ and e spells a number from a frozen list, over positions 1 to 10,000.
 - **[A4008-U1 the 1.66-billion position]** "1101111000 (888 in binary) first at π position 1,661,179,669" needs a search over the first 2 billion digits, which is beyond this workspace. Gary: if you want it checked, run a billion-digit π search site on that string and send me the result.
 - **[A4008-T1 reciprocal-table cleanup]** Publish Gary's corrected 1/p table (periods stated as pre-period + period, the 9 slips fixed) as a dcf-math data file. The repository has no clean copy of it.
-- **[A4008-Q1 done]** Gematria pass complete (see addendum). Next: spelled-out (milui) values need a separate spelling table, since several spellings exist per letter.
+- **[A4008-Q1, Q2 done]** Gematria pass (Addendum 1) and milui pass (Addendum 2) are complete. T1 is done (`data/reciprocal_table_2_200.csv`).
 - **[L4341 follow-up: none]** No predictor showed skill, so the pre-registered second round on positions 50,001 to 100,000 is not triggered.
