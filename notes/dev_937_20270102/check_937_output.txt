@@ -1,0 +1,27 @@
+== 1/127
+block 007874015748031496062992125984251968503937 period 42 sum 189 (9L/2 = 189 forced)
+  937 first at 40
+  401 first at 6
+  314 first at 14
+  5-positions [9, 27, 32, 37] sum 105
+  start positions [40, 6, 14] position-sums [123, 21, 45] total 189 == 189 ? True
+== first reciprocal (n=2..) containing each string, cyclic
+  937 first denominators: [127, 129, 161, 177, 193, 223]
+  401 first denominators: [127, 167, 229, 249, 269, 289]
+  314 first denominators: [127, 181, 191, 197, 229, 261]
+== primes
+ 127 is prime number # 31 ; 127th prime = 709 ; 496th prime = 3541 ; T(31)= 496 T(127)= 8128
+ 937 prime? True ; 937 digital root 1 ; 937 = 6*156+1; 937 is the 159 th prime
+== 1/9697
+ period 9696 sum 43632
+  937 first at 916
+  401 first at 131
+  314 first at 1313
+  '67' count (cyclic) 97 ; expected 96.96
+== null: P(sum of three positions=60) for random start positions in 1..42:
+  0.017645
+== 1/71
+  01408450704225352112676056338028169 period 35 sum 126 '112' at 18 5s at [7, 14, 16, 25]
+== pi, 33 digits between 5s at 1170 and 1202
+ digit 1170 = 5 digit 1202 = 5 sum digits 1170..1202 = 127 count 33 ; 401 first at 1197
+== 1/59 66 and 33: 56 27
