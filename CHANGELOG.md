@@ -3,6 +3,7 @@
 All notable changes to this repository. Rounds are numbered L####, in steps of 4; pre-registrations and SHA-256 hashes are in `preregistrations/LEDGER.md`.
 
 ## Unreleased
+- **[E19] closed (2 Jan 2027)** (`notes/E19_star_hex_split_inert_20270102.md`): every prime factor of a centred hexagonal number is 1 mod 3 (split in Z[omega], Tonnetz-compatible); star-number prime factors are exactly +-1 mod 12 (split or inert); prime star/hex numbers (37, 73, 541, 937, ...) are split by necessity (residue-determined).
 - **Draft v0.2 (2 Jan 2027)** of the Rydberg just-intonation note: Theorem 3 is now a bijection between own lines of all series and coprime S-unit solutions x < y, so own lines = N'(S) - 1 = 16 / 62 / 189 / 544 (brute-force checked to n < 3000); Figure 1 added. v0.1 kept.
 - **tools/dcf_prereg_lint.py (2 Jan 2027):** advisory checker for pre-registrations against standing rules v2 (pass rule, predictions, seen data, grader, null expectation, alternative, control, gate, seed, determined items, TOTAL and p lines).
 - **Draft (2 Jan 2027): short paper "Just-intonation transitions of the Rydberg formula are finite"** (`notes/Note_Rydberg_just_intonation_draft_v0.1.md`). Theorems: Lyman/Stormer, primitive lists 8/24/54/124 (de Weger S-unit lists), own lines across all series 16/62; shared-factor pitfall with the L4373/L4377/L4381 blind tests.
