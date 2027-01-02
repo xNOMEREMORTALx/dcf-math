@@ -588,3 +588,11 @@ The 2024 phi/pi "next 5 in pi" predictors, frozen as written, scored on held-out
 | preregistrations/PREREGISTERED_L4361_dsq_walk_blind.txt | `868b3c884a1dbe355ef5f4cd58aaa4d82c6df0aa2cc1a2df361761456920ee58` |
 | rounds/dcf_dsq_L4361.py | `942e4b59cf3cf4d425071a7471596e045992919fcdc4f3858981b07fbf6bb0f9` |
 | rounds/dcf_grade_L4361.py | `3543b2c057aa9de0de0868baadef2f5b37576ade79ee6b07834471b1b7f5941a` |
+
+## L4365 (frozen 1 Jan 2027; standing forward round, graded when >= 60 blind multi-digit p-values accrue from rounds > L4365, or on 30 June 2027)
+Gary's boundary-synchronicity hypothesis. Development numbers from rounds up to L4361 are declared in the pre-registration.
+| file | SHA-256 |
+|---|---|
+| preregistrations/PREREGISTERED_L4365_boundary_synchronicity_forward.txt | `01a0fc35545652c9d88cf9b40b9a15fc9c32db37601a4fde3d6ed8862e0d49f1` |
+| tools/dcf_pmeta_extract.py | `4831dda49b2163734f4a6eae74de3facdd1b713769096cb836a69c4c51f64433` |
+| tools/dcf_grade_L4365.py | `6a82d8626e8b36941137a9d7565dc160d74cd83d85b55f086630be3713efb013` |

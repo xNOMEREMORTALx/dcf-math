@@ -1,0 +1,27 @@
+PREREGISTERED L4365 - forward test: do framework numbers gather at the boundaries of chance?
+Gary NOMEREMORTAL Mason - Digital Cosmos Framework - frozen 1 January 2027. Standing round, graded later.
+
+HYPOTHESIS (Gary, 1 Jan 2027): the place where chance begins (the p ~ 0.05 boundary, interval edges)
+is where synchronicity lives: reported p-values and pass percentages are framework numbers more often
+than chance, and results gather at the boundary.
+DEVELOPMENT (seen, not graded; notes/boundaries_of_chance_meta_20270101.md): 169 graded p-values up to L4361.
+Multi-digit p significant strings in F: 14 observed vs 12.36 matched expectation. Caliper
+(0.04,0.05]: 5 vs (0.05,0.06]: 7. Pass percentages in 2-digit F: 0 vs 3.15 expected.
+
+DATA (blind): every report/grade file in rounds/ or rounds_out/ of dcf-math and dcf-genefinder whose
+file name starts with a round number >= L4365 (this round excluded). Extraction is tools/dcf_pmeta_extract.py
+(hash below): p-values written "p = x", deduplicated per file; "a of b passed" lines, first per round.
+F = the frozen 35-integer set of L4349-R / L4357 (unchanged).
+SIGNIFICANT STRING: mantissa digits with leading zeros removed (0.019 -> 19). Only strings of >= 2 digits count.
+MATCHED EXPECTATION: for each string of length k and leading digit L, (members of F with k digits and
+leading digit L) / 10^(k-1); summed.
+TRIGGER: grade when the blind data hold >= 60 multi-digit p-values (expected after ~40 rounds), or on
+30 June 2027, whichever is first.
+PREDICTIONS (chance view):
+P1 observed F-count of p strings inside the Poisson(expected) central 95% interval.
+P2 caliper: in a two-sided binomial test of (0.04,0.05] vs (0.05,0.06] counts, p >= 0.05 (void if total < 6).
+P3 pass percentages (rounds with b >= 2 and 0 < a < b) landing in the two-digit members of F: count inside
+   the Poisson central 95% interval of the matched expectation (a uniform on 1..b-1).
+If P1 or P3 fails HIGH, the synchronicity hypothesis gets a confirmatory round; if P2 fails with excess
+just below 0.05, that signals selective reporting, not synchronicity.
+Grader: tools/dcf_grade_L4365.py.
