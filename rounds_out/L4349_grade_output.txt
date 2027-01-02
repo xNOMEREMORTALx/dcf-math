@@ -1,0 +1,17 @@
+G1 two precisions agree: True
+G2 digit frequencies (chi2 < 27.88, df 9): True {'pi': 9.32, 'e': 8.61, 'phi': 14.12, 'sqrt2': 6.41, 'sqrt3': 6.94, 'sqrt5': 6.93}
+
+B1 triangular targets reachable: 568; null mean hits 10.61; null 99% range [3.0, 20.0]
+  pi     hits  12  two-sided MC p = 0.7415  Genesis-set hits [2701]  k(2701) = 82
+  e      hits  11  two-sided MC p = 0.9874  Genesis-set hits []  k(2701) = None
+  phi    hits   6  two-sided MC p = 0.1852  Genesis-set hits []  k(2701) = None
+  sqrt2  hits  15  two-sided MC p = 0.2341  Genesis-set hits [2701]  k(2701) = 83
+  sqrt3  hits  10  two-sided MC p = 1.0000  Genesis-set hits []  k(2701) = None
+  sqrt5  hits   7  two-sided MC p = 0.3337  Genesis-set hits []  k(2701) = None
+
+Q1: pi triangular hits 12, two-sided MC p = 0.7415; need p >= 0.01 -> PASS
+Q2: other five constants, min p = 0.1852; need each >= 0.002 -> PASS
+Q3: Genesis 1:1 set hits over 6 constants = 2, null mean 1.526, P(X >= obs) = 0.4508; need >= 0.01 -> PASS
+Q4: pi/phi/e triples on the frozen 84-number list: 859 hits, expected 840.0, z = +0.68; need |z| < 2.576 -> PASS
+Q5: triple at position 338 = 503 (control: the A4008 observation, need 503) -> PASS
+TOTAL 5 of 5
