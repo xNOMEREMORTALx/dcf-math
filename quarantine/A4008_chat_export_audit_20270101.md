@@ -215,6 +215,19 @@ Every milui claim in the export was checked with `quarantine/A4008_milui.py`. Th
 - **Only Milui Aleph works.** Just 2 of the 162 tables reproduce all four sequences: ה = הא, ו = ואו, פ = פא, ת = תאו. The two tables differ only in צ, and צ never appears in the expansion. This confirms the source's "only Milui Aleph" statement for this variant set.
 - **Status.** Proved. This is a fact about a substitution rule, not evidence about meaning. It is a candidate for the verified-results catalog as a combinatorial identity.
 
+### Other fillings (lead A4008-M3, development, not graded)
+
+| filling | counts from א, steps 0–8 | counts from ה, steps 0–8 | closed form |
+|---|---|---|---|
+| 45, Aleph (הא ואו פא תאו) | 1, 3, 8, 21, 55, 144, 377, 987, 2584 | 1, 2, 5, 13, 34, 89, 233, 610, 1597 | F(2n+2) and F(2n+1) |
+| 52, Heh (הה וו פה תו) | 1, 3, 8, 20, 48, 112, 256, 576, 1280 | 1, 2, 4, 8, 16, … | (n+2)·2ⁿ⁻¹ and 2ⁿ |
+| 63, Yod/Aleph (הי ואו פי תיו) | 1, 3, 8, 21, **56**, 152, 417, 1149, 3168 | 1, 2, 5, **14**, 41, 120, 346, 983, 2762 | none simple (degree-6 factor) |
+| 72, Yod (הי ויו פי תיו) | 1, 3, 8, 21, **56**, 152, 418, 1161, 3252 | 1, 2, 5, **14**, 41, 121, 356, 1043, 3046 | none simple (degree-4 factor) |
+
+- The Yod fillings follow Fibonacci for the first 3 to 4 steps, then leave it: 56 instead of 55, and 14 instead of 13. A short check could easily mistake them for Fibonacci.
+- The Heh filling gives exact powers of two from Heh, because הה doubles at each step.
+- The Fibonacci property therefore belongs to the Aleph filling alone, and it needs ת spelled תאו.
+
 ### The other milui claims
 
 | claim | computed | verdict |
@@ -248,7 +261,8 @@ I scanned 142 old conversations and checked 3,881 numerical claims exactly, cros
 - **[A4008-B1, B2 done in L4349]** Both curiosities are at chance level; √2 also reaches 2,701 (k = 83).
 - **[A4008-M1 milui Fibonacci, catalog entry]** Add the proved Milui Aleph Fibonacci identity (Addendum 2) to the verified-results catalog as a combinatorial identity, with the Cayley–Hamilton proof.
 - **[A4008-M2 spelling-choice null]** For a frozen list of verse phrases, test how often some spelling table among the 162 turns a value into a framework number (2701, 703, 37·k). This measures how much choosing the spelling inflates hits.
-- **[A4008-M3 other substitution identities]** Check whether other Milui tables (the fillings for the names of 63, 52 and 72) give other linear recurrences, such as Pell or tribonacci. This is pure computation.
+- **[A4008-M3 done]** The 52 filling gives powers of two. The 63 and 72 fillings follow Fibonacci for 4 steps, then leave it (Addendum 2).
+- **[A4008-M4 why x² − 3x + 1]** Look for a short combinatorial proof, a bijection between Aleph-filling expansions and tilings, that explains the Fibonacci counts without matrices.
 - **[A4008-B1 sum-of-squares baseline, superseded]** For k = 1 to 2,000, how often does the sum of squares of π's first k decimals hit a pre-registered framework set (triangular numbers, T₇₃ multiples, gematria values)? Freeze the set first. This decides whether "82 → 2,701" is special.
 - **[A4008-B2 triple-digit coincidence]** The 338th digits of π, φ and e are 5, 0, 3, and 503 is the count of "Iesous". Test how often the same-position digit triple of π, φ and e spells a number from a frozen list, over positions 1 to 10,000.
 - **[A4008-U1 the 1.66-billion position]** "1101111000 (888 in binary) first at π position 1,661,179,669" needs a search over the first 2 billion digits, which is beyond this workspace. Gary: if you want it checked, run a billion-digit π search site on that string and send me the result.
