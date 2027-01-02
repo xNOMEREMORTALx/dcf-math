@@ -162,6 +162,36 @@ These are true arithmetic. Any claim that they are *meaningful* needs a baseline
 | R-A4008-6 | 701 / 338 / 84 "first occurrence" at 1,180 / 338 in e / 16 | pasted sources | second occurrence called the first, or miscount | 166 / 179 / 18 | "first" needs a full scan |
 | R-A4008-7 | 3229 is the 73rd prime | pasted source | wrong index | 3229 is the 457th prime | — |
 
+## Addendum (1 January 2027, later): gematria pass (lead A4008-Q1)
+
+I checked whole-word Hebrew and Greek value claims in the export. Hebrew uses the standard values; mispar gadol is accepted where the finals carry 500–900. Greek uses isopsephy. Tool: `quarantine/A4008_gematria.py`. Table: `quarantine/A4008_gematria_verified.csv`.
+
+| turn | checked | true | false | parser noise |
+|---|---|---|---|---|
+| human (Gary and pasted sources) | 198 | **192** | 3 | 3 |
+| assistant (2024) | 105 | 88 | **8** (one of them pasted into a human turn) | 9 |
+
+Two apparent misses were my parser cutting the phrase short, and both are true:
+
+- "η μαγδαληνη = 153" is right once the article η is counted;
+- "וירא אלהים את … = 963" is right for the full phrase וירא אלהים את האור כי טוב.
+
+**Real errors in human turns, all in pasted sources:**
+
+- πριν αβρααμ = 385, not 668;
+- שבע = 372, not 371;
+- הר מגידו = 268, not 267.
+
+**Real errors in assistant turns:**
+
+- שמים = 390, not 395 (395 is השמים, with the article);
+- את השמים ואת = 1,203, not 703;
+- חיים = 68, not 168;
+- "בראשית ברא אלהים (2701)" is 1,202 (2,701 is the whole verse);
+- four wrong spelled-out letter-name sums: יוד וו דלת 466, not 436; יוד הי 35, not 31; חמת 448, not 838; ביתא יוד תו 839, not 849.
+
+**Reading:** the gematria values Gary uses are reliable (97% as written, and 98% counting the two truncations). The 2024 assistant's values need checking every time.
+
 ## Summary
 
 I scanned 142 old conversations and checked 3,881 numerical claims exactly, cross-checking 441 of them against the existing harness (440 agree).
@@ -177,5 +207,5 @@ I scanned 142 old conversations and checked 3,881 numerical claims exactly, cros
 - **[A4008-B2 triple-digit coincidence]** The 338th digits of π, φ and e are 5, 0, 3, and 503 is the count of "Iesous". Test how often the same-position digit triple of π, φ and e spells a number from a frozen list, over positions 1 to 10,000.
 - **[A4008-U1 the 1.66-billion position]** "1101111000 (888 in binary) first at π position 1,661,179,669" needs a search over the first 2 billion digits, which is beyond this workspace. Gary: if you want it checked, run a billion-digit π search site on that string and send me the result.
 - **[A4008-T1 reciprocal-table cleanup]** Publish Gary's corrected 1/p table (periods stated as pre-period + period, the 9 slips fixed) as a dcf-math data file. The repository has no clean copy of it.
-- **[A4008-Q1 more of the export]** Only claims with fixed phrasing were extracted. The gematria-value claims (Hebrew and Greek words) can be checked with a standard letter table in a second pass.
+- **[A4008-Q1 done]** Gematria pass complete (see addendum). Next: spelled-out (milui) values need a separate spelling table, since several spellings exist per letter.
 - **[L4341 follow-up: none]** No predictor showed skill, so the pre-registered second round on positions 50,001 to 100,000 is not triggered.
