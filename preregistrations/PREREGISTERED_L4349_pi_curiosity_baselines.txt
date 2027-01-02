@@ -1,0 +1,32 @@
+PRE-REGISTRATION L4349 - baselines for two A4008 Tier-1 curiosities (leads A4008-B1, A4008-B2)
+Gary NOMEREMORTAL Mason - Digital Cosmos Framework - frozen 1 January 2027, before the harness is run
+
+CURIOSITIES (true arithmetic, A4008)
+B1  The squares of pi's first 82 decimals sum to 2,701 (= T73, the Genesis 1:1 value).
+B2  The 338th decimals of pi, phi and e are 5, 0, 3, and 503 is a cited gematria count.
+Question: are these rarer than chance, given how many targets and constants there are to look at?
+
+DATA AND METHOD (convention A: position 1 = first digit after the point; mpmath, 12,000 digits, two precisions)
+B1  For pi, e, phi, sqrt2, sqrt3, sqrt5: running sum of squared decimals for k = 1..2000. Count how many
+    triangular numbers T_n <= 162,000 the running sum lands on, and which of the Genesis 1:1 set
+    {86, 203, 296, 395, 401, 407, 913, 2701} it lands on. Null: 20,000 sequences of uniform random digits (seed 4349).
+B2  For k = 1..10,000 read (pi_k, phi_k, e_k) as a 3-digit number. Count how often it is on the frozen list below.
+    Null: uniform digits, expected 10,000 x 84/1000 = 840.
+Frozen list (84 numbers): every distinct 3-digit string in the A4008 first-occurrence claims (83, taken
+mechanically from quarantine/A4008_claims_verified.csv), plus 503:
+101 107 111 115 116 129 131 141 144 153 159 169 186 194 197 213 216 225 232 239 250 267 282 286 287 294 328 338
+343 344 347 360 366 370 372 373 395 398 401 418 424 450 452 460 467 479 499 501 503 506 526 541 543 566 600 603
+611 612 635 644 647 666 690 701 703 711 716 744 781 786 798 800 813 832 873 888 893 935 940 950 962 971 982 983
+
+QUALITY GATES (void if either fails): G1 two precisions agree; G2 each constant's first 10,000 decimals pass chi-square (df 9) < 27.88.
+
+PREDICTIONS (the curiosities are chance-level)
+Q1 pi's count of triangular hits is within the null: two-sided Monte Carlo p >= 0.01.            95%
+Q2 The other five constants are each within the null: p >= 0.002 (0.01/5).                        95%
+Q3 Genesis 1:1 set hits summed over 6 constants are not excessive: Poisson P(X >= obs) >= 0.01.  90%
+Q4 pi/phi/e triples hit the frozen list at the chance rate: |z| < 2.576.                          95%
+Q5 Control: the triple at position 338 is 503 (reproduces A4008).                                 99%
+Expected 5 of 5. If Q1, Q3 and Q4 pass, B1 and B2 stay Tier 1 (true, no rarity) and are noted
+"chance-level" in the register; they cannot be cited as significant.
+
+Files: rounds/dcf_pibase_L4349.py, rounds/dcf_grade_L4349.py. Failures stand. Not for medical use.
