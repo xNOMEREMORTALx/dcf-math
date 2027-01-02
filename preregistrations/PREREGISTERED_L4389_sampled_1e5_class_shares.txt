@@ -1,0 +1,27 @@
+PRE-REGISTRATION L4389 (leads E17aq/E17ay/E17ax): blind test, sampled n near 2*10^5, of the vanishing theorems and of the class-resolved shares.
+Gary NOMEREMORTAL Mason, Digital Cosmos Framework. Frozen 2 January 2027, before the harness was run on any n in 200000..219999.
+Harness rounds/dcf_sample_L4389.py; grader rounds/dcf_grade_L4389.py. Round number: next free after L4385 (both repos checked 2 Jan 2027).
+
+Seen (development): exhaustive n <= 9000 (graded rounds L4321, L4325, L4369); sampled n near 10^4, 3*10^4, 10^5, 10^6 (notes 41, 42, 44).
+Development class shares among cases with n | (q^c-1)/(q+1): non-square q = b^a: 0.295 (10^4), 0.224 (10^5), 0.174 (10^6); square q: 0.250, 0.173, 0.109.
+Linear-in-1/ln n interpolation between the 10^5 and 10^6 samples gives at n = 2.1*10^5: non-square 0.206, square 0.149, mix about 0.18.
+Complementary fraction of n|M cases (development): 0.197 (10^5), 0.123 (10^6).
+Nothing in 200000..219999 has been computed.
+
+Data: n = random.sample(range(200000, 220000), 1500) under random.seed(20270108); bases 2..16 with gcd(n, b) = 1; L = multiplicative order of b mod n; a = 1..6 with a | L and c = L/a even;
+  q = b^a; r_k = q^k mod n; T = sum_{k<c} (-1)^k r_k. nM: pow(q, c, n*(q+1)) == 1. Complementary: (q^(c/2)+1) mod n == 0. Mixed: non-complementary and some prime power p^e exactly dividing n has x = q^(c/2) != +-1 mod p^e.
+  Square q: isqrt(q)^2 == q.
+Gates: NM_CASES >= 15,000; non-square nM cases >= 5,000; square nM cases >= 5,000. A failed gate voids the round.
+Predictions (each graded independently):
+  P1: cases with n not dividing M: no case has T = 0.
+  P2: no mixed case with n | M.
+  P3: complementary, c = 2 mod 4, odd n: no case has T = 0.
+  P4: complementary, c = 0 mod 4: every case has T = 0 (and there is at least one).
+  P5: among nM cases with non-square q, share with T = 0 lies in [0.19, 0.22].
+  P6: among nM cases with square q, share with T = 0 lies in [0.135, 0.165].
+  P7: the non-square share exceeds the square share.
+  P8: among all nM cases, share with T = 0 lies in [0.165, 0.195].
+  P9: complementary cases are a fraction in [0.14, 0.20] of nM cases.
+Pass rule: a prediction passes if its condition holds. Failures stand. P1-P4 are theorems.
+Amendments: a parser-only fix to the grader is allowed as 'amendment a'; the original output is kept.
+Not for medical use.
