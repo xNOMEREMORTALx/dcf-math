@@ -97,7 +97,7 @@ For the series ending on level n₁ = k, the limit is R/k², and line n sits **n
 | Paschen (n₁ = 3) | n = 5: 25/16 (augmented fifth, 772.6 c) | n = 4: 16/7 (septimal, 1431.2 c); n = 7: 49/40 (351.3 c) |
 | Brackett (n₁ = 4) | n = 5: 25/9 (1768.7 c) | — |
 
-Brackett's own lines are only n = 5, since n must be odd; n = 6 and n = 10 are Balmer's 9/5 and 25/21 again. So Balmer-α (3 → 2) sits a just minor seventh (9/5) below the Balmer limit, and Balmer-β (4 → 2) a perfect fourth below it, the same interval as Lyman-α.
+Brackett's only own line is n = 5, at both limits. Its lines at n = 6 and 10 share a factor 2 with 4, so they reduce to Balmer's 9/5 and 25/21. So Balmer-α (3 → 2) sits a just minor seventh (9/5) below the Balmer limit, and Balmer-β (4 → 2) a perfect fourth below it, the same interval as Lyman-α.
 
 ## 2c. Figure (lead L4381-T)
 
