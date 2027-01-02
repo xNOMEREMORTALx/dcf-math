@@ -79,10 +79,17 @@ Other series give the rarer names: 2 → 3 (Balmer-α) is 9/5 (just minor sevent
 
 The (3, 5, 7) column gives each point's place on the 3-D just-intonation lattice. **Lead L4381-T** is done as `figures/hydrogen_primitive_7limit_lattice.png` (script `tools/dcf_fig_hydrogen_lattice.py`), plotting 1/w: the eight 5-limit pairs lie in the 7⁰ plane, the sixteen septimal ones at 7^±1, ±2 and (1 → 49) 7⁴.
 
+## 3. Addendum (later on 2 January): the 11- and 13-limit lists (lead S1-c)
+
+`data/hydrogen_primitive_pairs_13limit.csv` lists all **124** primitive 13-limit pairs with their prime limit, exact wavenumber factor, interval 1/w (octave-reduced) and cents: 8 are 5-limit, 16 more 7-limit, 30 more 11-limit and 70 more 13-limit. Complete by the same argument (all 545 of de Weger's 13-smooth triples reproduced).
+
+The Lyman lines added at the 11- and 13-limits continue the superparticular pattern n²/(n²−1): 100/99, 121/120 (the 1 → 11 line, the "n = 11 shell" of L4241), 144/143, 169/168, 196/195, 441/440, 625/624, 676/675, 729/728, 3025/3024, 4096/4095, 4225/4224, 9801/9800 and, largest, **1 → 351 = 123201/123200** (350, 351 and 352 are all 13-smooth). Størmer's theorem again fixes the list.
+
 ## Files
 
 - `tools/dcf_sunit_enum.py` — S-unit triple and primitive-pair enumeration (usage: `python3 -I dcf_sunit_enum.py 15 out.json`)
 - `tools/dcf_wavenumber_intervals.py` — the interval table
+- `data/hydrogen_primitive_pairs_13limit.csv` — all 124 primitive 13-limit pairs with intervals
 - `tools/dcf_fig_hydrogen_lattice.py`, `figures/hydrogen_primitive_7limit_lattice.png` — the lattice figure
 
 ## Summary
@@ -91,6 +98,6 @@ Both primitive hydrogen interval lists are now proved complete, and the 11- and 
 
 ## Potential leads for future research
 
-- **[S1-b done here]** The 11-limit and 13-limit lists follow from the same theorem: **54** and **124** primitive hydrogen pairs (largest upper levels n₂ = 135, from (121, 135), and n₂ = 351, from (1, 351)), complete because our enumeration reproduces all 545 of de Weger's 13-smooth triples. A table of them, with intervals, is the next small step.
+- **[S1-c done, see §3]** The 124-pair table is in `data/`. **[S1-b]** The 11-limit and 13-limit lists follow from the same theorem: **54** and **124** primitive hydrogen pairs (largest upper levels n₂ = 135, from (121, 135), and n₂ = 351, from (1, 351)), complete because our enumeration reproduces all 545 of de Weger's 13-smooth triples. A table of them, with intervals, is the next small step.
 - **[W-b music chapter]** The Lyman-line comma table (fourth → syntonic comma → breedsma) is the cleanest single exhibit for "hydrogen and tuning": exact, finite, and entirely number theory.
 - **[E47b into the audit policy]** Still open from L4381.
