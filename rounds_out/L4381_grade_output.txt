@@ -1,0 +1,6 @@
+quality gate PASS {'obs5_121_240': 0.00306, 'coprime7': 0}
+pairs 21540, all-smooth 224, obs 0.01040; naive E 3.397; strat E 0.575, p 0.0000
+P1 naive E >= 2.0: 3.397 -> PASS
+P2 strat E <= 0.8: 0.575 -> PASS
+P3 strat p < 0.01: 0.0 -> PASS
+TOTAL 3 of 3
