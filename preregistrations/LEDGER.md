@@ -603,3 +603,10 @@ Gary's boundary-synchronicity hypothesis. Development numbers from rounds up to 
 | preregistrations/PREREGISTERED_L4369_share_decline_blind_2.txt | `d27558c5fe08e7fddd14c5a12776037562d701ce9983ba50397134bdc1e4c566` |
 | rounds/dcf_vanish_L4369.py | `26817d1ff4a78713c02b1729254a431cb6e567ff323d7afc32497ad3d60604dd` |
 | rounds/dcf_grade_L4369.py | `adfe5608efbc1336a50eec6178adfa49274fd7ffc906522c1063169f1f6e1d90` |
+
+## L4373 (frozen 2 Jan 2027, before the harness was run; blind size-matched retest of the L4241 H4 diagnosis, n2 = 31..60)
+| file | SHA-256 |
+|---|---|
+| preregistrations/PREREGISTERED_L4373_H4_sizematched_blind.txt | `7352742773467eb1491364bd8066ac375bf628cd28a6362933348b7a83950c74` |
+| rounds/dcf_h4blind_L4373.py | `d7b018a0a334878915d5d1de90c28973a7e184f43b0247b577a7cdeef39c2332` |
+| rounds/dcf_grade_L4373.py | `a307901155f6edeb500f9a847caedfa31b4b95d1bcedcd18589348a8110a00eb` |

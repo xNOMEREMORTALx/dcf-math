@@ -1,0 +1,21 @@
+PREREGISTERED L4373 - blind retest of the L4241 H4 diagnosis: hydrogen 5-limit enrichment vs a size-matched control
+Gary NOMEREMORTAL Mason - Digital Cosmos Framework - frozen 2 January 2027, before the harness was run.
+
+BACKGROUND. L4241 H4 FAILED: transitions n1 < n2 <= 30 had all four of n1, n2, n2-n1, n2+n1 5-smooth at
+rate 0.12874 vs 0.03493 from independent uniform draws on 1..60 (enrichment 3.69). After grading, the
+failure was attributed to a control that was not size-matched; a matched control gave 1.42 (development,
+never tested blind). Range n2 <= 30 is SEEN.
+BLIND DATA: all pairs with 1 <= n1 < n2 and 31 <= n2 <= 60 (never computed by any harness). 1,365 pairs.
+STATISTIC: obs = share of pairs whose four parts n1, n2, n2-n1, n2+n1 are all 5-smooth (only prime factors 2,3,5).
+SIZE-MATCHED CONTROL (frozen definition): 20,000 replicates; in each, each of the four columns (the n1 values,
+n2 values, n2-n1 values, n2+n1 values over the blind pair set) is independently permuted across pairs, and the
+share of rows with all four 5-smooth is recorded. This keeps every column's size distribution exactly and
+breaks only the joint structure. numpy default_rng(4373).
+ENRICHMENT E = obs / mean(control shares).
+PREDICTIONS:
+P1 E in [0.6, 1.6] (the L4241 prediction, now with the matched control).
+P2 two-sided permutation p >= 0.01, p = 2*min(P(control >= obs), P(control <= obs)).
+Pass rule: each passes if true. If P1 fails high, hydrogen's pair structure genuinely favours 5-limit
+ratios beyond size effects, and the L4241 diagnosis is wrong.
+QUALITY GATE: the harness reproduces the L4241 seen value 0.12874 (to 5 d.p.) for n2 <= 30; else void.
+Grader: rounds/dcf_grade_L4373.py reads raw JSON only.
