@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DCF Geometry Explorer</title>
+<meta name="claude:search" content="An extensible interactive geometry explorer. Scenes show the SU(3) colour weight diagram and a confinement flux tube, the 600-cell with its 120 vertices and the 240-node E8 projection, crystal lattices of elements, and electron-shell states. A ratio inspector measures distances in each scene and flags named ratios such as phi, sqrt2 and musical intervals. Drag to rotate; toggle layers.">
+<style>
+:root{--bg:#0f1218;--panel:#171b24;--ink:#e6e9ef;--mut:#9aa3b2;--line:#2a3140;--acc:#6ea8fe;--r:#ff5d5d;--g:#4fd07a;--b:#5b8dff}
+@media (prefers-color-scheme:light){:root{--bg:#f6f7f9;--panel:#fff;--ink:#1a1f2b;--mut:#5b6575;--line:#d8dce4;--acc:#1d5fd1}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+header{padding:10px 16px;border-bottom:1px solid var(--line);display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+header h1{font-size:16px;margin:0}header span{color:var(--mut);font-size:12px}
+#app{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:calc(100vh - 48px)}
+@media (max-width:860px){#app{grid-template-columns:1fr}}
+#stage{position:relative;min-height:520px}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+#hud{position:absolute;left:10px;bottom:8px;color:var(--mut);font-size:12px;pointer-events:none;max-width:90%}
+aside{border-left:1px solid var(--line);background:var(--panel);padding:10px 12px;overflow:auto;max-height:calc(100vh - 48px)}
+@media (max-width:860px){aside{border-left:0;border-top:1px solid var(--line);max-height:none}}
+h2{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:14px 0 6px}
+.tabs{display:flex;flex-wrap:wrap;gap:4px}
+.tabs button,button.b{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:4px 8px;cursor:pointer;font-size:12px}
+.tabs button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+label.row{display:flex;gap:6px;align-items:center;margin:2px 0}
+.row input[type=range]{flex:1}
+small,.note{color:var(--mut);font-size:12px}
+.tag{display:inline-block;font-size:10px;padding:0 5px;border-radius:8px;border:1px solid var(--line);color:var(--mut);margin-left:4px}
+table{border-collapse:collapse;width:100%;font-size:12px}td,th{padding:2px 4px;border-bottom:1px solid var(--line);text-align:left}
+td.hit{color:var(--acc);font-weight:600}
+select{background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:2px 4px}
+</style>
+</head>
+<body>
+<header><h1>DCF Geometry Explorer</h1><span>Gary NOMEREMORTAL Mason · scenes are standard geometry and physics unless tagged <b>hypothesis</b> · drag to rotate, wheel to zoom</span></header>
+<div id="app">
+  <div id="stage"><canvas id="cv"></canvas><div id="hud"></div></div>
+  <aside>
+    <h2>Scene</h2><div class="tabs" id="tabs"></div>
+    <div class="note" id="sceneNote" style="margin-top:6px"></div>
+    <h2>Layers</h2><div id="layers"></div>
+    <h2>Scene controls</h2><div id="ctrls"></div>
+    <h2>View</h2>
+    <label class="row"><input type="checkbox" id="spin" checked> auto-rotate</label>
+    <label class="row">zoom <input type="range" id="zoom" min="30" max="300" value="100"></label>
+    <h2>Ratios <span class="tag">toggle</span></h2>
+    <div id="ratios"></div>
+    <label class="row"><input type="checkbox" id="rings"> draw ratio rings (radius = unit × ratio)</label>
+    <h2>Ratio inspector</h2>
+    <div class="note">Distinct distances between the scene's points, as multiples of the shortest, with the nearest ticked ratio (tolerance 0.3%).</div>
+    <div id="insp"></div>
+    <h2>Scales</h2>
+    <div class="row"><select id="sa"></select>&nbsp;÷&nbsp;<select id="sb"></select></div>
+    <div id="scaleOut" class="note"></div>
+    <h2>Add to this page</h2>
+    <div class="note">New scene: push an object to <code>SCENES</code> with <code>layers[]</code> (each with <code>draw(api)</code>), optional <code>points()</code> for the inspector and <code>controls[]</code>. New ratio: add to <code>RATIOS</code>. New scale: add to <code>SCALES</code>.</div>
+  </aside>
+</div>
+<script>
+'use strict';
+/* ============ constants ============ */
+const PHI=(1+Math.sqrt(5))/2;
+const RATIOS=[
+ {n:'φ',v:PHI,on:true},{n:'1/φ',v:1/PHI,on:true},{n:'√2',v:Math.SQRT2,on:true},{n:'√3',v:Math.sqrt(3),on:true},{n:'√5',v:Math.sqrt(5),on:false},
+ {n:'2 (octave)',v:2,on:true},{n:'3/2 (fifth)',v:1.5,on:true},{n:'4/3 (fourth)',v:4/3,on:false},{n:'5/4 (maj 3rd)',v:1.25,on:false},
+ {n:'6/5 (min 3rd)',v:1.2,on:false},{n:'9/8 (tone)',v:1.125,on:false},{n:'2^(1/12) (semitone)',v:Math.pow(2,1/12),on:false},{n:'√(8/3) (ideal hcp c/a)',v:Math.sqrt(8/3),on:true}
+];
+/* name, size in metres, note. Sizes are standard reference values (order-of-magnitude for the first). */
+const SCALES=[
+ {n:'quark (upper bound)',m:1e-18},{n:'proton charge radius',m:0.84e-15},{n:'confinement length ~1 fm',m:1e-15},
+ {n:'Bohr radius',m:5.29177e-11},{n:'Au lattice constant a',m:4.078e-10},{n:'Fe lattice constant a',m:2.866e-10},
+ {n:'Si lattice constant a',m:5.431e-10},{n:'DNA helix diameter',m:2e-9},{n:'visible light 500 nm',m:5e-7},{n:'Hydrogen Lyman-α wavelength',m:1.21567e-7}
+];
+/* ============ state / util ============ */
+const cv=document.getElementById('cv'),ctx=cv.getContext('2d');
+const S={yaw:0.6,pitch:-0.35,w:[0,0,0,0,0,0],zoom:1,t:0,drag:null};
+function resize(){const r=cv.parentElement.getBoundingClientRect(),d=devicePixelRatio||1;cv.width=r.width*d;cv.height=r.height*d;ctx.setTransform(d,0,0,d,0,0);S.W=r.width;S.H=r.height}
+addEventListener('resize',resize);
+function rot3(p){let[x,y,z]=p;const cy=Math.cos(S.yaw),sy=Math.sin(S.yaw),cp=Math.cos(S.pitch),sp=Math.sin(S.pitch);
+ let x1=cy*x+sy*z,z1=-sy*x+cy*z;let y1=cp*y-sp*z1,z2=sp*y+cp*z1;return[x1,y1,z2]}
+function proj(p,unit){const r=rot3(p),f=3.5/(3.5-r[2]*0.35/ (unit||1));const s=unit*S.zoom*Math.min(S.W,S.H)*0.3;
+ return{x:S.W/2+r[0]*s*f,y:S.H/2-r[1]*s*f,z:r[2],f}}
+function plane4(v,a,b,th){const c=Math.cos(th),s=Math.sin(th),x=v[a],y=v[b];v[a]=c*x-s*y;v[b]=s*x+c*y}
+function rot4(p){const v=p.slice();plane4(v,0,3,S.w[0]);plane4(v,1,3,S.w[1]);plane4(v,2,3,S.w[2]);plane4(v,0,1,S.w[3]);plane4(v,1,2,S.w[4]);plane4(v,0,2,S.w[5]);return v}
+function p4to3(v,d){const k=d/(d-v[3]);return[v[0]*k,v[1]*k,v[2]*k,k]}
+function dot(x,y,r,col,a){ctx.globalAlpha=a==null?1:a;ctx.fillStyle=col;ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fill();ctx.globalAlpha=1}
+function line(a,b,col,w,al){ctx.globalAlpha=al==null?1:al;ctx.strokeStyle=col;ctx.lineWidth=w||1;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();ctx.globalAlpha=1}
+function text(t,x,y,col,sz){ctx.fillStyle=col||getCSS('--ink');ctx.font=(sz||12)+'px system-ui';ctx.fillText(t,x,y)}
+function getCSS(v){return getComputedStyle(document.documentElement).getPropertyValue(v).trim()}
+const COL={r:'#ff5d5d',g:'#4fd07a',b:'#5b8dff',ar:'#00c8c8',ag:'#e040c0',ab:'#ffc34d'};
+const api={proj,rot4,p4to3,dot,line,text,COL,PHI,S,getCSS};
+
+/* ============ SCENE 1: colour and confinement ============ */
+const sqrt3=Math.sqrt(3);
+const TRI=[[0.5,1/(2*sqrt3)],[-0.5,1/(2*sqrt3)],[0,-1/sqrt3]]; /* colour weights r,g,b in the (I3c,Yc) plane */
+const Q={r:3,alpha:0.3,sigma:0.9,brk:1.0,sep:0.8,baryonPull:0};
+const HBARC=0.1973; /* GeV fm */
+function Vcorn(r){return -4/3*Q.alpha*HBARC/r+Q.sigma*r} /* GeV, r in fm */
+function P2(x,y,z){return proj([x,y,z||0],1)}
+function fermat(pts){let x=pts.reduce((a,p)=>a+p[0],0)/3,y=pts.reduce((a,p)=>a+p[1],0)/3;
+ for(let i=0;i<60;i++){let nx=0,ny=0,d=0;for(const p of pts){const dd=Math.hypot(p[0]-x,p[1]-y)||1e-6;nx+=p[0]/dd;ny+=p[1]/dd;d+=1/dd}x=nx/d;y=ny/d}return[x,y]}
+const sceneColor={id:'color',title:'Quarks & colour',
+ note:'SU(3) colour: quarks carry r,g,b (triplet 3), antiquarks the anti-colours (3̄). Gluons sit on the hexagon plus two centre states (octet 8). Only colour-neutral combinations exist free: this is confinement. The potential is the illustrative Cornell form V(r)=−(4/3)αs ħc/r+σr (standard physics, not fitted here).',
+ layers:[
+  {id:'lat',label:'A₂ weight lattice (colour space)',on:true,draw(){const n=5;for(let i=-n;i<=n;i++)for(let j=-n;j<=n;j++){const x=i+j*0.5,y=j*sqrt3/2,q=P2(x*0.6,y*0.6);dot(q.x,q.y,1.6,getCSS('--line'),0.9)}}},
+  {id:'trip',label:'triplet 3: r, g, b',on:true,draw(){const n=['r','g','b'];TRI.forEach((p,i)=>{const q=P2(p[0]*2.4,p[1]*2.4);dot(q.x,q.y,13,COL[n[i]]);text(n[i],q.x-3,q.y+4,'#fff')});
+    for(let i=0;i<3;i++){const a=P2(TRI[i][0]*2.4,TRI[i][1]*2.4),b=P2(TRI[(i+1)%3][0]*2.4,TRI[(i+1)%3][1]*2.4);line(a,b,getCSS('--mut'),1,0.6)}}},
+  {id:'anti',label:'antitriplet 3̄: r̄, ḡ, b̄',on:true,draw(){const n=['ar','ag','ab'],l=['r̄','ḡ','b̄'];TRI.forEach((p,i)=>{const q=P2(-p[0]*2.4,-p[1]*2.4);dot(q.x,q.y,13,COL[n[i]]);text(l[i],q.x-4,q.y+4,'#000')});
+    for(let i=0;i<3;i++){const a=P2(-TRI[i][0]*2.4,-TRI[i][1]*2.4),b=P2(-TRI[(i+1)%3][0]*2.4,-TRI[(i+1)%3][1]*2.4);line(a,b,getCSS('--mut'),1,0.6)}}},
+  {id:'octet',label:'gluon octet 8 (hexagon + 2 centre)',on:false,draw(){const pts=[];for(let k=0;k<6;k++){const a=k*Math.PI/3;pts.push([Math.cos(a)*1.0*2.4*0.58,Math.sin(a)*1.0*2.4*0.58])}
+    const lab=['r\u1E21','r b̄','g b̄','g r̄','b r̄','b ḡ'];/* approximate colour-anticolour labels */
+    pts.forEach((p,i)=>{const q=P2(p[0]*1.7,p[1]*1.7);dot(q.x,q.y,9,getCSS('--acc'),0.85);text(lab[i],q.x+10,q.y+4,getCSS('--mut'),11)});
+    const c=P2(0,0);dot(c.x,c.y,9,getCSS('--acc'),0.85);dot(c.x+6,c.y+6,9,getCSS('--acc'),0.5);text('2 neutral',c.x+14,c.y+20,getCSS('--mut'),11)}},
+  {id:'tube',label:'meson: flux tube & string breaking',on:false,draw(){const r=Q.sep*2;const y0=S.H*0.78,x0=S.W/2-S.W*0.28,x1=S.W/2+S.W*0.28;const fr=Math.min(r,3.0),xq=x0+(x1-x0)*0.5-(x1-x0)*0.5*fr/3.0,xa=x0+(x1-x0)*0.5+(x1-x0)*0.5*fr/3.0;
+    const E=Vcorn(Math.max(r,0.05));const broke=E>Q.brk;
+    if(!broke){ctx.strokeStyle=COL.ab;ctx.lineWidth=5;ctx.globalAlpha=0.7;ctx.beginPath();ctx.moveTo(xq,y0);ctx.lineTo(xa,y0);ctx.stroke();ctx.globalAlpha=1;dot(xq,y0,12,COL.r);dot(xa,y0,12,COL.ar)}
+    else{const m=(xq+xa)/2;ctx.strokeStyle=COL.ab;ctx.lineWidth=4;ctx.globalAlpha=0.7;ctx.beginPath();ctx.moveTo(xq,y0);ctx.lineTo(m-16,y0);ctx.moveTo(m+16,y0);ctx.lineTo(xa,y0);ctx.stroke();ctx.globalAlpha=1;
+      dot(xq,y0,12,COL.r);dot(m-12,y0,9,COL.ar);dot(m+12,y0,9,COL.r);dot(xa,y0,12,COL.ar);text('new q q̄ pair: two mesons',m-60,y0-22)}
+    text('r = '+r.toFixed(2)+' fm   V = '+E.toFixed(2)+' GeV'+(broke?'  (> breaking energy)':''),x0,y0+30)}},
+  {id:'vplot',label:'potential V(r) plot',on:false,draw(){const x0=20,y0=S.H-150,w=220,h=110;ctx.strokeStyle=getCSS('--line');ctx.strokeRect(x0,y0-h,w,h);
+    ctx.strokeStyle=COL.ab;ctx.lineWidth=2;ctx.beginPath();for(let i=0;i<=100;i++){const r=0.1+i*0.032,v=Vcorn(r),x=x0+i*w/100,y=y0-(v+0.5)/3*h;if(i==0)ctx.moveTo(x,y);else ctx.lineTo(x,y)}ctx.stroke();
+    const yb=y0-(Q.brk+0.5)/3*h;ctx.setLineDash([4,3]);ctx.strokeStyle=getCSS('--mut');ctx.beginPath();ctx.moveTo(x0,yb);ctx.lineTo(x0+w,yb);ctx.stroke();ctx.setLineDash([]);
+    text('V(r), r 0.1–3.3 fm; dashed = breaking energy',x0,y0-h-6,getCSS('--mut'),11)}},
+  {id:'baryon',label:'baryon: Y-shaped junction (3 quarks)',on:false,draw(){const base=[[-1.2,-0.7],[1.2,-0.7],[0,1.3]];const pts=base.map(p=>p.slice());pts[2][1]+=Q.baryonPull;
+    const f=fermat(pts);const cf=P2(f[0]*1.5,f[1]*1.5);const cs=['r','g','b'];let L=0;
+    pts.forEach((p,i)=>{const q=P2(p[0]*1.5,p[1]*1.5);line(cf,q,COL.ab,4,0.7);dot(q.x,q.y,12,COL[cs[i]]);L+=Math.hypot(p[0]-f[0],p[1]-f[1])});
+    dot(cf.x,cf.y,5,'#fff');text('total tube length '+L.toFixed(2)+' (units), junction at Fermat point (120° angles)',12,S.H-12,getCSS('--mut'),11)}},
+  {id:'hex',label:'hexagram from A₂ roots',tag:'hypothesis',on:false,draw(){const R=[];for(let k=0;k<6;k++){const a=k*Math.PI/3+Math.PI/6;R.push(P2(Math.cos(a)*1.9,Math.sin(a)*1.9))}
+    for(let i=0;i<6;i++)line(R[i],R[(i+2)%6],COL.ab,1.5,0.8);text('hexagram = two colour triangles (3 ∪ 3̄); A₂ root system = 6 roots',10,20,getCSS('--mut'),11)}}
+ ],
+ controls:[
+  {t:'range',label:'q–q̄ separation (fm)',min:0.05,max:1.6,step:0.01,get:()=>Q.sep,set:v=>Q.sep=v},
+  {t:'range',label:'breaking energy (GeV)',min:0.4,max:2,step:0.05,get:()=>Q.brk,set:v=>Q.brk=v},
+  {t:'range',label:'string tension σ (GeV/fm)',min:0.5,max:1.3,step:0.05,get:()=>Q.sigma,set:v=>Q.sigma=v},
+  {t:'range',label:'pull one baryon quark up',min:-0.6,max:2,step:0.05,get:()=>Q.baryonPull,set:v=>Q.baryonPull=v}
+ ],
+ points(){const p=[];for(const t of TRI)p.push([t[0],t[1],0,0]);for(const t of TRI)p.push([-t[0],-t[1],0,0]);return p}
+};
+
+/* ============ SCENE 2: 600-cell and 240 ============ */
+function evenPerms4(){const r=[];const idx=[0,1,2,3];(function rec(a,used){if(a.length==4){let inv=0;for(let i=0;i<4;i++)for(let j=i+1;j<4;j++)if(a[i]>a[j])inv++;if(inv%2==0)r.push(a.slice());return}for(let i=0;i<4;i++)if(!used[i]){used[i]=1;a.push(i);rec(a,used);a.pop();used[i]=0}})([],[]);return r}
+function cell600(){const V=[];const add=v=>V.push(v);
+ for(let i=0;i<4;i++)for(const s of[-1,1]){const v=[0,0,0,0];v[i]=s;add(v)}
+ for(let m=0;m<16;m++)add([0,1,2,3].map(i=>(m>>i&1?0.5:-0.5)));
+ const base=[PHI/2,0.5,1/(2*PHI),0];
+ for(const p of evenPerms4())for(let m=0;m<8;m++){const v=[0,0,0,0];const sg=[m&1?1:-1,m&2?1:-1,m&4?1:-1];let k=0;for(let i=0;i<4;i++){const val=base[p[i]];if(val===0){v[i]=0}else{v[i]=val*sg[k++]}}add(v)}
+ return V}
+const V600=cell600();
+function edgesOf(V,len){const E=[];for(let i=0;i<V.length;i++)for(let j=i+1;j<V.length;j++){let d=0;for(let k=0;k<4;k++)d+=(V[i][k]-V[j][k])**2;if(Math.abs(Math.sqrt(d)-len)<1e-6)E.push([i,j])}return E}
+const E600=edgesOf(V600,1/PHI);
+const V600o=V600.map(v=>v.map(x=>x*PHI));
+const X={d:3.6,edges:true,outer:true,cross:false,spin4:true};
+let Xlinks=null;function crossLinks(){if(Xlinks)return Xlinks;Xlinks=[];let md=9;const D=[];for(let i=0;i<V600.length;i++)for(let j=0;j<V600o.length;j++){let d=0;for(let k=0;k<4;k++)d+=(V600[i][k]-V600o[j][k])**2;d=Math.sqrt(d);D.push([i,j,d]);if(d<md)md=d}
+ for(const [i,j,d] of D)if(Math.abs(d-md)<1e-6)Xlinks.push([i,j]);Xlinks.min=md;return Xlinks}
+function project4(V){return V.map(v=>{const r=rot4(v),q=p4to3(r,X.d);const p=proj([q[0],q[1],q[2]],1);p.k=q[3];p.w=r[3];return p})}
+const scene600={id:'600',title:'600-cell & 240',
+ note:'The 600-cell is the 4-D polytope with 120 vertices (the binary icosahedral group 2I, unit quaternions), 720 edges, edge length 1/φ at unit radius. The 240 E8 roots project to H₄ as two 600-cells, one scaled by φ (Moxness; the 240 icosians). Use the 4-D rotation sliders; "unit" for the ratio rings is the edge length.',
+ layers:[
+  {id:'in',label:'inner 600-cell (120 vertices)',on:true,draw(){const P=project4(V600);if(X.edges)for(const[i,j]of E600)line(P[i],P[j],getCSS('--acc'),1,0.35);P.forEach(p=>dot(p.x,p.y,2.2*p.k,getCSS('--acc')))}},
+  {id:'out',label:'outer φ-scaled 600-cell (E8 total 240)',on:true,draw(){const P=project4(V600o);if(X.edges)for(const[i,j]of E600)line(P[i],P[j],COL.ab,1,0.22);P.forEach(p=>dot(p.x,p.y,2.2*p.k,COL.ab,0.9))}},
+  {id:'cross',label:'nearest inner–outer links',on:false,draw(){const L=crossLinks();const A=project4(V600),B=project4(V600o);for(const[i,j]of L)line(A[i],B[j],COL.g,1,0.25)}},
+  {id:'2I',label:'vertex classes: 8 + 16 + 96',on:false,draw(){const P=project4(V600);P.forEach((p,i)=>dot(p.x,p.y,3.2*p.k,i<8?COL.r:i<24?COL.g:COL.b,0.9));text('red 8 (±1 axes) · green 16 (±½) · blue 96 (even perms of ½(φ,1,1/φ,0))',10,20,getCSS('--mut'),11)}}
+ ],
+ controls:[
+  {t:'range',label:'rotate XW',min:0,max:6.283,step:0.01,get:()=>S.w[0],set:v=>S.w[0]=v},
+  {t:'range',label:'rotate YW',min:0,max:6.283,step:0.01,get:()=>S.w[1],set:v=>S.w[1]=v},
+  {t:'range',label:'rotate ZW',min:0,max:6.283,step:0.01,get:()=>S.w[2],set:v=>S.w[2]=v},
+  {t:'range',label:'rotate XY',min:0,max:6.283,step:0.01,get:()=>S.w[3],set:v=>S.w[3]=v},
+  {t:'check',label:'draw edges (720)',get:()=>X.edges,set:v=>X.edges=v}
+ ],
+ unit:()=>1/PHI,
+ points(){return V600.concat(V600o)}
+};
+
+/* ============ SCENE 3: lattices ============ */
+const ELEM=[
+ {Z:26,s:'Fe',t:'bcc',a:2.866},{Z:11,s:'Na',t:'bcc',a:4.291},{Z:29,s:'Cu',t:'fcc',a:3.615},{Z:47,s:'Ag',t:'fcc',a:4.086},{Z:79,s:'Au',t:'fcc',a:4.078},
+ {Z:78,s:'Pt',t:'fcc',a:3.924},{Z:13,s:'Al',t:'fcc',a:4.050},{Z:12,s:'Mg',t:'hcp',a:3.209,c:5.211},{Z:30,s:'Zn',t:'hcp',a:2.665,c:4.947},
+ {Z:22,s:'Ti',t:'hcp',a:2.951,c:4.686},{Z:6,s:'C (diamond)',t:'dia',a:3.567},{Z:14,s:'Si',t:'dia',a:5.431},{Z:84,s:'Po (α)',t:'sc',a:3.359}
+];
+const LT={el:79,ratio:0,bonds:true,cell:true};
+function latticePts(e){const t=e.t,P=[];let edges=[];
+ const cube=()=>{const c=[];for(let i=0;i<8;i++)c.push([i&1,i>>1&1,i>>2&1]);return c};
+ if(t==='sc'||t==='bcc'||t==='fcc'||t==='dia'){cube().forEach(c=>P.push(c));
+  if(t==='bcc')P.push([.5,.5,.5]);
+  if(t==='fcc'||t==='dia'){[[.5,.5,0],[.5,.5,1],[.5,0,.5],[.5,1,.5],[0,.5,.5],[1,.5,.5]].forEach(c=>P.push(c))}
+  if(t==='dia'){[[.25,.25,.25],[.75,.75,.25],[.75,.25,.75],[.25,.75,.75]].forEach(c=>P.push(c))}
+  const ce=[];for(let i=0;i<8;i++)for(let b=0;b<3;b++)if(!(i>>b&1))ce.push([i,i|1<<b]);edges=ce;
+  return{pts:P.map(p=>[p[0]-.5,p[1]-.5,p[2]-.5]),cellEdges:edges,unit:1,nnScale:1}}
+ /* hcp: hexagonal prism, a=1 */
+ const ca=e.c/e.a,h=ca;const hex=[];for(let k=0;k<6;k++)hex.push([Math.cos(k*Math.PI/3),Math.sin(k*Math.PI/3)]);
+ for(const z of[0,h]){P.push([0,0,z]);hex.forEach(p=>P.push([p[0],p[1],z]))}
+ for(let k=0;k<3;k++){const a=Math.PI/2+k*2*Math.PI/3;P.push([Math.cos(a)/Math.sqrt(3),Math.sin(a)/Math.sqrt(3),h/2])}
+ const ce=[];for(let k=0;k<6;k++){ce.push([1+k,1+(k+1)%6]);ce.push([8+k,8+(k+1)%6]);ce.push([1+k,8+k])}
+ return{pts:P.map(p=>[p[0],p[1],p[2]-h/2]),cellEdges:ce,unit:1,hex:true}}
+function latticeInfo(e){const L=latticePts(e);const pts=L.pts;let md=9;for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const d=Math.hypot(pts[i][0]-pts[j][0],pts[i][1]-pts[j][1],pts[i][2]-pts[j][2]);if(d>1e-6&&d<md)md=d}
+ L.nn=md;L.bonds=[];for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){const d=Math.hypot(pts[i][0]-pts[j][0],pts[i][1]-pts[j][1],pts[i][2]-pts[j][2]);if(Math.abs(d-md)<1e-3)L.bonds.push([i,j])}
+ const info={sc:{cn:6,pf:Math.PI/6},bcc:{cn:8,pf:Math.PI*Math.sqrt(3)/8},fcc:{cn:12,pf:Math.PI/(3*Math.SQRT2)},hcp:{cn:12,pf:Math.PI/(3*Math.SQRT2)},dia:{cn:4,pf:Math.PI*Math.sqrt(3)/16}}[e.t];
+ L.cn=info.cn;L.pf=info.pf;return L}
+const sceneLat={id:'lat',title:'Lattices',
+ note:'Unit cells of the element crystal structures (standard values: lattice constants in Å, room temperature). Choose an element; the inspector lists distances inside the cell as multiples of the nearest-neighbour distance. The hcp cell uses the measured c/a; the ideal value is √(8/3) = 1.633.',
+ layers:[
+  {id:'cell',label:'unit-cell frame',on:true,draw(){const e=ELEM.find(x=>x.Z===LT.el),L=latticeInfo(e);const P=L.pts.map(p=>proj([p[0]*1.6,p[1]*1.6,p[2]*1.6],1));for(const[i,j]of L.cellEdges)line(P[i],P[j],getCSS('--mut'),1,0.5)}},
+  {id:'bonds',label:'nearest-neighbour bonds',on:true,draw(){const e=ELEM.find(x=>x.Z===LT.el),L=latticeInfo(e);const P=L.pts.map(p=>proj([p[0]*1.6,p[1]*1.6,p[2]*1.6],1));for(const[i,j]of L.bonds)line(P[i],P[j],getCSS('--acc'),2,0.6)}},
+  {id:'atoms',label:'atoms',on:true,draw(){const e=ELEM.find(x=>x.Z===LT.el),L=latticeInfo(e);const P=L.pts.map(p=>proj([p[0]*1.6,p[1]*1.6,p[2]*1.6],1));P.forEach(p=>dot(p.x,p.y,7*p.f,COL.ab,0.95));
+   const y=S.H-70;text(e.s+'  Z='+e.Z+'  '+e.t.toUpperCase()+'  a='+e.a+' Å'+(e.c?'  c='+e.c+' Å  c/a='+(e.c/e.a).toFixed(4)+' (ideal 1.6330)':''),12,y,getCSS('--ink'),13);
+   text('nearest-neighbour '+(L.nn*e.a).toFixed(3)+' Å · coordination '+L.cn+' · packing fraction '+L.pf.toFixed(4),12,y+18,getCSS('--mut'),12)}},
+  {id:'shells',label:'Bohr radius marker (0.529 Å) vs a',on:false,draw(){const e=ELEM.find(x=>x.Z===LT.el);const ratio=e.a/0.529177;text('a / Bohr radius = '+ratio.toFixed(3)+'   (a in Bohr = '+ratio.toFixed(2)+')',12,S.H-12,getCSS('--mut'),12)}}
+ ],
+ controls:[{t:'select',label:'element',opts:ELEM.map(e=>[e.Z,e.s+' ('+e.t+')']),get:()=>LT.el,set:v=>{LT.el=+v;refreshInspector()}}],
+ points(){const e=ELEM.find(x=>x.Z===LT.el);return latticeInfo(e).pts.map(p=>[p[0],p[1],p[2],0])}
+};
+
+/* ============ SCENE 4: shells ============ */
+const SH={n:7,sq:false,sub:true};
+const SUBC=['#ff7b7b','#ffd166','#6fd3a0','#79a7ff'];
+const sceneShell={id:'shell',title:'Electron shells',
+ note:'Hydrogenic shell n holds n² orbital states, 2n² with spin (n = 1…7 for the periodic table; the DCF remark that shell 11 holds 121 is the same statement n² = 121). Subshells s,p,d,f hold 2,6,10,14 electrons. Toggle radius ∝ n (even rings) or ∝ n² (Bohr).',
+ layers:[
+  {id:'rings',label:'shell rings',on:true,draw(){for(let n=1;n<=SH.n;n++){const r=SH.sq?n*n/ (SH.n*SH.n)*2.6:n/SH.n*2.6;const c=P2(0,0);ctx.strokeStyle=getCSS('--line');ctx.beginPath();const q=proj([r,0,0],1);ctx.arc(c.x,c.y,Math.hypot(q.x-c.x,q.y-c.y),0,7);ctx.stroke()}}},
+  {id:'states',label:'electrons (2n² per shell, coloured by subshell)',on:true,draw(){for(let n=1;n<=SH.n;n++){const r=SH.sq?n*n/(SH.n*SH.n)*2.6:n/SH.n*2.6;let k=0;const tot=2*n*n;for(let l=0;l<Math.min(n,4);l++){const c=2*(2*l+1);for(let i=0;i<c;i++){const a=(k++)/tot*Math.PI*2+S.t*0.0004*(n?1/n:1);const q=proj([r*Math.cos(a),r*Math.sin(a),0],1);dot(q.x,q.y,3,SUBC[l])}}
+     if(n>4){/* g and beyond: unoccupied in ground state; draw remaining as faint */for(let i=k;i<tot;i++){const a=i/tot*Math.PI*2;const q=proj([r*Math.cos(a),r*Math.sin(a),0],1);dot(q.x,q.y,2,getCSS('--mut'),0.4)}}
+    const q=proj([r,0,0],1);text('n='+n+' ('+2*n*n+')',q.x+6,q.y-6,getCSS('--mut'),10)}
+   text('colours: s red · p yellow · d green · f blue (ground-state atoms only fill up to f; g+ shown faint)',10,20,getCSS('--mut'),11)}},
+  {id:'period',label:'period lengths 2, 8, 8, 18, 18, 32, 32',on:false,draw(){const L=[2,8,8,18,18,32,32];let y=40;L.forEach((v,i)=>{for(let k=0;k<v;k++)dot(16+k*8,y,2.6,getCSS('--acc'));text('period '+(i+1)+': '+v,16+v*8+8,y+4,getCSS('--mut'),11);y+=14});text('= 2·(1,4,4,9,9,16,16)  (squares from the Madelung rule)',16,y+6,getCSS('--mut'),11)}},
+  {id:'noble',label:'noble-gas Z: 2, 10, 18, 36, 54, 86',on:false,draw(){const z=[2,10,18,36,54,86,118];text('cumulative electrons at closed shells/periods: '+z.join(', '),10,S.H-12,getCSS('--mut'),12)}}
+ ],
+ controls:[{t:'check',label:'radius ∝ n² (Bohr)',get:()=>SH.sq,set:v=>SH.sq=v},{t:'range',label:'max n shown',min:2,max:7,step:1,get:()=>SH.n,set:v=>SH.n=v}],
+ points(){const P=[];for(let n=1;n<=SH.n;n++)P.push([SH.sq?n*n/(SH.n*SH.n)*2.6:n/SH.n*2.6,0,0,0]);return P}
+};
+
+const SCENES=[sceneColor,scene600,sceneLat,sceneShell];
+let cur=SCENES[0];
+const layerOn={};
+SCENES.forEach(s=>s.layers.forEach(l=>layerOn[s.id+'.'+l.id]=l.on));
+
+/* ============ UI ============ */
+const $=id=>document.getElementById(id);
+function buildTabs(){const t=$('tabs');t.innerHTML='';SCENES.forEach(s=>{const b=document.createElement('button');b.textContent=s.title;b.className=s===cur?'on':'';b.onclick=()=>{cur=s;buildUI()};t.appendChild(b)})}
+function buildUI(){buildTabs();$('sceneNote').textContent=cur.note;
+ const L=$('layers');L.innerHTML='';cur.layers.forEach(l=>{const d=document.createElement('label');d.className='row';const c=document.createElement('input');c.type='checkbox';c.checked=layerOn[cur.id+'.'+l.id];c.onchange=()=>{layerOn[cur.id+'.'+l.id]=c.checked;refreshInspector()};d.appendChild(c);d.appendChild(document.createTextNode(l.label));if(l.tag){const g=document.createElement('span');g.className='tag';g.textContent=l.tag;d.appendChild(g)}L.appendChild(d)});
+ const C=$('ctrls');C.innerHTML='';(cur.controls||[]).forEach(c=>{const d=document.createElement('label');d.className='row';d.appendChild(document.createTextNode(c.label+' '));
+  if(c.t==='range'){const i=document.createElement('input');i.type='range';i.min=c.min;i.max=c.max;i.step=c.step;i.value=c.get();i.oninput=()=>{c.set(+i.value);refreshInspector()};d.appendChild(i)}
+  else if(c.t==='check'){const i=document.createElement('input');i.type='checkbox';i.checked=c.get();i.onchange=()=>c.set(i.checked);d.appendChild(i)}
+  else if(c.t==='select'){const i=document.createElement('select');c.opts.forEach(o=>{const op=document.createElement('option');op.value=o[0];op.textContent=o[1];if(o[0]==c.get())op.selected=true;i.appendChild(op)});i.onchange=()=>c.set(i.value);d.appendChild(i)}
+  C.appendChild(d)});
+ refreshInspector()}
+function buildRatios(){const R=$('ratios');R.innerHTML='';RATIOS.forEach(r=>{const d=document.createElement('label');d.className='row';const c=document.createElement('input');c.type='checkbox';c.checked=r.on;c.onchange=()=>{r.on=c.checked;refreshInspector()};d.appendChild(c);d.appendChild(document.createTextNode(r.n+' = '+r.v.toFixed(4)));R.appendChild(d)})}
+function buildScales(){for(const id of['sa','sb']){const s=$(id);s.innerHTML='';SCALES.forEach((x,i)=>{const o=document.createElement('option');o.value=i;o.textContent=x.n;s.appendChild(o)})}
+ $('sa').value=3;$('sb').value=1;$('sa').onchange=$('sb').onchange=scaleOut;scaleOut()}
+function scaleOut(){const a=SCALES[$('sa').value],b=SCALES[$('sb').value],q=a.m/b.m;const oct=Math.log2(q),ph=Math.log(q)/Math.log(PHI);
+ const hits=RATIOS.filter(r=>r.on).map(r=>({n:r.n,e:Math.log(q)/Math.log(r.v)})).filter(h=>Math.abs(h.e-Math.round(h.e))<0.02&&Math.round(h.e)!==0).map(h=>h.n+'^'+Math.round(h.e));
+ $('scaleOut').innerHTML='ratio = <b>'+q.toExponential(4)+'</b><br>log₁₀ = '+Math.log10(q).toFixed(3)+' · octaves = '+oct.toFixed(3)+' · φ-powers = '+ph.toFixed(3)+'<br>'+(hits.length?'integer power of a ticked ratio (±2%): '+hits.join(', '):'no ticked ratio is an integer power of it (±2% of the exponent) ')}
+function inspector(){const pts=cur.points?cur.points():[];if(pts.length<2)return[];const seen=new Map();const n=pts.length;
+ for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){let d=0;for(let k=0;k<4;k++)d+=((pts[i][k]||0)-(pts[j][k]||0))**2;d=Math.sqrt(d);if(d<1e-6)continue;const key=Math.round(d*1e4);seen.set(key,(seen.get(key)||0)+1)}
+ const ks=[...seen.keys()].sort((a,b)=>a-b);const base=ks[0]/1e4;return ks.slice(0,14).map(k=>({d:k/1e4,c:seen.get(k),q:k/1e4/base}))}
+function refreshInspector(){const rows=inspector();const on=RATIOS.filter(r=>r.on);let h='<table><tr><th>distance</th><th>pairs</th><th>÷ shortest</th><th>ticked ratio</th></tr>';
+ rows.forEach(r=>{let best=null;for(const x of on){for(const v of[x.v,1/x.v]){if(Math.abs(r.q/v-1)<0.003)best=x.n+(v<1&&v!==x.v?' (inverse)':'')}}h+='<tr><td>'+r.d.toFixed(4)+'</td><td>'+r.c+'</td><td>'+r.q.toFixed(4)+'</td><td class="'+(best?'hit':'')+'">'+(best||'')+'</td></tr>'});
+ $('insp').innerHTML=rows.length?h+'</table>':'<span class="note">no point set in this scene</span>'}
+/* ============ interaction ============ */
+cv.addEventListener('pointerdown',e=>{S.drag=[e.clientX,e.clientY];cv.setPointerCapture(e.pointerId)});
+cv.addEventListener('pointermove',e=>{if(!S.drag)return;S.yaw+=(e.clientX-S.drag[0])*0.008;S.pitch=Math.max(-1.5,Math.min(1.5,S.pitch+(e.clientY-S.drag[1])*0.008));S.drag=[e.clientX,e.clientY]});
+cv.addEventListener('pointerup',()=>S.drag=null);
+cv.addEventListener('wheel',e=>{e.preventDefault();const z=$('zoom');z.value=Math.max(30,Math.min(300,+z.value-e.deltaY*0.2))},{passive:false});
+/* ============ frame ============ */
+function frame(ts){S.t=ts;S.zoom=+$('zoom').value/100;ctx.clearRect(0,0,S.W,S.H);
+ if($('spin').checked&&!S.drag){S.yaw+=0.004;if(cur.id==='600'){S.w[0]+=0.006;S.w[2]+=0.004}}
+ for(const l of cur.layers)if(layerOn[cur.id+'.'+l.id])l.draw(api);
+ if($('rings').checked){const unit=cur.unit?cur.unit():1;const c=P2(0,0);ctx.setLineDash([3,4]);for(const r of RATIOS.filter(x=>x.on)){const R=proj([unit*r.v,0,0],1),d=Math.hypot(R.x-c.x,R.y-c.y);ctx.strokeStyle=getCSS('--acc');ctx.globalAlpha=0.5;ctx.beginPath();ctx.arc(c.x,c.y,d,0,7);ctx.stroke();ctx.globalAlpha=1;text(r.n,c.x+d*0.707+3,c.y-d*0.707,getCSS('--acc'),10)}ctx.setLineDash([])}
+ $('hud').textContent=cur.title+' · drag to rotate · '+(cur.id==='600'?'4-D angles XW '+S.w[0].toFixed(2)+' YW '+S.w[1].toFixed(2)+' ZW '+S.w[2].toFixed(2):'');
+ requestAnimationFrame(frame)}
+resize();buildRatios();buildScales();buildUI();requestAnimationFrame(frame);
+</script>
+</body>
+</html>
