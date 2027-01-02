@@ -1,0 +1,23 @@
+PRE-REGISTRATION L4393 (leads E17ay/E17ba): blind test, sampled n near 2*10^6, of the vanishing theorems and of class-resolved shares from refit curves.
+Gary NOMEREMORTAL Mason, Digital Cosmos Framework. Frozen 2 January 2027, before the harness was run on any n in 2000000..2019999.
+Harness rounds/dcf_sample_L4393.py; grader rounds/dcf_grade_L4393.py. Round number: next free after L4389 (both repos checked 2 Jan 2027).
+
+Seen (development): exhaustive n <= 9000; sampled n near 1e4, 3e4, 1e5, 2.1e5 (L4389, graded, 8 of 9), 1e6. A probe of 100 n from 3,000,000..3,019,999 (seed 1) was run for case counts only (gates); no shares were read from it.
+Class shares among n|M cases (nonsquare q, square q): 1e4 (0.295, 0.250); 1e5 (0.2241, 0.1728); 2.1e5 (0.2007, 0.1317); 1e6 (0.1738, 0.1085).
+Refits at n = 2.1e6: a + b/ln n gives nonsquare 0.160 (a=-0.072, b=3.38), square 0.091 (a=-0.184, b=4.01); power law gives 0.157 and 0.0925.
+Square-q residuals are about 0.01, so its band is wide. Nothing in 2000000..2019999 has been scored.
+
+Data: n = random.sample(range(2000000, 2020000), 1500) under random.seed(20270109); bases 2..16 with gcd(n,b)=1; L = order of b mod n; a = 1..6, a|L, c = L/a even;
+  q = b^a; T = sum_{k<c} (-1)^k (q^k mod n). nM: pow(q,c,n*(q+1)) == 1. Complementary: (q^(c/2)+1) mod n == 0. Mixed: non-complementary and some prime power p^e || n with q^(c/2) != +-1 mod p^e. Square q: isqrt(q)^2 == q.
+Gates (probe-based expectation: about 27,800 nM cases, 14,500 non-square, 13,300 square): NM_CASES >= 20,000; non-square nM >= 8,000; square nM >= 8,000. A failed gate voids the round.
+Predictions:
+  P1: n not dividing M: no case has T = 0.
+  P2: no mixed case with n | M.
+  P3: complementary, c = 2 mod 4, odd n: no vanishing.
+  P4: complementary, c = 0 mod 4: every case vanishes (and there is at least one).
+  P5: non-square q share in [0.140, 0.175].
+  P6: square q share in [0.075, 0.105].
+  P7: non-square share exceeds square share.
+  P8: overall nM share in [0.110, 0.145].
+  P9: complementary cases are a fraction in [0.07, 0.13] of nM cases.
+Pass rule: each condition holds or fails independently. Failures stand. Amendment a (parser-only grader fix) keeps the original output. Not for medical use.
