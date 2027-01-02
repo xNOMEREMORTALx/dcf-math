@@ -1,0 +1,7 @@
+quality gate PASS {'obs_31_60': 0.02772, 'coprime_2_30': 8}
+pairs 21540, all-smooth 66, obs 0.00306; naive mean 0.00049 E 6.219; strat mean 0.00612 E 0.501 p 0.0000
+P1 coprime all-smooth = 0: 0 -> PASS
+P2 naive E >= 2.0: 6.219 -> PASS
+P3 strat E <= 0.8: 0.501 -> PASS
+P4 strat p < 0.01: 0.0 -> PASS
+TOTAL 4 of 4

@@ -3,6 +3,7 @@
 All notable changes to this repository. Rounds are numbered L####, in steps of 4; pre-registrations and SHA-256 hashes are in `preregistrations/LEDGER.md`.
 
 ## Unreleased
+- **L4377 (2 Jan 2027): 4 of 4.** Blind test of the L4373 two-sign account on hydrogen pairs n2 = 121..240: size-only control E = 6.22 (excess), gcd-stratified E = 0.50 (deficit), no coprime all-smooth pair, all 66 all-smooth pairs are 5-smooth multiples of the 8 primitive pairs. L4241 H4 fully explained by arithmetic.
 - **L4373 (2 Jan 2027): 0 of 2.** The L4241 H4 post-grading diagnosis ("control not size-matched") fails blind: hydrogen pairs n2 = 31..60 still show E = 2.09 against a size-matched shuffle control (p = 0.0001). Development split: the excess comes entirely from shared factors 2, 3, 5; coprime all-5-smooth pairs are finite (8 pairs, n2 <= 9, exhaustive to 3,000; S-unit theorem). Proposed rule E47b: gcd-stratified controls.
 - **Development (1 Jan 2027): p-curve calibration (L4365-c)** (`notes/pcurve_calibration_20270101.md`). Biology rounds: 159 p-values, 55% below 0.05, strongly non-uniform. Framework-number rounds: 10 p-values, uniform (KS p = 0.41); the one small value (L4357 P2) failed blind replication.
 - **Development (1 Jan 2027): boundaries-of-chance meta-analysis** (`notes/boundaries_of_chance_meta_20270101.md`). 169 graded p-values, 94 rounds: no caliper excess under 0.05 (5 vs 7); framework p-strings at chance (14 vs 12.36); pass percentages in F 0 vs 3.15. Standing blind test **L4365** frozen; tools `dcf_pmeta_extract.py`, `dcf_grade_L4365.py`.
