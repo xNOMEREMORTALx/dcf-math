@@ -1,0 +1,21 @@
+PREREGISTERED L4377 - blind test of the L4373 account: shared factors create the 5-limit excess,
+S-unit finiteness creates a deficit inside each gcd class. Hydrogen pairs n2 = 121..240.
+Gary NOMEREMORTAL Mason - Digital Cosmos Framework - frozen 2 January 2027, before the harness was run.
+
+SEEN (development, declared): n2 <= 120. Naive column-shuffle E = 1.42 / 2.09 / 3.39 for n2 ranges
+2-30 / 31-60 / 61-120; gcd-stratified E = 0.87 / 0.59 / 0.53; coprime all-smooth pairs 8 / 0 / 0.
+BLIND: all pairs 1 <= n1 < n2, 121 <= n2 <= 240 (21,420 pairs), never computed.
+ALL-SMOOTH: n1, n2, n2-n1, n2+n1 all 5-smooth. obs = share of blind pairs all-smooth.
+NAIVE CONTROL: each of the 4 columns permuted independently over all pairs (as L4373). 5,000 replicates.
+GCD-STRATIFIED CONTROL: pairs grouped by g = gcd(n1, n2); within each group each column permuted
+independently. 5,000 replicates. numpy default_rng(4377); naive and stratified draws interleaved as in
+the harness. Two-sided p = 2*min(P(ctrl >= obs), P(ctrl <= obs)).
+PREDICTIONS:
+P1 coprime all-smooth pairs in the blind set = 0 exactly.
+P2 naive E = obs / mean(naive) >= 2.0 (the excess reappears under a size-only control).
+P3 gcd-stratified E <= 0.8 (deficit inside gcd classes).
+P4 gcd-stratified two-sided p < 0.01.
+Pass rule: each passes if true. P2 and P3 together confirm the two-sign account; P2 failing says the
+shared-factor excess is not general; P3 failing says the within-class deficit is not general.
+QUALITY GATE: harness reproduces seen values obs(31..60) = 0.02772 and coprime count(2..30) = 8; else void.
+Grader: rounds/dcf_grade_L4377.py reads raw JSON only.
