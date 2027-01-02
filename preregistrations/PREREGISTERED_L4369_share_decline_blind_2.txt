@@ -1,0 +1,23 @@
+PRE-REGISTRATION L4369 (lead E17ak): second blind test of the vanishing theorems and of the declining vanishing share, n = 7001..9000.
+Gary NOMEREMORTAL Mason, Digital Cosmos Framework. Frozen 2 January 2027, before the harness was run on any n above 7000.
+Harness rounds/dcf_vanish_L4369.py; grader rounds/dcf_grade_L4369.py. Round number: next free after L4365 (both repos checked 2 Jan 2027).
+
+Seen: all n <= 7000. L4321 (3001..5000): n|M vanishing share 0.3200, split-nM 0.2525. L4325 (5001..7000, graded 9 of 9): n|M share 0.2954, split-nM 0.2280, 2||n complementary 0.2688.
+Development notes 30, 35-37: the decline with n persists inside every c, omega(n) and cofactor class; no derivation; the 1/ln n fit share = -0.099 + 3.460/ln n extrapolates to 0.290 at n = 8000.
+Nothing above n = 7000 has been computed.
+
+Data and definitions: identical to PREREGISTERED_L4321_vanishing_theorems_blind.txt; only the range (7001..9000) differs. Shuffle null: 10 shuffles per split-nM case, seed 20261231.
+Gates: G0 identity n*S = T*(b^a+1), 0 violations; G1 CASES >= 25,000; G2 nM cases >= 12,000; G3 split-nM cases >= 2,000. A failed gate voids the round.
+Predictions (each graded independently):
+  P1: cases with n not dividing M: number with T = 0 is exactly 0.
+  P2: mixed cases with n | M: exactly 0.
+  P3: complementary, c = 2 mod 4, odd n: number with T = 0 exactly 0.
+  P4: complementary, c = 0 mod 4: every case has T = 0.
+  P5: among nM cases the share with T = 0 lies in [0.25, 0.29] AND is below 0.2954 (the L4325 value).
+  P6: among split-nM cases the share lies in [0.18, 0.2280) (below the L4325 value 0.2280).
+  P7: among complementary, c = 2 mod 4, n = 2 mod 4, nM cases (at least one) the share lies in [0.20, 0.40].
+  P8: the split-nM share is at least 5 times the shuffle null share (floored at 1/(cases*10)).
+  P9: (nM share) * ln(8000) lies in [2.2, 2.7].
+Pass rule: a prediction passes if its condition holds. Failures stand. P1-P4 are theorems; a failure would indicate a harness or proof error.
+Amendments: a parser-only fix to the grader is allowed as 'amendment a'; the original output is kept.
+Not for medical use.
