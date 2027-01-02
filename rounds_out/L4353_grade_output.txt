@@ -1,0 +1,18 @@
+G0 -> PASS
+G1 -> PASS
+  n=54: {'closed': True, 'chi': 0, 'ori': False, 'nf': 0, 'aut': 108, 'nd': 0}
+  n=58: {'closed': True, 'chi': 0, 'ori': False, 'nf': 0, 'aut': 116, 'nd': 0}
+  n=62: {'closed': True, 'chi': 0, 'ori': False, 'nf': 0, 'aut': 124, 'nd': 0}
+  n=66: {'closed': True, 'chi': 0, 'ori': False, 'nf': 0, 'aut': 132, 'nd': 0}
+  n=70: {'closed': True, 'chi': 0, 'ori': False, 'nf': 0, 'aut': 140, 'nd': 0}
+  n=74: {'closed': True, 'chi': 0, 'ori': False, 'nf': 0, 'aut': 148, 'nd': 0}
+  n=78: {'closed': True, 'chi': 0, 'ori': False, 'nf': 0, 'aut': 156, 'nd': 0}
+  n=82: {'closed': True, 'chi': 0, 'ori': False, 'nf': 0, 'aut': 164, 'nd': 0}
+  n=86: {'closed': True, 'chi': 0, 'ori': False, 'nf': 0, 'aut': 172, 'nd': 0}
+  n=90: {'closed': True, 'chi': 0, 'ori': False, 'nf': 0, 'aut': 180, 'nd': 0}
+P1 closed, chi 0, non-orientable: PASS
+P2 |Aut| = 2n: PASS
+P3 every automorphism dihedral: PASS
+P4 no non-face 3-cycle: PASS
+
+RESULT L4353: 4 of 4 pass
