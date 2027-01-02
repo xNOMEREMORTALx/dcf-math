@@ -78,6 +78,10 @@ For n₁ = 1, the series limit divided by the line is n²/(n² − 1) = n²/((n 
 
 **Largest upper levels:** 9, 49, 135 (from (121, 135)) and 351 (from (1, 351)).
 
+**Remark (no simple count).** A primitive pair is a three-term arithmetic progression n₂ − n₁, n₂, n₂ + n₁ of coprime S-smooth numbers whose common difference n₁ is also smooth. Equivalently, it is two linked solutions, n₁ + (n₂ − n₁) = n₂ and n₁ + n₂ = n₂ + n₁.
+
+Unlike Theorem 3, the count is not a function of N′(S). The ratio falls as primes are added: 8/17 = 0.47, 24/63 = 0.38, 54/190 = 0.28, 124/545 = 0.23. The number of solutions that extend in *both* directions (x + z and y + z both smooth) is 3, 7, 14 and 25.
+
 **Figure 1** (`figures/hydrogen_harmonic_tonnetz_20270102.png`): the 24 primitive 7-limit transitions in prime-exponent coordinates (3, 5), in panels by the exponent of 7.
 
 ## 5. Lines and their own series limit
@@ -163,5 +167,5 @@ v0.2 makes Theorem 3 a bijection with the S-unit solutions: own lines = N′(S) 
 ## Potential leads for future research
 - **[S1-paper v0.2]** Outside reading by a number theorist. Check the Størmer 1897 citation details against a library copy, and add the Tonnetz figure as Figure 1.
 - **[S1-paper 11/13-limit own lines — done in v0.2]** Theorem 3 is now a bijection, giving 189 and 544.
-- **[Bijection for Theorem 2?]** Theorem 2's counts (8, 24, 54, 124) are not N′ − 1. Primitive pairs need a *third* smooth number, n₂ + n₁. Characterise them as the solutions whose 'other sum' is also smooth. Is there a clean count formula?
+- **[Theorem 2 count — closed]** No formula in N′(S). The pairs are characterised as linked solutions, or smooth three-term progressions with smooth difference (Remark after Theorem 2).
 - **[S1-paper venue]** Fibonacci Quarterly: short articles, number theory with recreational reach. Monthly Notes: a tighter word limit, so this would need cutting to about 4 pages.
