@@ -57,7 +57,7 @@ Series k means the transitions ending on level n₁ = k. Line n (with gcd(n, k) 
 
 **The 7-limit list (62)** is produced by `tools/dcf_sunit_hydrogen.py`. The largest series with an own line is **k = 4,373**: n = 4,375 sits 19140625/17496 below its limit, because 2, 4,375 and 8,748 are all 7-smooth.
 
-**A caution on reading the list.** The values of k include several FW primes: 17, 19, 23, 29, 31, 47, 61, 71, 79. That is not a framework signal. The list of k is *determined*: each k is a difference (y − x)/2 or y − x of two smooth numbers, fixed by the S-unit solutions. Differences of smooth numbers are often prime, and most small primes below 80 appear (as do 11, 13, 41 and others that are not FW primes). Under audit clause 9 this is a determined quantity, not a finding.
+**A caution on reading the list.** The values of k include seven FW primes: 17, 19, 23, 29, 47, 71, 79. That is not a framework signal. The list of k is *determined*: each k is a difference (y − x)/2 or y − x of two smooth numbers, fixed by the S-unit solutions. Differences of smooth numbers are often prime: 16 of the 22 primes below 80 appear. The non-FW ones among them include 11, 13, 31, 41 and 61. The absent ones include the FW primes 37, 59 and 73. Under audit clause 9 this is a determined quantity, not a finding.
 
 ## Consequences
 
