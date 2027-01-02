@@ -52,6 +52,6 @@ Unchanged: see v1. In summary:
 - **Rule 19 (E47b) is new from L4373–L4381,** and it closes the E47b lead.
 
 ## Potential leads for future research
-- **[Rules-check tool]** A short linter for pre-registration files that flags missing items: no stated null expectation (20), no stated alternative (21), no control type (18/19), no p-value line in the grader (27).
+- **[Rules-check tool — done]** `tools/dcf_prereg_lint.py` (advisory, always exits 0). On the 277 existing pre-registrations it flags 229 for at least one core v2 item. Most of those predate v2 and name graders only in LEDGER.md. It also flags L4381's missing explicit pass rule: the grader applied one, but the text never stated it.
 - **[Methods paper §5]** Rules 19, 23 and 24 are three clean, worked failure modes, each with a blind resolution (L4377, L4361, L4365). They fit the methods paper's failure-mode chapter.
 - **[Rule audit, carried from v1]** Re-read Manuscripts 2 and 3 against rules 4–8.
