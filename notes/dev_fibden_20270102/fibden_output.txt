@@ -1,0 +1,14 @@
+Check the stacking identity in base 10 (1/89) with exact fractions:
+ error vs 1/89: 1.847e-49
+b^2-b-1 = F_m  (b>=2), solutions for F up to F89:
+  F_1 = 1  at base b=2
+  F_2 = 1  at base b=2
+  F_5 = 5  at base b=3
+  F_10 = 55  at base b=8
+  F_11 = 89  at base b=10
+b^2+b-1 = F_m:
+  F_5 = 5  at base b=2
+  F_10 = 55  at base b=7
+  F_11 = 89  at base b=9
+233=F13: 1+4*234 = 937, square? False  -> no base gives 1/233 as a Fibonacci stacking denominator
+F_m of form b^2-b-1 or b^2+b-1 means 4F_m+5 is a perfect square: 4*233+5 = 937 square? False
