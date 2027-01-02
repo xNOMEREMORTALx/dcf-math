@@ -1,0 +1,7 @@
+quality gate PASS {'pi_O2_82': 2701}
+P1 O1: observed 22, null mean 30.27, 95% [20, 41], P(null>=obs) 0.953 -> PASS
+P2 O2: observed 12, null mean 4.34, 95% [1, 9], P(null>=obs) 0.004 -> FAIL
+P3 O3: observed 3, null mean 0.98, 95% [0, 3], P(null>=obs) 0.087 -> PASS
+P4 O4: observed 893, null mean 855.21, 95% [693, 980], P(null>=obs) 0.337 -> PASS
+P5 ALL: observed 930, null mean 890.80, 95% [727, 1016], P(null>=obs) 0.328 -> PASS
+4 of 5 passed
