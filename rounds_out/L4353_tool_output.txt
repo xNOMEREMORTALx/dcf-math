@@ -1,0 +1,16 @@
+DCF L4353 tool output - A6(n) Klein bottles
+GATE0 n=10 closed=True chi=0 orientable=False nonface3=10 aut=20 nondihedral=0
+GATE0 n=14 closed=True chi=0 orientable=False nonface3=0 aut=28 nondihedral=0
+GATE0 n=18 closed=True chi=0 orientable=False nonface3=0 aut=36 nondihedral=0
+GATE1 n=16 closed=True chi=0 orientable=True nonface3=0 aut=64 nondihedral=32
+TEST n=54 closed=True chi=0 orientable=False nonface3=0 aut=108 nondihedral=0
+TEST n=58 closed=True chi=0 orientable=False nonface3=0 aut=116 nondihedral=0
+TEST n=62 closed=True chi=0 orientable=False nonface3=0 aut=124 nondihedral=0
+TEST n=66 closed=True chi=0 orientable=False nonface3=0 aut=132 nondihedral=0
+TEST n=70 closed=True chi=0 orientable=False nonface3=0 aut=140 nondihedral=0
+TEST n=74 closed=True chi=0 orientable=False nonface3=0 aut=148 nondihedral=0
+TEST n=78 closed=True chi=0 orientable=False nonface3=0 aut=156 nondihedral=0
+TEST n=82 closed=True chi=0 orientable=False nonface3=0 aut=164 nondihedral=0
+TEST n=86 closed=True chi=0 orientable=False nonface3=0 aut=172 nondihedral=0
+TEST n=90 closed=True chi=0 orientable=False nonface3=0 aut=180 nondihedral=0
+END
