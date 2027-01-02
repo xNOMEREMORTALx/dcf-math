@@ -3,6 +3,7 @@
 All notable changes to this repository. Rounds are numbered L####, in steps of 4; pre-registrations and SHA-256 hashes are in `preregistrations/LEDGER.md`.
 
 ## Unreleased
+- **A4008 / L4341 (1 Jan 2027): quarantine audit of the 2024–25 Claude chat export.** 3,881 numerical claims checked exactly (441 cross-checked with `quarantine/dcf_claimcheck.py`, 440 agree). Gary's own data holds: 159 of 163 first-occurrence positions in pi/phi/e true (to position 355,445); the reciprocal table and D(n) values nearly all right, most apparent errors being conventions (1 counted as prime; pre-period counted in the period). The 2024 assistant's phi/pi 'next 5' formulas fail their own worked examples, and their 92–99.999% accuracies were never measured. L4341 (blind, 4,955 held-out positions): the five frozen predictors land on 5s at the chance rate; 5 of 5; retired. Tier 1: squares of pi's first 82 decimals sum to 2,701; 15235 at pi position 55,617 is followed by its own position (chance expects 0.9 such strings in 10,000–99,999; 1 found). Not for medical use.
 
 ### Added
 - **Development (1 Jan 2027), E17al** — vanishing share declines with n inside every ω(n) class (ω=2: 0.283→0.196); not a composition effect (`notes/gln_intake_20261230/36_…`, `tools/dcf_E17al_share_by_omega.py`).

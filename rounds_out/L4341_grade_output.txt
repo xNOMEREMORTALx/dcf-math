@@ -1,0 +1,17 @@
+G1 two precisions agree: True
+G2 positions to 257 equal the source list: True
+G3 n_test = 4955 (need >= 4500): True
+
+pred  exact  null_mean  one-sided p   forward  fwd_rate  win_rate
+  A       0      0.000            1      4955    0.0967    0.6765
+  B       0      0.000            1         0       nan       nan
+  C       0      0.000            1      4955    0.0997    0.6940
+  D       0      0.000            1         0       nan       nan
+  E       0      0.000            1      4955    0.0999    0.6743
+
+Q1: no predictor beats chance on exact next-5 (min p = 1; need all >= 0.002) -> PASS
+Q2: B and D exact hits = 0, 0 (need 0, 0) -> PASS
+Q3: A forward digit-5 rate = 0.0967 (need 0.088-0.112) -> PASS
+Q4: C forward digit-5 rate = 0.0997 (need 0.088-0.112) -> PASS
+Q5: E +/-5 window rate = 0.6743 (need 0.666-0.706) -> PASS
+TOTAL 5 of 5

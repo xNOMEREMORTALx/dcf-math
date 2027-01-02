@@ -1,0 +1,606 @@
+who_turn,type,claim_key,conv_index,times_seen,verdict,computed,note
+human,firstocc,phi|703|225,2,7,TRUE,225,
+human,firstocc,phi|225|2611,2,7,TRUE,2611,
+human,nth,6328|5504|composite,2,7,TRUE,,
+human,slots,913|2631,2,6,TRUE,2631,
+human,slots,203|501,2,6,TRUE,501,
+human,slots,86|112,2,6,FALSE,163,
+human,slots,401|1095,2,24,TRUE,1095,
+human,slots,395|1077,2,6,TRUE,1077,
+human,slots,405|1107,2,6,TRUE,1107,
+human,slots,296|780,2,6,TRUE,780,
+human,nth,28|7|fibonacci,8,19,FALSE,,
+human,nth,541|10|star,10,5,TRUE,,
+human,nth,89|11|fibonacci,13,11,TRUE,,
+human,firstocc,pi|56|210,13,24,TRUE,210,
+human,firstocc,pi|401|1197,13,84,TRUE,1197,
+human,nth,401|79|prime,13,101,TRUE,,
+human,nth,1201|197|prime,13,78,TRUE,,
+human,slots,148|336,14,54,TRUE,336,
+human,nth,197|45|prime,14,30,TRUE,,
+human,nth,97|26|prime,14,39,FALSE,,
+human,nth,210|12|pentagonal,16,1,TRUE,,
+human,firstocc,e|338|338,16,1,FALSE,179,occurs at N but is not the first occurrence
+human,firstocc,pi|186|424,16,7,TRUE,424,
+human,firstocc,e|40|66,16,1,TRUE,66,
+human,firstocc,phi|800|143,16,1,TRUE,143,
+human,firstocc,e|800|256,16,1,TRUE,256,
+human,firstocc,e|1675|232,16,1,TRUE,232,
+human,firstocc,pi|343|666,16,4,TRUE,666,
+human,firstocc,e|962|1750,16,1,TRUE,1750,
+human,firstocc,pi|12934|266844,16,1,TRUE,266844,
+human,firstocc,pi|711|1184,16,1,TRUE,1184,
+human,firstocc,pi|111|153,16,7,TRUE,153,
+human,firstocc,pi|690|813,16,1,TRUE,813,
+human,firstocc,phi|3436|26,16,1,TRUE,26,
+human,firstocc,pi|935|1346,16,1,TRUE,1346,
+human,firstocc,pi|962|331,16,1,TRUE,331,
+human,firstocc,pi|99|44,16,3,TRUE,44,
+human,firstocc,pi|1971|37,16,1,TRUE,37,
+human,firstocc,pi|3446|216,16,1,TRUE,216,
+human,firstocc,pi|541|1112,16,6,TRUE,1112,
+human,firstocc,pi|18|424,16,8,TRUE,424,
+human,firstocc,pi|5020|9801,16,1,TRUE,9801,
+human,firstocc,pi|360|285,16,2,TRUE,285,
+human,firstocc,pi|888|4751,16,1,TRUE,4751,
+human,digsum,e|65|338,16,1,TRUE,338,
+human,digsum,pi|26|126,16,3,TRUE,126,
+human,digsum,pi|165|737,16,1,TRUE,737,
+human,digsum,phi|611|2772,16,1,TRUE,2772,
+human,digsum,pi|611|2701,16,3,TRUE,2701,
+human,digsum,phi|102|468,16,1,TRUE,468,
+human,digsum,phi|1552|6880,16,1,TRUE,6880,
+human,digsum,pi|154|703,16,2,TRUE,703,
+human,digsum,phi|26|143,16,1,TRUE,143,
+human,digsum,phi|143|660,16,1,TRUE,660,
+human,digsum,pi|534|2368,16,2,TRUE,2368,
+human,digsum,pi|838|3744,16,1,TRUE,3744,
+human,digsum,pi|34|162,16,1,TRUE,162,
+human,digsum,pi|112|525,16,1,TRUE,525,
+human,digsum,pi|244|1110,16,2,TRUE,1110,
+human,digsum,pi|332|1480,16,2,TRUE,1480,
+human,digsum,pi|156|711,16,1,TRUE,711,
+human,digsum,phi|84|395,16,1,TRUE,395,
+human,digsum,pi|144|666,16,1,TRUE,666,
+human,digsum,pi|1406|6328,16,1,TRUE,6328,
+human,digsum,pi|460|2020,16,1,TRUE,2020,
+human,digsum,e|110|543,16,1,TRUE,543,
+human,digsum,pi|110|520,16,1,TRUE,520,
+human,digsum,phi|60|294,16,1,TRUE,294,
+human,digsum,pi|16|79,16,1,TRUE,79,
+human,digsum,phi|61|300,16,1,TRUE,300,
+human,digsum,pi|1936|8775,16,1,TRUE,8775,
+human,digsum,pi|6555|29645,16,1,TRUE,29645,
+human,digsum,pi|384|1688,16,1,TRUE,1688,
+human,digsum,pi|688|3051,16,1,TRUE,3051,
+human,digsum,e|888|4068,16,1,TRUE,4068,
+human,nth,165|126|composite,16,1,TRUE,,
+human,nth,737|606|composite,16,1,TRUE,,
+human,nth,2368|2017|composite,16,1,TRUE,,
+human,nth,2772|2368|composite,16,4,TRUE,,
+human,nth,284|222|composite,16,1,TRUE,,
+human,nth,1399|222|prime,16,2,TRUE,,
+human,nth,80|57|composite,16,1,TRUE,,
+human,nth,153|17|triangular,16,5,TRUE,,
+human,nth,883|153|prime,16,1,TRUE,,
+human,nth,44|29|composite,16,1,TRUE,,
+human,nth,27|17|composite,16,4,TRUE,,
+human,nth,800|660|composite,16,1,TRUE,,
+human,nth,1197|1000|composite,16,1,TRUE,,
+human,nth,1989|1688|composite,16,1,TRUE,,
+human,nth,103|27|prime,16,1,TRUE,,
+human,nth,1931|294|prime,16,1,TRUE,,
+human,nth,214|166|composite,16,1,TRUE,,
+human,nth,1421|1197|composite,16,1,TRUE,,
+human,nth,441|355|composite,16,1,TRUE,,
+human,nth,109|29|prime,16,1,TRUE,,
+human,nth,317|66|prime,16,2,TRUE,,
+human,nth,167|39|prime,16,1,TRUE,,
+human,nth,39|26|composite,16,2,TRUE,,
+human,nth,61|18|prime,16,2,TRUE,,
+human,nth,5778|107|triangular,16,7,TRUE,,
+human,nth,5778|5020|composite,16,1,TRUE,,
+human,firstocc,pi|12853|252359,16,5,TRUE,252359,
+human,firstocc,pi|29503|39202,16,5,TRUE,39202,
+human,firstocc,pi|21285|19441,16,10,TRUE,19441,
+human,firstocc,e|72|39,16,5,TRUE,39,
+human,firstocc,e|366|541,16,5,FALSE,540,off by one (counting convention)
+human,firstocc,pi|395|532,16,6,TRUE,532,
+human,firstocc,pi|23|16,16,8,TRUE,16,
+human,firstocc,e|23|16,16,8,TRUE,16,
+human,firstocc,pi|11820|114518,16,5,TRUE,114518,
+human,firstocc,pi|5778|632,16,9,TRUE,632,
+human,firstocc,pi|286|73,16,5,TRUE,73,
+human,firstocc,pi|239|1688,16,10,TRUE,1688,
+human,firstocc,pi|452|611,16,12,TRUE,611,
+human,firstocc,pi|873|918,16,8,TRUE,918,
+human,firstocc,pi|115|921,16,8,TRUE,921,
+human,firstocc,pi|832|26,16,4,TRUE,26,
+human,firstocc,e|169|399,16,4,TRUE,399,
+human,firstocc,pi|72|139,16,4,TRUE,139,
+human,firstocc,pi|66|117,16,4,TRUE,117,
+human,firstocc,pi|506|1115,16,4,TRUE,1115,
+human,firstocc,pi|611|426,16,4,TRUE,426,
+human,nth,613|112|prime,16,5,TRUE,,
+human,nth,6007|784|prime,16,4,TRUE,,
+human,nth,1009|169|prime,16,4,TRUE,,
+human,nth,121|5|star,16,7,TRUE,,
+human,nth,661|11|star,16,6,TRUE,,
+human,nth,2293|341|prime,16,7,TRUE,,
+human,nth,15551|1814|prime,16,4,TRUE,,
+human,nth,359|72|prime,16,4,TRUE,,
+human,firstocc,pi|888888|222299,18,1,TRUE,222299,
+human,nth,5778|54|hexagonal,18,1,TRUE,,
+human,nth,7481|947|prime,18,1,TRUE,,
+human,nth,2701|37|hexagonal,25,3,TRUE,,
+human,nth,37|3|star,25,6,TRUE,,
+human,nth,37|12|prime,25,4,TRUE,,
+human,nth,73|21|prime,25,4,TRUE,,
+human,nth,2701|73|triangular,25,1,TRUE,,
+human,nth,37|13|prime,25,1,FALSE,,
+human,nth,13|7|prime,25,2,FALSE,,
+human,slots,701|1995,25,4,TRUE,1995,
+human,slots,702|1998,25,1,TRUE,1998,
+human,slots,703|2001,25,4,TRUE,2001,
+human,firstocc,pi|499|761,26,11,TRUE,761,
+human,nth,428|345|composite,33,1,TRUE,,
+human,nth,181|43|prime,33,2,FALSE,,
+human,nth,2176|1849|composite,33,2,TRUE,,
+human,nth,78|56|composite,33,2,TRUE,,
+human,nth,1069|180|prime,33,2,TRUE,,
+human,nth,1069|181|prime,33,2,FALSE,,
+human,nth,232|181|composite,33,2,TRUE,,
+human,nth,561|33|triangular,33,2,TRUE,,
+human,nth,23|10|prime,33,2,FALSE,,
+human,firstocc,pi|9595|1118,35,11,TRUE,1118,
+human,recsum,314|351,35,15,TRUE,351,
+human,recip,197|005076142131979695431472081218274111675126903553299492385786|98,35,39,TRUE,98,"digits ok, period ok"
+human,firstocc,pi|89|11,35,6,TRUE,11,
+human,digsum,pi|89|432,35,8,TRUE,432,
+human,recsum,89|198,35,5,TRUE,198,
+human,nth,1|7|triangular,35,5,FALSE,,
+human,nth,4181|19|fibonacci,35,5,TRUE,,
+human,nth,496|31|triangular,35,5,TRUE,,
+human,firstocc,pi|197|37,35,13,TRUE,37,
+human,digsum,pi|82|2701,35,12,FALSE,405,
+human,nth,576|24|square,35,12,TRUE,,
+human,slots,29|49,35,5,TRUE,49,
+human,recip,43|023255813953488372093|21,35,30,TRUE,21,"digits ok, period ok"
+human,recip,47|0212765957446808510638297872340425531914893617|46,35,30,TRUE,46,"digits ok, period ok"
+human,firstocc,pi|703|407,36,3,TRUE,407,
+human,firstocc,pi|2251|1840,36,3,TRUE,1840,
+human,firstocc,pi|67|98,36,4,TRUE,98,
+human,firstocc,pi|15590|7277,36,4,TRUE,7277,
+human,firstocc,pi|78|66,36,3,TRUE,66,
+human,firstocc,pi|7372|299,36,3,TRUE,299,
+human,firstocc,pi|194|390,36,4,TRUE,390,
+human,firstocc,pi|101|852,36,4,TRUE,852,
+human,firstocc,pi|635|614,36,3,TRUE,614,
+human,firstocc,pi|86|74,36,6,TRUE,74,
+human,firstocc,pi|3600|358,36,3,TRUE,358,
+human,firstocc,pi|19|37,36,3,TRUE,37,
+human,firstocc,pi|43431|44734,36,3,TRUE,44734,
+human,firstocc,pi|129|499,36,3,TRUE,499,
+human,firstocc,pi|418|727,36,3,TRUE,727,
+human,firstocc,pi|213|280,36,3,TRUE,280,
+human,firstocc,pi|31|137,36,3,TRUE,137,
+human,firstocc,pi|1592|3,36,3,TRUE,3,
+human,firstocc,pi|983|501,36,3,TRUE,501,
+human,firstocc,pi|940|144,36,3,TRUE,144,
+human,firstocc,pi|116|395,36,6,TRUE,395,
+human,firstocc,pi|467|582,36,3,TRUE,582,
+human,nth,276|23|triangular,36,3,TRUE,,
+human,nth,373|74|prime,36,3,TRUE,,
+human,nth,101|26|prime,36,3,TRUE,,
+human,nth,703|37|triangular,36,3,TRUE,,
+human,nth,703|19|hexagonal,36,3,TRUE,,
+human,nth,541|100|prime,36,7,TRUE,,
+human,nth,727|129|prime,36,3,TRUE,,
+human,nth,1439|228|prime,36,3,TRUE,,
+human,nth,593|108|prime,36,3,TRUE,,
+human,nth,137|33|prime,36,4,TRUE,,
+human,recip,56|017857142|6,36,21,TRUE,6,"digits ok, period ok"
+human,recip,79|0126582278481|13,36,30,TRUE,13,"digits ok, period ok"
+human,nth,3229|73|prime,37,1,FALSE,,
+human,nth,439|86|prime,37,1,FALSE,,
+human,nth,71|21|prime,37,1,FALSE,,
+human,nth,46051|4766|prime,37,1,FALSE,,
+human,nth,661|122|prime,37,1,FALSE,,
+human,nth,496|401|composite,37,1,TRUE,,
+human,nth,401|80|prime,37,1,FALSE,,
+human,nth,2003|305|prime,37,1,FALSE,,
+human,nth,157|38|prime,37,1,FALSE,,
+human,nth,79|23|prime,37,1,FALSE,,
+human,nth,5|4|prime,37,1,FALSE,,
+human,nth,4|1|composite,37,1,TRUE,,
+human,nth,62|43|composite,37,1,TRUE,,
+human,nth,1754|1480|composite,37,1,TRUE,,
+human,nth,200|153|composite,37,1,TRUE,,
+human,nth,17|8|prime,37,1,FALSE,,
+human,firstocc,pi|3511|1347,41,3,TRUE,1347,
+human,firstocc,pi|813|733,41,3,TRUE,733,
+human,firstocc,pi|424|1109,41,3,TRUE,1109,
+human,firstocc,pi|701|1180,41,3,FALSE,166,occurs at N but is not the first occurrence
+human,firstocc,pi|479|1093,41,3,TRUE,1093,
+human,firstocc,pi|786|232,41,3,TRUE,232,
+human,firstocc,phi|781|1688,41,3,TRUE,1688,
+human,digsum,pi|42|207,41,6,TRUE,207,
+human,digsum,phi|11|57,41,3,TRUE,57,
+human,digsum,pi|100|477,41,3,TRUE,477,
+human,digsum,pi|23|112,41,3,TRUE,112,
+human,digsum,pi|41|198,41,3,TRUE,198,
+human,digsum,pi|32|152,41,3,TRUE,152,
+human,digsum,pi|152|701,41,3,TRUE,701,
+human,digsum,pi|160|722,41,3,TRUE,722,
+human,nth,144|109|composite,41,3,TRUE,,
+human,nth,793|12|star,41,3,TRUE,,
+human,nth,532|432|composite,41,3,TRUE,,
+human,nth,157|37|prime,41,3,TRUE,,
+human,nth,1109|186|prime,41,5,TRUE,,
+human,nth,35|23|composite,41,3,TRUE,,
+human,nth,89|24|prime,41,3,TRUE,,
+human,nth,881|152|prime,41,3,TRUE,,
+human,nth,72|51|composite,41,3,TRUE,,
+human,firstocc,pi|30698|133977,41,1,TRUE,133977,
+human,firstocc,pi|7|13,41,2,TRUE,13,
+human,firstocc,pi|372|300,41,1,TRUE,300,
+human,firstocc,pi|398|2020,41,1,TRUE,2020,
+human,firstocc,pi|460|126,41,1,TRUE,126,
+human,firstocc,pi|15235|55617,41,1,TRUE,55617,
+human,firstocc,pi|27|28,41,1,TRUE,28,
+human,firstocc,pi|6226|33311,41,1,TRUE,33311,
+human,firstocc,pi|84|16,41,1,FALSE,18,
+human,firstocc,pi|328|111,41,1,TRUE,111,
+human,firstocc,pi|1861|424,41,1,TRUE,424,
+human,firstocc,phi|267|196,41,1,TRUE,196,
+human,digsum,pi|302|1346,41,1,TRUE,1346,
+human,nth,253|7|star,41,8,TRUE,,
+human,nth,433|84|prime,41,1,TRUE,,
+human,slots,49|89,42,5,TRUE,89,
+human,recsum,17|72,46,23,TRUE,72,
+human,recsum,23|99,46,23,TRUE,99,
+human,recsum,28|30,46,23,FALSE,27,
+human,recsum,29|126,46,25,TRUE,126,
+human,recsum,31|54,46,23,TRUE,54,
+human,recsum,34|72,46,23,TRUE,72,
+human,recsum,38|81,46,23,TRUE,81,
+human,recsum,43|90,46,23,TRUE,90,
+human,recsum,53|63,46,23,TRUE,63,
+human,recsum,79|54,46,26,TRUE,54,
+human,recsum,89|99,46,18,FALSE,198,
+human,recip,17|0588235294117647|16,46,27,TRUE,16,"digits ok, period ok"
+human,recip,19|052631578947368421|18,46,27,TRUE,18,"digits ok, period ok"
+human,recip,23|0434782608695652173913|22,46,27,TRUE,22,"digits ok, period ok"
+human,recip,28|03571428|6,46,19,TRUE,6,"digits ok, period ok"
+human,recip,29|0344827586206896551724137931|28,46,29,TRUE,28,"digits ok, period ok"
+human,recip,31|032258064516129|15,46,27,TRUE,15,"digits ok, period ok"
+human,recip,38|0263157894736842105|18,46,19,TRUE,18,"digits ok, period ok"
+human,recip,46|02173913043478260869565|22,46,27,TRUE,22,"digits ok, period ok"
+human,recip,49|020408163265306122448979591836734693877551|42,46,27,TRUE,42,"digits ok, period ok"
+human,recip,51|0196078431372549|16,46,27,TRUE,16,"digits ok, period ok"
+human,recip,52|01923076|6,46,27,TRUE,6,"digits ok, period ok"
+human,recip,53|0188679245283|13,46,27,TRUE,13,"digits ok, period ok"
+human,recip,57|017543859649122807|18,46,27,TRUE,18,"digits ok, period ok"
+human,recip,58|01724137931034482758620689655|28,46,19,TRUE,28,"digits ok, period ok"
+human,recip,59|0169491525423728813559322033898305084745762711864406779661|58,46,27,TRUE,58,"digits ok, period ok"
+human,recip,61|016393442622950819672131147540983606557377049180327868852459|60,46,28,TRUE,60,"digits ok, period ok"
+human,recip,62|0161290322580645|15,46,19,TRUE,15,"digits ok, period ok"
+human,recip,67|014925373134328358208955223880597|33,46,27,TRUE,33,"digits ok, period ok"
+human,recip,68|014705882352941176|16,46,27,TRUE,16,"digits ok, period ok"
+human,recip,71|01408450704225352112676056338028169|35,46,27,TRUE,35,"digits ok, period ok"
+human,recip,73|01369863|8,46,27,TRUE,8,"digits ok, period ok"
+human,recip,76|01315789473684210526|18,46,19,TRUE,18,"digits ok, period ok"
+human,recip,81|012345679|9,46,28,TRUE,9,"digits ok, period ok"
+human,recip,83|01204819277108433734939759036144578313253|41,46,27,TRUE,41,"digits ok, period ok"
+human,recip,84|01190476|6,46,27,TRUE,6,"digits ok, period ok"
+human,recip,85|01176470588235294|16,46,27,TRUE,16,"digits ok, period ok"
+human,recip,86|0116279069767441860465|22,46,26,FALSE,21,"digits ok, period wrong (true 21)"
+human,recip,87|0114942528735632183908045977|28,46,27,TRUE,28,"digits ok, period ok"
+human,recip,89|01123595505617977528089887640449438202247191|44,46,27,TRUE,44,"digits ok, period ok"
+human,recip,92|010869565217391304347826|22,46,26,TRUE,22,"digits ok, period ok"
+human,recip,93|010752688172043|15,46,26,TRUE,15,"digits ok, period ok"
+human,recip,94|01063829787234042553191489361702127659574468085|46,46,26,TRUE,46,"digits ok, period ok"
+human,recip,95|0105263157894736842|18,46,26,TRUE,18,"digits ok, period ok"
+human,recip,97|010309278350515463917525773195876288659793814432989690721649|96,46,26,TRUE,96,"digits ok, period ok"
+human,recip,98|0102040816326530612244897959183673469387755|42,46,26,TRUE,42,"digits ok, period ok"
+human,recip,102|00980392156862745|16,46,26,TRUE,16,"digits ok, period ok"
+human,recip,103|0097087378640776699029126213592233|34,46,26,TRUE,34,"digits ok, period ok"
+human,recip,104|009615384|6,46,26,TRUE,6,"digits ok, period ok"
+human,recip,106|00943396226415|14,46,25,FALSE,13,"digits ok, period wrong (true 13)"
+human,recip,107|00934579439252336448598130841121495327102803738317757|53,46,26,TRUE,53,"digits ok, period ok"
+human,recip,112|0089285714|6,46,26,TRUE,6,"digits ok, period ok"
+human,recip,113|008849557522123893805309734513274336283185840707964601769911|112,46,26,TRUE,112,"digits ok, period ok"
+human,recip,114|0087719298245614035|18,46,26,TRUE,18,"digits ok, period ok"
+human,recip,115|00869565217391304347826|22,46,26,TRUE,22,"digits ok, period ok"
+human,recip,116|008620689655172413793103448275|28,46,18,TRUE,28,"digits ok, period ok"
+human,recip,118|00847457627118644067796610169491525423728813559322033898305|58,46,26,TRUE,58,"digits ok, period ok"
+human,recip,119|008403361344537815126050420168067226890756302521|48,46,26,TRUE,48,"digits ok, period ok"
+human,recip,121|0082644628099173553719|22,46,26,TRUE,22,"digits ok, period ok"
+human,recip,122|008196721311475409836065573770491803278688524590163934426229|60,46,26,TRUE,60,"digits ok, period ok"
+human,recip,124|00806451612903225|15,46,26,TRUE,15,"digits ok, period ok"
+human,recip,127|007874015748031496062992125984251968503937|42,46,26,TRUE,42,"digits ok, period ok"
+human,recip,129|007751937984496124031|21,46,24,TRUE,21,"digits ok, period ok"
+human,recip,131|007633587786259541984732824427480916030534351145038167938931|130,46,24,TRUE,130,"digits ok, period ok"
+human,recip,133|007518796992481203|18,46,22,TRUE,18,"digits ok, period ok"
+human,recip,134|0074626865671641791044776119402985|33,46,22,TRUE,33,"digits ok, period ok"
+human,recip,136|0073529411764705882|16,46,22,TRUE,16,"digits ok, period ok"
+human,recip,137|00729927|8,46,22,TRUE,8,"digits ok, period ok"
+human,recip,138|00724637681159420289855|22,46,22,TRUE,22,"digits ok, period ok"
+human,recip,139|0071942446043165467625899280575539568345323741|46,46,22,TRUE,46,"digits ok, period ok"
+human,recip,140|00714285|6,46,22,TRUE,6,"digits ok, period ok"
+human,recip,141|0070921985815602836879432624113475177304964539|46,46,22,TRUE,46,"digits ok, period ok"
+human,recip,142|007042253521126760563380281690140845|35,46,22,TRUE,35,"digits ok, period ok"
+human,recip,145|00689655172413793103448275862|28,46,22,TRUE,28,"digits ok, period ok"
+human,recip,146|006849315|8,46,22,TRUE,8,"digits ok, period ok"
+human,recip,147|006802721088435374149659863945578231292517|42,46,22,TRUE,42,"digits ok, period ok"
+human,recip,167|005988023952095808383233532934131736526946107784431137724550|166,46,22,TRUE,166,"digits ok, period ok"
+human,recip,168|00595238|6,46,22,TRUE,6,"digits ok, period ok"
+human,recip,169|005917159763313609467455621301775147928994082840236686390532|78,46,22,TRUE,78,"digits ok, period ok"
+human,recip,170|00588235294117647|16,46,22,TRUE,16,"digits ok, period ok"
+human,recip,171|005847953216374269|18,46,22,TRUE,18,"digits ok, period ok"
+human,recip,172|00581395348837209302325|21,46,22,TRUE,21,"digits ok, period ok"
+human,recip,173|0057803468208092485549132947976878612716763|43,46,22,TRUE,43,"digits ok, period ok"
+human,recip,175|00571428|6,46,22,TRUE,6,"digits ok, period ok"
+human,recip,177|0056497175141242937853107344632768361581920903954802259887|58,46,22,TRUE,58,"digits ok, period ok"
+human,recip,178|005617977528089887640449438202247191011235955|44,46,22,TRUE,44,"digits ok, period ok"
+human,recip,179|005586592178770949720670391061452513966480446927374301675977|178,46,23,TRUE,178,"digits ok, period ok"
+human,recip,181|005524861878453038674033149171270718232044198895027624309392|180,46,22,TRUE,180,"digits ok, period ok"
+human,recip,183|005464480874316939890710382513661202185792349726775956284153|60,46,22,TRUE,60,"digits ok, period ok"
+human,recip,184|005434782608695652173913|22,46,22,TRUE,22,"digits ok, period ok"
+human,recip,186|0053763440860215|15,46,22,TRUE,15,"digits ok, period ok"
+human,recip,187|0053475935828877|16,46,22,TRUE,16,"digits ok, period ok"
+human,recip,188|005319148936170212765957446808510638297872340425|46,46,22,TRUE,46,"digits ok, period ok"
+human,recip,190|0052631578947368421|18,46,22,TRUE,18,"digits ok, period ok"
+human,recip,191|005235602094240837696335078534031413612565445026178010471204|95,46,22,TRUE,95,"digits ok, period ok"
+human,recip,193|005181347150259067357512953367875647668393782383419689119170|192,46,22,TRUE,192,"digits ok, period ok"
+human,recip,194|005154639175257731958762886597938144329896907216494845360824|96,46,22,TRUE,96,"digits ok, period ok"
+human,recip,196|00510204081632653061224489795918367346938775|42,46,21,TRUE,42,"digits ok, period ok"
+human,recip,199|005025125628140703517587939698492462311557788944723618090452|99,46,21,TRUE,99,"digits ok, period ok"
+human,recip,201|004975124378109452736318407960199|33,46,21,TRUE,33,"digits ok, period ok"
+human,fivepos,16|5|[4],46,26,TRUE,[4],
+human,fivepos,17|5|[2],46,26,FALSE,"[2, 7]","claimed 1, true 2, missing [7], extra []"
+human,fivepos,"23|5|[13, 15]",46,26,TRUE,"[13, 15]",
+human,fivepos,26|5|[7],46,26,TRUE,[7],
+human,fivepos,"29|5|[8, 17, 18]",46,28,TRUE,"[8, 17, 18]",
+human,fivepos,31|5|[5],46,26,FALSE,"[5, 10]","claimed 1, true 2, missing [10], extra []"
+human,fivepos,"34|5|[12, 17]",46,26,TRUE,"[12, 17]",
+human,fivepos,35|5|[4],46,22,TRUE,[4],
+human,fivepos,"38|5|[6, 18]",46,18,FALSE,"[6, 19]","claimed 2, true 2, missing [19], extra [18]"
+human,fivepos,39|5|[3],46,26,TRUE,[3],
+human,fivepos,42|5|[7],46,26,TRUE,[7],
+human,fivepos,"43|5|[5, 6, 11]",46,26,TRUE,"[5, 6, 11]",
+human,fivepos,"46|5|[21, 23]",46,26,TRUE,"[21, 23]",
+human,fivepos,"47|5|[7, 9, 17, 34, 35]",46,26,TRUE,"[7, 9, 17, 34, 35]",
+human,fivepos,"49|5|[12, 25, 40, 41]",46,26,TRUE,"[12, 25, 40, 41]",
+human,fivepos,51|5|[14],46,26,TRUE,[14],
+human,fivepos,53|5|[10],46,26,TRUE,[10],
+human,fivepos,54|5|[4],46,18,TRUE,[4],
+human,fivepos,"57|5|[4, 8]",46,26,TRUE,"[4, 8]",
+human,fivepos,"58|5|[19, 28, 29]",46,26,TRUE,"[19, 28, 29]",
+human,fivepos,"59|5|[8, 10, 20, 21, 34, 40]",46,26,TRUE,"[8, 10, 20, 21, 34, 40]",
+human,fivepos,"61|5|[14, 28, 37, 38, 56, 59]",46,27,TRUE,"[14, 28, 37, 38, 56, 59]",
+human,fivepos,"62|5|[11, 16]",46,26,TRUE,"[11, 16]",
+human,fivepos,63|5|[3],46,26,TRUE,[3],
+human,fivepos,65|5|[3],46,26,TRUE,[3],
+human,fivepos,"68|5|[6, 11]",46,26,TRUE,"[6, 11]",
+human,fivepos,"69|5|[8, 18]",46,26,TRUE,"[8, 18]",
+human,fivepos,"71|5|[7, 14, 16, 25]",46,26,TRUE,"[7, 14, 16, 25]",
+human,fivepos,74|5|[4],46,26,TRUE,[4],
+human,fivepos,"76|5|[5, 18]",46,26,TRUE,"[5, 18]",
+human,fivepos,78|5|[7],46,26,TRUE,[7],
+human,fivepos,79|5|[5],46,26,TRUE,[5],
+human,fivepos,80|5|[4],46,26,TRUE,[4],
+human,fivepos,81|5|[6],46,26,TRUE,[6],
+human,fivepos,"83|5|[25, 33, 40]",46,26,TRUE,"[25, 33, 40]",
+human,fivepos,"85|5|[9, 14]",46,26,TRUE,"[9, 14]",
+human,fivepos,86|5|[22],46,26,TRUE,[22],
+human,fivepos,"87|5|[8, 13, 25]",46,26,TRUE,"[8, 13, 25]",
+human,fivepos,"89|5|[6, 8, 9, 11, 18]",46,26,TRUE,"[6, 8, 9, 11, 18]",
+human,fivepos,"92|5|[7, 9]",46,25,TRUE,"[7, 9]",
+human,fivepos,"94|5|[18, 19, 36, 38, 46]",46,25,FALSE,"[18, 19, 37, 39, 47]","claimed 5, true 5, missing [37, 39, 47], extra [36, 38, 46]"
+human,fivepos,"95|5|[4, 9]",46,25,TRUE,"[4, 9]",
+human,fivepos,"97|5|[11, 13, 15, 22, 24, 30, 38, 63, 92, 93]",46,25,FALSE,"[11, 13, 15, 22, 24, 30, 38, 64, 93, 94]","claimed 10, true 10, missing [64, 94], extra [63, 92]"
+human,fivepos,"102|5|[10, 17]",46,25,TRUE,"[10, 17]",
+human,fivepos,103|4|[28],46,10,FALSE,[12],"claimed 1, true 1, missing [12], extra [28]"
+human,fivepos,104|5|[6],46,25,TRUE,[6],
+human,fivepos,105|5|[4],46,25,TRUE,[4],
+human,fivepos,"107|5|[6, 13, 21, 35, 52]",46,25,TRUE,"[6, 13, 21, 35, 52]",
+human,fivepos,"109|5|[15, 16, 19, 23, 24, 32, 37, 44, 60, 72, 104]",46,25,TRUE,"[15, 16, 19, 23, 24, 32, 37, 44, 60, 72, 104]",
+human,fivepos,"113|5|[7, 8, 10, 21, 28, 42, 61, 82, 89, 100, 107]",46,25,FALSE,"[7, 8, 10, 21, 28, 42, 61, 83, 89, 100, 107]","claimed 11, true 11, missing [83], extra [82]"
+human,fivepos,"114|5|[14, 20]",46,25,FALSE,"[13, 19]","claimed 2, true 2, missing [13, 19], extra [14, 20]"
+human,fivepos,"115|5|[6, 8]",46,25,TRUE,"[6, 8]",
+human,fivepos,"119|5|[13, 18, 23, 41]",46,25,FALSE,"[13, 18, 23, 41, 46]","claimed 4, true 5, missing [46], extra []"
+human,fivepos,"122|5|[15, 24, 25, 43, 46, 61]",46,25,TRUE,"[15, 24, 25, 43, 46, 61]",
+human,fivepos,"124|5|[7, 17]",46,25,TRUE,"[7, 17]",
+human,fivepos,126|5|[7],46,25,TRUE,[7],
+human,fivepos,"127|5|[9, 27, 32, 37]",46,25,TRUE,"[9, 27, 32, 37]",
+human,fivepos,128|5|[7],46,25,TRUE,[7],
+human,slots,108|216,50,18,TRUE,216,
+human,nth,45|9|triangular,50,17,TRUE,,
+human,recip,34|02941176470588235|16,60,4,TRUE,16,"digits ok, period ok"
+human,recip,86|0116279069767441860465|21,60,1,TRUE,21,"digits ok, period ok"
+human,recip,106|00943396226415|13,60,1,TRUE,13,"digits ok, period ok"
+human,fivepos,56|5|[5],60,3,TRUE,[5],
+human,slots,7|4485,61,6,FALSE,7,
+human,fivepos,103|5|[28],65,15,FALSE,[29],"claimed 1, true 1, missing [29], extra [28]"
+human,nth,54|10|star,74,2,FALSE,,
+human,nth,319|252|composite,77,4,TRUE,,
+human,nth,252|197|composite,77,4,TRUE,,
+human,nth,231|21|triangular,77,1,TRUE,,
+human,recip,431|002320185614849187935034802784222737819025522041763341067285|215,78,1,TRUE,215,"digits ok, period ok"
+human,recip,324|00308641975|9,78,3,TRUE,9,"digits ok, period ok"
+human,slots,210|522,78,2,TRUE,522,
+human,nth,66|11|triangular,78,2,TRUE,,
+human,nth,11|6|prime,78,2,FALSE,,
+human,nth,22|13|composite,78,2,TRUE,,
+human,nth,24|14|composite,78,2,TRUE,,
+human,nth,27|40|composite,78,2,FALSE,,
+human,nth,373|75|prime,78,2,FALSE,,
+human,nth,60|42|composite,78,2,TRUE,,
+human,slots,900|2592,82,1,TRUE,2592,
+human,slots,343|858,83,5,FALSE,921,
+human,slots,37|65,89,3,TRUE,65,
+human,slots,56|103,89,3,TRUE,103,
+human,firstocc,pi|3482|86,92,1,TRUE,86,
+human,firstocc,pi|716|39,92,1,TRUE,39,
+human,firstocc,pi|1298|499,92,2,TRUE,499,
+human,firstocc,pi|342225|139194,92,1,TRUE,139194,
+human,firstocc,pi|3456|2486,92,1,TRUE,2486,
+human,firstocc,pi|982|100,92,1,TRUE,100,
+human,firstocc,pi|566|210,92,1,TRUE,210,
+human,firstocc,pi|10310|8193,92,1,TRUE,8193,
+human,firstocc,pi|1839|9323,92,1,TRUE,9323,
+human,firstocc,pi|2407|13331,92,1,TRUE,13331,
+human,firstocc,pi|344|216,92,1,TRUE,216,
+human,firstocc,pi|798|99,92,1,TRUE,99,
+human,firstocc,pi|47|119,92,1,TRUE,119,
+human,firstocc,pi|744|452,92,1,TRUE,452,
+human,firstocc,pi|647|118,92,1,TRUE,118,
+human,firstocc,pi|1585|11943,92,1,TRUE,11943,
+human,firstocc,pi|612|219,92,1,TRUE,219,
+human,firstocc,pi|526|612,92,1,TRUE,612,
+human,nth,13331|1583|prime,92,1,TRUE,,
+human,nth,1063|179|prime,92,1,TRUE,,
+human,firstocc,pi|3989|6577,92,1,TRUE,6577,
+human,firstocc,pi|294|186,92,1,TRUE,186,
+human,firstocc,pi|159|3,92,3,TRUE,3,
+human,firstocc,pi|600|359,92,1,TRUE,359,
+human,firstocc,pi|35113|31661,92,1,TRUE,31661,
+human,firstocc,pi|1443|15151,92,1,TRUE,15151,
+human,firstocc,phi|250|213,92,1,TRUE,213,
+human,firstocc,phi|32|181,92,1,TRUE,181,
+human,firstocc,phi|131|186,92,1,TRUE,186,
+human,firstocc,pi|282|112,92,1,TRUE,112,
+human,firstocc,pi|603|263,92,1,TRUE,263,
+human,firstocc,pi|70|96,92,1,TRUE,96,
+human,firstocc,pi|1117|153,92,1,TRUE,153,
+human,firstocc,pi|543|272,92,1,TRUE,272,
+human,firstocc,e|77|36,92,1,TRUE,36,
+human,firstocc,phi|77|36,92,1,TRUE,36,
+human,firstocc,pi|2755|1515,92,1,TRUE,1515,
+human,firstocc,pi|347|1092,92,1,TRUE,1092,
+human,firstocc,pi|2220|9334,92,1,TRUE,9334,
+human,firstocc,pi|232|1783,92,1,TRUE,1783,
+human,firstocc,pi|5252|2424,92,1,TRUE,2424,
+human,firstocc,pi|8893|13243,92,1,TRUE,13243,
+human,firstocc,pi|450|157,92,1,TRUE,157,
+human,firstocc,pi|2|6,92,1,TRUE,6,
+human,firstocc,pi|2861|1441,92,1,TRUE,1441,
+human,firstocc,pi|153|344,92,1,TRUE,344,
+human,firstocc,pi|971|38,92,1,TRUE,38,
+human,firstocc,pi|370|555,92,1,TRUE,555,
+human,firstocc,pi|919157|355445,92,1,TRUE,355445,
+human,firstocc,pi|65|7,92,2,TRUE,7,
+human,firstocc,pi|29|186,92,1,TRUE,186,
+human,firstocc,phi|141|456,92,1,TRUE,456,
+human,firstocc,pi|22322|18899,92,1,TRUE,18899,
+human,firstocc,pi|64|22,92,1,TRUE,22,
+human,nth,907|155|prime,92,1,TRUE,,
+human,nth,2939|424|prime,92,1,TRUE,,
+human,nth,2423|360|prime,92,1,TRUE,,
+human,nth,3989|550|prime,92,1,TRUE,,
+human,nth,6907|888|prime,92,2,TRUE,,
+human,nth,383|76|prime,92,1,TRUE,,
+human,nth,499|95|prime,92,2,TRUE,,
+human,nth,937|13|star,92,3,TRUE,,
+human,nth,35113|77|star,92,1,TRUE,,
+human,nth,31|11|prime,92,1,TRUE,,
+human,nth,1583|250|prime,92,1,TRUE,,
+human,nth,181|6|star,92,2,TRUE,,
+human,nth,4441|603|prime,92,1,TRUE,,
+human,nth,349|70|prime,92,2,TRUE,,
+human,nth,1441|16|star,92,1,TRUE,,
+human,nth,503|96|prime,92,1,TRUE,,
+human,nth,641|116|prime,92,1,TRUE,,
+human,nth,1423|224|prime,92,1,TRUE,,
+human,nth,661|121|prime,92,1,TRUE,,
+human,nth,1117|187|prime,92,1,TRUE,,
+human,nth,7177|917|prime,92,1,TRUE,,
+human,nth,7717|979|prime,92,1,TRUE,,
+human,nth,313|65|prime,92,1,TRUE,,
+human,nth,49141|91|star,92,1,TRUE,,
+human,nth,2267|336|prime,92,1,TRUE,,
+human,nth,1571|248|prime,92,1,TRUE,,
+human,firstocc,pi|3760|7140,92,2,TRUE,7140,
+human,firstocc,pi|1998|29888,92,2,TRUE,29888,
+human,firstocc,pi|107|1487,92,2,TRUE,1487,
+human,firstocc,pi|501|1343,92,2,TRUE,1343,
+human,firstocc,pi|4752|1320,92,2,TRUE,1320,
+human,firstocc,pi|373|5229,92,2,TRUE,5229,
+human,firstocc,pi|144|1638,92,1,TRUE,1638,
+human,firstocc,e|813|159,92,1,TRUE,159,
+human,firstocc,pi|893|999,92,1,TRUE,999,
+human,nth,4751|640|prime,92,1,TRUE,,
+human,firstocc,pi|3996|2113,92,1,TRUE,2113,
+human,firstocc,pi|644|181,92,1,TRUE,181,
+human,firstocc,e|1510|413,92,1,TRUE,413,
+human,firstocc,pi|1101111000|1661179669,92,1,UNTESTABLE,,beyond 400000 digits: untestable here
+human,firstocc,pi|666|2440,92,2,TRUE,2440,
+human,firstocc,pi|2018|4068,92,1,TRUE,4068,
+human,firstocc,pi|287|911,92,1,TRUE,911,
+human,firstocc,pi|950|30,92,1,TRUE,30,
+human,firstocc,pi|216|991,92,1,TRUE,991,
+human,nth,666|36|triangular,92,1,TRUE,,
+human,nth,13|2|star,92,1,TRUE,,
+human,nth,181|42|prime,92,1,TRUE,,
+human,nth,919|157|prime,92,1,TRUE,,
+human,recip,3773|000265041081367611979856877816061489530877285979326795653326|294,93,2,TRUE,294,"digits ok, period ok"
+human,recip,1072|0009328358208955223880597014925373134|33,93,2,TRUE,33,"digits ok, period ok"
+human,recip,1612|000616903146206045650832819247378161628624305983960518198642|1620,93,2,FALSE,30,"digits wrong, period wrong (true 30)"
+human,recip,2161|000462748727440999537251272559|30,93,2,TRUE,30,"digits ok, period ok"
+human,digsum,pi|17|82,96,2,TRUE,82,
+human,nth,29|10|prime,101,1,TRUE,,
+human,digsum,pi|11|44,105,1,TRUE,49,true counting the integer digit
+human,recip,28|03571428|8,105,8,FALSE,6,"digits ok, period wrong (true 6)"
+human,recip,38|0263157894736842105|19,105,8,FALSE,18,"digits ok, period wrong (true 18)"
+human,recip,56|017857142|9,105,8,FALSE,6,"digits ok, period wrong (true 6)"
+human,recip,58|01724137931034482758620689655|29,105,8,FALSE,28,"digits ok, period wrong (true 28)"
+human,recip,62|0161290322580645|16,105,8,FALSE,15,"digits ok, period wrong (true 15)"
+human,recip,76|01315789473684210526|20,105,8,FALSE,18,"digits ok, period wrong (true 18)"
+human,recip,116|008620689655172413793103448275|30,105,8,FALSE,28,"digits ok, period wrong (true 28)"
+human,fivepos,"38|5|[6, 19]",105,8,TRUE,"[6, 19]",
+human,fivepos,70|5|[6],105,8,TRUE,[6],
+human,recip,2701|000370233246945575712699|24,113,1,TRUE,24,"digits ok, period ok"
+assistant,nth,89|11|fibonacci,8,4,TRUE,,
+assistant,nth,28|7|fibonacci,14,3,FALSE,,
+assistant,nth,4370|3773|composite,25,2,TRUE,,
+assistant,nth,2701|37|hexagonal,25,5,TRUE,,
+assistant,nth,37|3|star,25,3,TRUE,,
+assistant,nth,73|4|star,25,1,TRUE,,
+assistant,nth,37|12|prime,31,4,TRUE,,
+assistant,nth,73|21|prime,31,3,TRUE,,
+assistant,firstocc,pi|401|1197,33,5,TRUE,1197,
+assistant,nth,401|79|prime,33,3,TRUE,,
+assistant,nth,1201|197|prime,33,2,TRUE,,
+assistant,nth,79|23|prime,33,1,FALSE,,
+assistant,slots,148|336,35,1,TRUE,336,
+assistant,digsum,pi|89|432,35,5,TRUE,432,
+assistant,firstocc,pi|56|210,36,2,TRUE,210,
+assistant,firstocc,pi|499|761,36,2,TRUE,761,
+assistant,digsum,pi|17|82,42,3,TRUE,82,
+assistant,nth,61|18|prime,49,1,TRUE,,
+assistant,nth,541|11|star,57,1,FALSE,,
+assistant,nth,541|271|star,73,1,FALSE,,
+assistant,nth,23|9|prime,77,1,TRUE,,
+assistant,nth,127|31|prime,79,1,TRUE,,
+assistant,nth,11|5|prime,79,1,TRUE,,
+assistant,nth,5|3|prime,79,1,TRUE,,
+assistant,nth,3|2|prime,79,1,TRUE,,
+assistant,nth,2|1|prime,79,1,TRUE,,
+assistant,nth,703|37|triangular,80,1,TRUE,,
+assistant,digsum,pi|42|207,82,1,TRUE,207,
+assistant,nth,541|100|prime,84,3,TRUE,,
+assistant,nth,109|29|prime,84,1,TRUE,,
+assistant,nth,261|205|composite,92,1,TRUE,,
+assistant,nth,541|10|star,93,2,TRUE,,
+assistant,nth,2701|73|triangular,97,1,TRUE,,
+assistant,nth,113|30|prime,97,1,TRUE,,
+assistant,slots,782|2030,97,1,FALSE,2238,
+assistant,nth,29|10|prime,101,3,TRUE,,
+assistant,nth,13|6|prime,101,1,TRUE,,
+assistant,slots,108|216,101,1,TRUE,216,
+assistant,nth,41|13|prime,103,1,TRUE,,
+assistant,nth,89|24|prime,105,2,TRUE,,
+assistant,nth,19|8|prime,105,1,TRUE,,
+assistant,nth,937|159|prime,110,1,TRUE,,
+assistant,nth,496|31|triangular,130,1,TRUE,,
