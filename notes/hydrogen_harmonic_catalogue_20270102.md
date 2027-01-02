@@ -83,6 +83,26 @@ The columns:
 
 In the table the exponents take only the values {−4, −2, 0, 1, 2}. On the lattice, every harmonic transition is a small "difference × sum" factor over a perfect square.
 
+## 2b. Every series repeats the Lyman ladder (lead L4381-B)
+
+For the series ending on level n₁ = k, the limit is R/k², and line n sits **n² / (n² − k²)** below it. Writing x = n/k, this is x²/(x² − 1). **It depends only on the ratio n/k.**
+
+**The Lyman ladder repeats.** Line n = k·m of series k sits exactly as far below its limit as Lyman line m sits below the Lyman limit. In every series, the lines at n = 2k, 3k, 4k, 5k, 9k give a fourth, a tone, a semitone, a chromatic semitone and the syntonic comma.
+
+**Each series also has its own lines.** These are the n coprime to k, where the reduced interval is n²/((n − k)(n + k)). It is smooth exactly when n − k, n and n + k are smooth. The lists below come from an exhaustive search to n = 300,000.
+
+| series | own lines, 5-limit | own lines, 7-limit (adds) |
+|---|---|---|
+| Balmer (n₁ = 2) | n = 3: 9/5 (just minor seventh, 1017.6 c) | n = 5: 25/21 (301.8 c); n = 7: 49/45 (147.4 c) |
+| Paschen (n₁ = 3) | n = 5: 25/16 (augmented fifth, 772.6 c) | n = 4: 16/7 (septimal, 1431.2 c); n = 7: 49/40 (351.3 c) |
+| Brackett (n₁ = 4) | n = 5: 25/9 (1768.7 c) | — |
+
+Brackett's own lines are only n = 5, since n must be odd; n = 6 and n = 10 are Balmer's 9/5 and 25/21 again. So Balmer-α (3 → 2) sits a just minor seventh (9/5) below the Balmer limit, and Balmer-β (4 → 2) a perfect fourth below it, the same interval as Lyman-α.
+
+## 2c. Figure (lead L4381-T)
+
+`figures/hydrogen_harmonic_tonnetz_20270102.png` (script: `tools/dcf_fig_hydrogen_tonnetz.py`). It shows the 24 primitive transitions on the (3, 5) Tonnetz plane, in five panels by the exponent of 7 (0, 1, 2, −2, −4), marked by series: Lyman, Balmer, n₁ ≥ 3. Every point is labelled. The 5-limit plane (7⁰) holds exactly the 8 5-limit pairs.
+
 ## 3. What the note does not claim
 
 These are exact facts about the Rydberg formula ν ∝ 1/n₁² − 1/n₂², and they hold for any spectrum of that form. They are not evidence that hydrogen "is musical" in a physical sense, and no statistical significance is claimed. The musical names are the standard names of these ratios in tuning theory.
@@ -94,8 +114,8 @@ Each Lyman line lies a superparticular interval below the ionisation limit: a fo
 ## Potential leads for future research
 
 - **[L4373-S1 non-Lyman completeness]** Prove the n₁ ≥ 2 pairs complete. Each one satisfies two S-unit equations at once, a + (b − a) = b and a + b = b + a. The published complete solution sets for {2, 3, 5} (de Weger 1987) and {2, 3, 5, 7} would settle it.
-- **[L4381-B Balmer limit intervals]** For the Balmer series, limit ÷ line = n²/(n² − 4) = n²/((n − 2)(n + 2)). Tabulate which Balmer lines sit a smooth interval below the Balmer limit. The Lyman method carries over directly.
-- **[L4381-T figure]** Draw the 24 points on the (3, 5, 7) lattice, coloured by series (Lyman, Balmer, Paschen and so on), as the one exact figure for the music chapter.
+- **[L4381-B done]** See §2b. Open follow-up: a completeness proof for each series' own lines, which need three smooth numbers in arithmetic progression (n − k, n, n + k). That is again a finite S-unit problem.
+- **[L4381-T done]** See §2c.
 - **[Comma chapter]** The syntonic comma (81/80) at Lyman-9 and the septimal comma (64/63) at Lyman-8 are clean, exact statements to replace any unit-dependent "121.6 nm" readings in the older corpus.
 
 ## Sources
