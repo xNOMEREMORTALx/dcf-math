@@ -1,0 +1,6 @@
+quality gate PASS
+H = 12, null mean 10.85, 95% [5, 18], 99th pct 20, P(null>=H) 0.404
+P1 PASS
+P2 PASS
+2 of 2 passed
+TOTAL 2 of 2
