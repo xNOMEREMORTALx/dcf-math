@@ -77,12 +77,13 @@ Other series give the rarer names: 2 → 3 (Balmer-α) is 9/5 (just minor sevent
 | 24 -> 25 | 49/360000 | 6272/5625 | 188.5 | (-2, -4, 2) |  | 5625/3136 |  |
 | 1 -> 49 | 2400/2401 | 4800/2401 | 1199.3 | (1, 2, -4) |  | 2401/2400 | breedsma |
 
-The (3, 5, 7) column gives each point's place on the 3-D just-intonation lattice, which is what lead L4381-T's figure needs.
+The (3, 5, 7) column gives each point's place on the 3-D just-intonation lattice. **Lead L4381-T** is done as `figures/hydrogen_primitive_7limit_lattice.png` (script `tools/dcf_fig_hydrogen_lattice.py`), plotting 1/w: the eight 5-limit pairs lie in the 7⁰ plane, the sixteen septimal ones at 7^±1, ±2 and (1 → 49) 7⁴.
 
 ## Files
 
 - `tools/dcf_sunit_enum.py` — S-unit triple and primitive-pair enumeration (usage: `python3 -I dcf_sunit_enum.py 15 out.json`)
 - `tools/dcf_wavenumber_intervals.py` — the interval table
+- `tools/dcf_fig_hydrogen_lattice.py`, `figures/hydrogen_primitive_7limit_lattice.png` — the lattice figure
 
 ## Summary
 
@@ -90,7 +91,6 @@ Both primitive hydrogen interval lists are now proved complete, and the 11- and 
 
 ## Potential leads for future research
 
-- **[L4381-T Tonnetz figure]** The (3, 5, 7) coordinates are now in the table; draw the 24 points on the 3-D lattice (5-limit points in the 3 × 5 plane).
 - **[S1-b done here]** The 11-limit and 13-limit lists follow from the same theorem: **54** and **124** primitive hydrogen pairs (largest upper levels n₂ = 135, from (121, 135), and n₂ = 351, from (1, 351)), complete because our enumeration reproduces all 545 of de Weger's 13-smooth triples. A table of them, with intervals, is the next small step.
 - **[W-b music chapter]** The Lyman-line comma table (fourth → syntonic comma → breedsma) is the cleanest single exhibit for "hydrogen and tuning": exact, finite, and entirely number theory.
 - **[E47b into the audit policy]** Still open from L4381.
