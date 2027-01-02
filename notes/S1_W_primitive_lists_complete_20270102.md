@@ -2,6 +2,8 @@
 
 **Gary NOMEREMORTAL Mason** · Digital Cosmos Framework · 2 January 2027
 
+*Cross-reference: a parallel session reached the same completeness result independently the same day (`notes/hydrogen_harmonic_completeness_20270102.md`, enumeration to 10¹³). Its OEIS citation A362593 (0, 1, 4, 17, 63, 190, 545, …) also confirms the 190 eleven-smooth and 545 thirteen-smooth counts found here.*
+
 **Development, not graded. No round number used. Record unchanged.** Leads closed: **[L4373-S1]** (completeness proofs) and **[L4381-W]** (wavenumber ratios). Not for medical use.
 
 ## 1. Completeness (lead L4373-S1): proved, by citation
