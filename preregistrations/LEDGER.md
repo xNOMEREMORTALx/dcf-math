@@ -566,3 +566,11 @@ The 2024 phi/pi "next 5 in pi" predictors, frozen as written, scored on held-out
 | preregistrations/PREREGISTERED_L4349_pi_curiosity_baselines.txt | `88a417b8f7e2550c605874d6c89b52b2003d2e4b9262fd78e89133a4c3bf4f0c` |
 | rounds/dcf_pibase_L4349.py | `a4eec40188ef81887f149b8f9cfef780234eba82de76baac4ccb13f9613c6c44` |
 | rounds/dcf_grade_L4349.py | `42917167f2db28c103260c88606f06a13204ad68bfad38ea4fcdeeb312739a97` |
+
+## L4353 (frozen 1 Jan 2027, before any A6(n), n >= 54, n = 2 mod 4, was built; lead E95)
+
+| file | SHA-256 |
+|---|---|
+| preregistrations/PREREGISTERED_L4353_A6_klein_aut.txt | `f3a1a4ff4868b0f32bafbc206d4af11303de7c9df0ace3164c12c0aa7d28624a` |
+| rounds/dcf_klein_L4353.py | `9679bf03f0c9342dee802a141c969e23e4b4f9d31077372b30cc1fed0471a477` |
+| rounds/dcf_grade_L4353.py | `ed7574109cbcbe6dd28a83a79ff174bf5737d3cdb21aa488c416cd3b167c8690` |

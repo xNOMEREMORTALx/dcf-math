@@ -1,0 +1,26 @@
+PRE-REGISTRATION L4353 (lead E95): symmetry of Lutz's Klein bottles A6(10+4r)
+Gary NOMEREMORTAL Mason, Digital Cosmos Framework. Frozen 1 January 2027, before A6(n) was built for any n >= 54 with n = 2 (mod 4).
+Harness rounds/dcf_klein_L4353.py (imports the frozen L4309 functions unchanged); grader rounds/dcf_grade_L4353.py.
+Round number: next free after the ledgers' last entries (dcf-math L4349, dcf-genefinder L4345).
+
+Object: A6(n), n = 10 + 4r, the cyclic complex on Z/n with faces {x,x+1,x+2} and {x,x+2,x+n/2+1} (Lutz, arXiv:1001.2779 s3.1:
+  a Klein bottle). Seen (development, not graded, 1 Jan 2027): n = 10, 14, ..., 50: all closed, chi = 0, non-orientable,
+  |Aut| = 2n; non-face 3-cycles 10 at n = 10 and 0 at n = 14..50. Torus half (n = 8+4r) is settled: E92, E93b, E96 (|Aut| = 4n,
+  proved, n != 12). The stabiliser of a vertex contains iota(x) = -x for every n; the E92 reflection sigma needs n/2 even, so
+  it does not exist here.
+
+Method: build A6(n); closed-surface, chi and orientability tests; full automorphism group by face-flag propagation (L4309
+  functions); for each automorphism p test whether p(x) = x + c for all x or p(x) = -x + c for all x (a dihedral map).
+
+Gates (void if any fails): G0 n = 10, 14, 18 reproduce the development values (|Aut| = 20, 28, 36; non-orientable);
+  G1 torus control A6(16) gives |Aut| = 64 and orientable (the detector can say "more than 2n").
+
+Predictions on n in {54, 58, 62, 66, 70, 74, 78, 82, 86, 90}. Pass rule: a prediction will pass iff it holds for all ten n.
+  [98%] P1 A6(n) is closed, chi = 0, non-orientable.
+  [85%] P2 |Aut(A6(n))| = 2n.
+  [85%] P3 every automorphism is dihedral (x -> x + c or x -> -x + c), i.e. Aut is the dihedral group of order 2n.
+  [90%] P4 A6(n) has no non-face 3-cycle.
+
+Fixed interpretation: P2 and P3 pass -> "the Klein-bottle half of Lutz's A6 series has only its obvious dihedral symmetry"
+  enters the record as blind-confirmed (proof owed, lead E95b); P2 fails -> report the extra symmetry and the n where it appears.
+Failures stand; a parser-only grader fix is "amendment a". Not for medical use.
