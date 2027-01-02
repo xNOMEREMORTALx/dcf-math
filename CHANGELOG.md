@@ -5,6 +5,7 @@ All notable changes to this repository. Rounds are numbered L####, in steps of 4
 ## Unreleased
 
 ### Added
+- **Development (1 Jan 2027), E17al** — vanishing share declines with n inside every ω(n) class (ω=2: 0.283→0.196); not a composition effect (`notes/gln_intake_20261230/36_…`, `tools/dcf_E17al_share_by_omega.py`).
 - **Development (31 Dec 2026), E17ab (negative)** — spread of t=T/n grows like √c but P(t=0) stays 0.24–0.33 for c≥30, so 1/√c does not explain the declining share; the decline persists at fixed c-class (`notes/gln_intake_20261230/35_…`, `tools/dcf_E17ab_*.py`).
 - **L4325 (graded, 31 Dec 2026)** — blind test of the vanishing theorems and the declining share on n = 5001..7000 (40,931 cases): 9 of 9 predictions passed; n | (q^c−1)/(q+1) vanishing share 0.2954 (was 0.3200), split share 0.2280. `rounds/L4325_report.md`.
 - **Development (31 Dec 2026), E17ag** — leftover ℤ/3 eigenmode vanishing (after ℤ/2 complementation) falls with c (0.13→0.03 even, 0.06→0.01 odd); consistent with small-c coincidence (`notes/gln_intake_20261230/34_…`, `tools/dcf_E17ag_*.py`).
