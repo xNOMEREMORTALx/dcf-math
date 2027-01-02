@@ -1,0 +1,26 @@
+PREREGISTERED L4357 - operation sweep for running digit walks (lead L4349-C1)
+Gary NOMEREMORTAL Mason - Digital Cosmos Framework - frozen 1 January 2027, before the harness was run.
+
+QUESTION. L4349 (and its replication) found one striking hit per constant for the running sum of
+squared decimals (pi 2701 at k=82, sqrt2 2701 at k=83, phi 888 at k=23, e 2368 at k=71), all at chance.
+Does ANY of four common digit operations beat chance on a frozen framework set?
+
+SEEN (development): the d^2 walk hits listed above. Nothing else has been computed.
+CONVENTION: position 1 = first decimal; mpmath dps 12000, nstr(X, 10050, strip_zeros=False).split('.')[1].
+CONSTANTS: pi, phi, e, sqrt2. k = 1..2000.
+OPERATIONS (running walk W(k) = sum_{j<=k} f(d_j)):
+  O1 f = d            (plain digit sum)
+  O2 f = d^2
+  O3 f = d^3
+  O4 f = (-1)^(j+1) d (alternating sum; hits use |W(k)|)
+FROZEN SET F (35 integers, identical to the L4349-R set):
+17 19 23 29 37 47 59 71 73 79 89 97 109 127 137 157 181 401
+115 121 153 216 298 541 666 703 888 1197 1201 1440 2368 2701 4181 6328 9697
+STATISTIC: H_O = number of (constant, k) pairs with W(k) in F, summed over the 4 constants.
+NULL: 20,000 replicates of 4 independent uniform random 2000-digit strings, numpy default_rng(4357).
+95% interval = [2.5th, 97.5th] percentile.
+PREDICTIONS (pass if observed inside the interval, inclusive):
+P1 H_O1, P2 H_O2, P3 H_O3, P4 H_O4 each inside its null interval.
+P5 grand total H_O1+H_O2+H_O3+H_O4 inside its null interval.
+QUALITY GATE: W_O2 for pi at k=82 must equal 2701; else void.
+Grader: rounds/dcf_grade_L4357.py reads raw JSON only.

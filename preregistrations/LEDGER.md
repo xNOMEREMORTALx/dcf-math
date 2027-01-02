@@ -574,3 +574,10 @@ The 2024 phi/pi "next 5 in pi" predictors, frozen as written, scored on held-out
 | preregistrations/PREREGISTERED_L4353_A6_klein_aut.txt | `f3a1a4ff4868b0f32bafbc206d4af11303de7c9df0ace3164c12c0aa7d28624a` |
 | rounds/dcf_klein_L4353.py | `9679bf03f0c9342dee802a141c969e23e4b4f9d31077372b30cc1fed0471a477` |
 | rounds/dcf_grade_L4353.py | `ed7574109cbcbe6dd28a83a79ff174bf5737d3cdb21aa488c416cd3b167c8690` |
+
+## L4357 (frozen 1 Jan 2027, before the harness was run; lead L4349-C1 operation sweep)
+| file | SHA-256 |
+|---|---|
+| preregistrations/PREREGISTERED_L4357_operation_sweep.txt | `8840eda281505b9f8579c90f80cfbea7232f1f783a4cbfc570a987e8d194c078` |
+| rounds/dcf_opsweep_L4357.py | `1e6322929f6dfb3d4355cdc49fd3942bb71acb1f1c3875cbcc2b8f59a8ece904` |
+| rounds/dcf_grade_L4357.py | `360b4080453f164b0756c637a1db694ba4ae923f9eeb53a1fe9b72f2241e91ea` |
