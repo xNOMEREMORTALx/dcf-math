@@ -1,0 +1,19 @@
+PREREGISTERED L4361 - blind test of the L4357 P2 excess (d^2 running walk hits the frozen set F)
+Gary NOMEREMORTAL Mason - Digital Cosmos Framework - frozen 1 January 2027, before the harness was run.
+
+BACKGROUND. L4357 P2 failed: the d^2 walk over pi, phi, e, sqrt2 hit F 12 times (null 95% [1, 9], p = 0.004).
+Four of those hits were seen before L4357 and the d^2 operation was chosen because of them, so the
+excess may be selection. This round uses ten constants whose d^2 walk has never been computed
+(sqrt3 and sqrt5 were used in L4349 and are excluded).
+CONSTANTS (10): sqrt7, sqrt11, cbrt2, ln2, ln3, ln10, zeta(3), Catalan G, Euler gamma, pi^2.
+CONVENTION: position 1 = first decimal; mpmath dps 12000, nstr(X, 10050, strip_zeros=False).split('.')[1].
+WALK: W(k) = sum_{j<=k} d_j^2, k = 1..2000.  F = the 35-integer L4357 set (unchanged).
+STATISTIC: H = number of (constant, k) with W(k) in F, over all ten constants.
+NULL: 20,000 replicates of 10 independent uniform random 2000-digit strings, numpy default_rng(4361).
+PREDICTIONS:
+P1 H inside the null [2.5th, 97.5th] percentile interval (the L4357 excess does not replicate).
+P2 H <= the null 99th percentile (no strong excess).
+Pass rule: each prediction passes if true. If P1 fails high, the excess replicates and the d^2 result
+is promoted for a further round; if it passes, L4357 P2 is attributed to selection of the operation.
+QUALITY GATE: the harness must give W(82) = 2701 for pi (control); else void.
+Grader: rounds/dcf_grade_L4361.py reads raw JSON only.
