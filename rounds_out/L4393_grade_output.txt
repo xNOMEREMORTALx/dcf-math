@@ -1,0 +1,14 @@
+GATE G1 NM_CASES >= 20000 PASS
+GATE G2 NS_CASES >= 8000 PASS
+GATE G3 SQ_CASES >= 8000 PASS
+PRED P1 n does not divide M => T != 0 (NOTM_ZERO == 0) PASS
+PRED P2 no mixed case with n|M (MIXED_NM_CASES == 0) PASS
+PRED P3 complementary c=2 mod 4, odd n: no vanishing PASS
+PRED P4 complementary c=0 mod 4: all vanish PASS
+PRED P5 non-square q share in [0.140, 0.175] PASS
+PRED P6 square q share in [0.075, 0.105] PASS
+PRED P7 non-square share exceeds square share PASS
+PRED P8 overall n|M share in [0.110, 0.145] PASS
+PRED P9 complementary fraction of n|M cases in [0.07, 0.13] FAIL
+VALUES ns=0.1613 sq=0.1000 all=0.1314 comp_fraction=0.1560
+SCORE 8 of 9
