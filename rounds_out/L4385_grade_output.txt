@@ -1,0 +1,8 @@
+quality gate: PASS
+F: mean first=130.83 (p_low 0.9584), distinct denominators=12 (p_low 1.0000)
+M: mean first=126.50 (p_low 0.9406), distinct denominators=9 (p_low 0.1518)
+null mean of A 95.66, null mean of B 10.57
+P1 F mean earlier than random -> FAIL
+P2 F more clustered than random -> FAIL
+P3 control M shows nothing -> PASS
+TOTAL 1 of 3
