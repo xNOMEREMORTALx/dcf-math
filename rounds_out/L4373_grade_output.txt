@@ -1,0 +1,5 @@
+quality gate PASS 0.12874
+pairs 1335, obs share 0.02772, control mean 0.01325, E = 2.091, permutation p = 0.0001
+P1 E in [0.6, 1.6] -> FAIL
+P2 p >= 0.01 -> FAIL
+TOTAL 0 of 2
