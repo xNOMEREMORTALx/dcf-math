@@ -1,0 +1,79 @@
+{
+ "round": "L4341",
+ "lo": 1001,
+ "hi": 50000,
+ "digits_computed": 1096900,
+ "gate_G1_two_precisions_agree": true,
+ "gate_G2_positions_to_257": [
+  5,
+  9,
+  11,
+  32,
+  49,
+  52,
+  62,
+  91,
+  110,
+  131,
+  132,
+  134,
+  142,
+  144,
+  159,
+  173,
+  178,
+  179,
+  180,
+  192,
+  211,
+  214,
+  226,
+  241,
+  253,
+  257
+ ],
+ "n_test": 4955,
+ "predictors": {
+  "A": {
+   "exact_hits": 0,
+   "null_mean": 6.798793078315846e-277,
+   "null_var": 6.798793078315846e-277,
+   "forward": 4955,
+   "fwd_hits": 479,
+   "win_hits": 3352
+  },
+  "B": {
+   "exact_hits": 0,
+   "null_mean": 0.0,
+   "null_var": 0.0,
+   "forward": 0,
+   "fwd_hits": 0,
+   "win_hits": 0
+  },
+  "C": {
+   "exact_hits": 0,
+   "null_mean": 0.0,
+   "null_var": 0.0,
+   "forward": 4955,
+   "fwd_hits": 494,
+   "win_hits": 3439
+  },
+  "D": {
+   "exact_hits": 0,
+   "null_mean": 0.0,
+   "null_var": 0.0,
+   "forward": 0,
+   "fwd_hits": 0,
+   "win_hits": 0
+  },
+  "E": {
+   "exact_hits": 0,
+   "null_mean": 0.0,
+   "null_var": 0.0,
+   "forward": 4955,
+   "fwd_hits": 495,
+   "win_hits": 3341
+  }
+ },
+ "mpmath_backend": "gmpy"
+}
