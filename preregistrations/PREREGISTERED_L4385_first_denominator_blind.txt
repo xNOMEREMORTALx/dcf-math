@@ -1,0 +1,15 @@
+PREREGISTERED L4385 - first-denominator clustering of framework strings (frozen before any computation)
+Author: Gary NOMEREMORTAL Mason. Origin: the Project doc "Water prime 937" (937, 401, 314 all first occur in 1/127). Those three strings are SEEN and excluded.
+
+DATA: none downloaded. Exact long division.
+DEFINITION: for each 3-digit string s (000..999), first(s) = the smallest n in 3..1000 with gcd(n,10)=1 such that s occurs in the cyclic repeating block of 1/n (block followed by its first 2 digits).
+FROZEN SETS (written now, before computing):
+  F  (12 framework strings, Gary's stated numbers, leading-zero-free): 108 121 137 153 197 216 298 324 432 541 666 703
+  M  (their digit reversals): 801 121 731 351 791 612 892 423 234 145 666 307
+METHOD: harness tools/dcf_first_den_L4385.py writes rounds_out/L4385_tool_output.json (first(s) for all 1000 strings, F and M). Separate grader tools/dcf_grade_L4385.py does the permutation test: 100000 random draws, seed 4385, of 12 distinct strings from the 1000; statistic A = mean first(s); statistic B = number of distinct first denominators among the 12 (fewer = more clustered); p_low = fraction of draws with statistic <= observed.
+PREDICTIONS (each stated with the direction I expect; I expect chance):
+  P1: F has mean first(s) with p_low < 0.05.   (pass only if framework strings appear EARLIER than random)
+  P2: F has distinct-denominator count B with p_low < 0.05.   (pass only if more clustered than random)
+  P3: CONTROL: M (the reversals) has p_low >= 0.05 on BOTH A and B.   (pass if the reversals show nothing; if M also clusters, the effect is about digit structure, not the framework)
+QUALITY GATE: all 1000 strings must have a first denominator <= 1000, and the 127 row must reproduce first(937)=first(401)=first(314)=127, else the round is VOID.
+PASS RULE: predictions are scored independently; failures stand; the round is not re-run.

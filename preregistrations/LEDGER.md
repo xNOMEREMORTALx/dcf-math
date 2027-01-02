@@ -624,3 +624,9 @@ Gary's boundary-synchronicity hypothesis. Development numbers from rounds up to 
 | preregistrations/PREREGISTERED_L4381_7limit_twosign_blind.txt | `984c075cb3af2de837f7f08e1523dc78dbc41171e580689fc7a4a45e1a4e7cad` |
 | rounds/dcf_7lim_L4381.py | `ef1b35f76904d4d8927f444cc38bb313f123d785f2af491b00a7b3fd92ed6a34` |
 | rounds/dcf_grade_L4381.py | `a6591e44921e1520245b03fad45cfddbe86fcbce60ced2a9f51c2d7f338ef0ff` |
+
+**L4385 pre-registration (first-denominator clustering of framework strings; frozen before computing).**
+
+| preregistrations/PREREGISTERED_L4385_first_denominator_blind.txt | `bdce06a2ae96114051684d6a10d3decb646a8eb43c7e3613f844437fe9b52c73` |
+| tools/dcf_first_den_L4385.py | `d69c202cbb9b05428282decca4e9cee967ff2c296b77909bedff007f96cfe8b0` |
+| tools/dcf_grade_L4385.py | `7851b54c431ba01d1dd0d946a7ee04cd1b40f7590c47fbecfc7fde95926c14c6` |
